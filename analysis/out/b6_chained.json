@@ -1,0 +1,20 @@
+{
+ "control_chainedcipher_model_plain": {
+  "gain": 0.1143032117216567,
+  "letter_accuracy": 0.38661557810991837
+ },
+ "control_chainedcipher_model_chained": {
+  "gain": 0.5480326386084693,
+  "letter_accuracy": 0.8906080903214484
+ },
+ "Voynich_B|chained|latin_pliny": 0.21090988906962327,
+ "Voynich_B|chained|italian": 0.21438814143119167,
+ "Voynich_B|chained|german_luther": 0.21914898116175952,
+ "Voynich_B|chained|hebrew": 0.2160438355491312,
+ "Voynich_B|chained|arabic": 0.22140836227046545,
+ "Voynich_A|chained|latin_pliny": 0.12652232259784046,
+ "Voynich_A|chained|italian": 0.11323416667398689,
+ "Voynich_A|chained|german_luther": 0.10951146950329971,
+ "Voynich_A|chained|hebrew": 0.10795380297485657,
+ "Voynich_A|chained|arabic": 0.11917107389437032
+}

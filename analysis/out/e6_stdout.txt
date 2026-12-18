@@ -1,0 +1,64 @@
+
+== Currier A: 9395 pairs, 13 x 17 glyph classes
+   context                       pairs  strength of the link [95%]    two-class rule: log odds ratio [95%]   measured MI   MI implied by one association for all contexts
+   gap fifth 1 (closest)          1418  +1.46 [+1.38, +1.57]          +1.71 [+1.49, +1.94]                    +0.269        +0.142
+   gap fifth 2                    1321  +1.27 [+1.18, +1.39]          +1.18 [+0.95, +1.40]                    +0.172        +0.116
+   gap fifth 3                    1371  +1.02 [+0.93, +1.17]          +0.89 [+0.69, +1.11]                    +0.066        +0.086
+   gap fifth 4                    1338  +0.95 [+0.84, +1.10]          +0.85 [+0.65, +1.11]                    +0.047        +0.076
+   gap fifth 5 (widest)           1353  +0.81 [+0.67, +1.01]          +0.84 [+0.64, +1.08]                    +0.045        +0.067
+   uncertain space                 405  +1.40 [+1.14, +1.58]          +1.82 [+1.29, +2.45]                    +0.354        +0.189
+   across a drawing                453  +0.42 [-0.03, +0.76]          +0.33 [-0.04, +0.76]                    +0.017        +0.061
+   across a line break            1237  +0.14 [-0.01, +0.25]          +0.09 [-0.15, +0.29]                    -0.007        +0.090
+   at a pen dip                    284  +0.93 [+0.54, +1.14]          +0.46 [-0.13, +1.00]                    +0.076        +0.100
+   at a downward ink step          215  +0.89 [+0.48, +1.25]          +1.05 [+0.48, +1.70]                    +0.150        +0.104
+
+== Currier B: 20021 pairs, 14 x 17 glyph classes
+   context                       pairs  strength of the link [95%]    two-class rule: log odds ratio [95%]   measured MI   MI implied by one association for all contexts
+   gap fifth 1 (closest)          3312  +1.36 [+1.30, +1.42]          +3.02 [+2.82, +3.20]                    +0.480        +0.296
+   gap fifth 2                    3381  +1.15 [+1.09, +1.22]          +2.44 [+2.19, +2.66]                    +0.300        +0.243
+   gap fifth 3                    3199  +1.01 [+0.93, +1.09]          +2.19 [+1.92, +2.44]                    +0.217        +0.216
+   gap fifth 4                    3078  +0.79 [+0.73, +0.88]          +1.58 [+1.38, +1.77]                    +0.120        +0.169
+   gap fifth 5 (widest)           3213  +0.67 [+0.60, +0.78]          +1.32 [+1.05, +1.63]                    +0.073        +0.109
+   uncertain space                 928  +1.39 [+1.19, +1.48]          +2.67 [+2.30, +3.20]                    +0.518        +0.291
+   across a drawing                191  +0.33 [-0.03, +0.56]          +0.88 [-0.13, +2.33]                    +0.040        +0.108
+   across a line break            1921  +0.09 [-0.01, +0.18]          +0.29 [+0.10, +0.54]                    +0.009        +0.151
+   at a pen dip                    515  +0.49 [+0.36, +0.63]          +0.84 [+0.51, +1.24]                    +0.041        +0.194
+   at a downward ink step          283  +0.93 [+0.73, +1.14]          +1.95 [+1.36, +2.65]                    +0.160        +0.231
+
+== scribe 1: 8754 pairs, 13 x 17 glyph classes
+   context                       pairs  strength of the link [95%]    two-class rule: log odds ratio [95%]   measured MI   MI implied by one association for all contexts
+   gap fifth 1 (closest)          1288  +1.46 [+1.37, +1.58]          +1.65 [+1.45, +1.90]                    +0.261        +0.137
+   gap fifth 2                    1293  +1.28 [+1.17, +1.41]          +1.17 [+0.92, +1.42]                    +0.165        +0.113
+   gap fifth 3                    1258  +1.05 [+0.92, +1.21]          +0.91 [+0.65, +1.15]                    +0.062        +0.087
+   gap fifth 4                    1216  +0.94 [+0.82, +1.13]          +0.81 [+0.60, +1.12]                    +0.042        +0.076
+   gap fifth 5 (widest)           1241  +0.85 [+0.71, +1.06]          +0.82 [+0.62, +1.06]                    +0.052        +0.069
+   uncertain space                 374  +1.37 [+1.09, +1.61]          +1.75 [+1.25, +2.39]                    +0.344        +0.183
+   across a drawing                453  +0.45 [+0.03, +0.75]          +0.33 [-0.02, +0.70]                    +0.005        +0.061
+   across a line break            1166  +0.13 [-0.01, +0.27]          +0.09 [-0.11, +0.27]                    -0.009        +0.091
+   at a pen dip                    264  +0.95 [+0.50, +1.25]          +0.44 [-0.06, +0.97]                    +0.097        +0.103
+   at a downward ink step          201  +0.96 [+0.53, +1.30]          +0.94 [+0.36, +1.59]                    +0.140        +0.096
+
+== scribe 2: 9495 pairs, 12 x 14 glyph classes
+   context                       pairs  strength of the link [95%]    two-class rule: log odds ratio [95%]   measured MI   MI implied by one association for all contexts
+   gap fifth 1 (closest)          1617  +1.51 [+1.40, +1.63]          +3.06 [+2.72, +3.39]                    +0.512        +0.292
+   gap fifth 2                    1609  +1.18 [+1.09, +1.30]          +2.53 [+2.21, +2.88]                    +0.334        +0.261
+   gap fifth 3                    1352  +1.03 [+0.94, +1.16]          +2.25 [+1.89, +2.70]                    +0.238        +0.227
+   gap fifth 4                    1524  +0.79 [+0.71, +0.93]          +1.72 [+1.40, +2.04]                    +0.128        +0.189
+   gap fifth 5 (widest)           1471  +0.73 [+0.61, +0.91]          +1.54 [+1.12, +2.08]                    +0.091        +0.118
+   uncertain space                 430  +1.42 [+1.13, +1.61]          +2.31 [+1.69, +3.04]                    +0.459        +0.273
+   across a drawing                146  +0.33 [+0.02, +0.60]          +1.06 [-0.20, +3.54]                    +0.047        +0.133
+   across a line break            1026  +0.06 [-0.05, +0.17]          +0.43 [+0.15, +0.72]                    +0.023        +0.157
+   at a pen dip                    219  +0.46 [+0.29, +0.63]          +0.86 [+0.38, +1.47]                    -0.020        +0.208
+   at a downward ink step          101  +0.92 [+0.57, +1.35]          +2.09 [+1.29, +3.14]                    +0.148        +0.228
+
+== scribe 3: 10379 pairs, 13 x 14 glyph classes
+   context                       pairs  strength of the link [95%]    two-class rule: log odds ratio [95%]   measured MI   MI implied by one association for all contexts
+   gap fifth 1 (closest)          1825  +1.40 [+1.33, +1.49]          +3.00 [+2.81, +3.22]                    +0.454        +0.267
+   gap fifth 2                    1749  +1.21 [+1.09, +1.32]          +2.34 [+1.90, +2.64]                    +0.288        +0.218
+   gap fifth 3                    1635  +1.02 [+0.94, +1.12]          +2.10 [+1.85, +2.35]                    +0.185        +0.192
+   gap fifth 4                    1722  +0.83 [+0.74, +0.98]          +1.50 [+1.32, +1.76]                    +0.120        +0.154
+   gap fifth 5 (widest)           1624  +0.62 [+0.51, +0.77]          +1.00 [+0.76, +1.32]                    +0.063        +0.095
+   uncertain space                 483  +1.49 [+1.21, +1.64]          +3.16 [+2.57, +3.74]                    +0.512        +0.270
+   across a line break             884  +0.08 [-0.12, +0.23]          +0.06 [-0.26, +0.33]                    -0.001        +0.108
+   at a pen dip                    280  +0.48 [+0.25, +0.65]          +0.65 [+0.15, +1.30]                    +0.055        +0.163
+   at a downward ink step          165  +1.04 [+0.74, +1.33]          +2.16 [+1.45, +3.10]                    +0.210        +0.224

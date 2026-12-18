@@ -1,0 +1,16 @@
+[A] n=7300
+  Q1 [-0.40,0.29] n=1454 joinable=2.9% MI all=0.264 non-joinable=0.249 (n=1412)
+  Q2 [0.29,0.38] n=1457 joinable=1.2% MI all=0.166 non-joinable=0.159 (n=1440)
+  Q3 [0.38,0.47] n=1467 joinable=0.7% MI all=0.063 non-joinable=0.062 (n=1456)
+  Q4 [0.47,0.58] n=1425 joinable=0.6% MI all=0.054 non-joinable=0.051 (n=1417)
+  Q5 [0.58,2.38] n=1497 joinable=0.5% MI all=0.048 non-joinable=0.049 (n=1489)
+  chance (random re-pairing) joinable=0.4%
+  observed overall joinable=1.2%
+[B] n=16981
+  Q1 [-0.46,0.32] n=3100 joinable=2.5% MI all=0.463 non-joinable=0.457 (n=3021)
+  Q2 [0.32,0.43] n=3679 joinable=1.5% MI all=0.319 non-joinable=0.314 (n=3624)
+  Q3 [0.43,0.52] n=3129 joinable=0.8% MI all=0.208 non-joinable=0.203 (n=3104)
+  Q4 [0.52,0.64] n=3624 joinable=0.4% MI all=0.130 non-joinable=0.130 (n=3609)
+  Q5 [0.64,2.12] n=3449 joinable=0.6% MI all=0.071 non-joinable=0.071 (n=3427)
+  chance (random re-pairing) joinable=0.5%
+  observed overall joinable=1.2%

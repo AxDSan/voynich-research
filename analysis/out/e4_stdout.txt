@@ -1,0 +1,52 @@
+== ring layout (labels per ring, file order)
+   f70v2  Pisces          rings [19, 10]  first clock [540, 600]
+   f70v1  Aries (dark)    rings [10, 5]  first clock [630, 630]
+   f71r   Aries (light)   rings [10, 5]  first clock [600, 660]
+   f71v   Taurus (light)  rings [10, 5]  first clock [600, 600]
+   f72r1  Taurus (dark)   rings [10, 5]  first clock [570, 540]
+   f72r2  Gemini          rings [5, 15, 9]  first clock [630, 600, 630]
+   f72r3  Cancer          rings [12, 11, 7]  first clock [630, 660, 630]
+   f72v3  Leo             rings [18, 12]  first clock [600, 630]
+   f72v2  Virgo           rings [18, 12]  first clock [600, 630]
+   f72v1  Libra           rings [20, 10]  first clock [525, 525]
+   f73r   Scorpio         rings [4, 16, 10]  first clock [675, 660, 690]
+   f73v   Sagittarius     rings [4, 16, 10]  first clock [660, 600, 570]
+
+== repetition: 298 labels, 263 distinct; 237 occur once; 23 label types occur on more than one page: {'otaldar': ['f70v2', 'f71r'], 'otaly': ['f70v1', 'f70v2', 'f72v3', 'f73r'], 'okeoly': ['f70v2', 'f72v1'], 'okydy': ['f70v2', 'f72v1'], 'okaram': ['f70v2', 'f72r2'], 'otalaiin': ['f70v1', 'f71v'], 'otaraldy': ['f72r1', 'f72r2'], 'okeey.ary': ['f72r1', 'f72r2'], 'okalar': ['f72r2', 'f72r3'], 'okal': ['f72r2', 'f72v1', 'f73v'], 'okaly': ['f72r2', 'f72v3'], 'otal': ['f72r2', 'f73r']}
+   first glyph: [('o', 228), ('y', 28), ('ch', 19), ('a', 6), ('sh', 5), ('d', 3)]
+
+== Voynich zodiac labels
+   T0 nearest label on another page: mean similarity 0.581; exact match 2.3%
+   T1_full_pages: 13 ring pairs; best rotation/direction: mean sim 0.358 vs null 0.360 (z -0.40, p 0.6562); as laid out: 0.281 vs 0.279 (z +0.17, p 0.4148)
+   T1_half_pages: 12 ring pairs; best rotation/direction: mean sim 0.419 vs null 0.411 (z +1.51, p 0.0660); as laid out: 0.322 vs 0.338 (z -1.31, p 0.8976)
+   lag z: 1:+0.6  2:-0.3  3:-0.4  4:-1.6  5:-0.7  6:+2.0  7:+0.9  8:-0.6  9:-1.3
+
+== running text of the same pages (baseline)
+   T0 nearest label on another page: mean similarity 0.615; exact match 9.5%
+   T1_full_pages: 13 ring pairs; best rotation/direction: mean sim 0.302 vs null 0.297 (z +0.58, p 0.2769); as laid out: 0.226 vs 0.190 (z +2.37, p 0.0125)
+   T1_half_pages: 12 ring pairs; best rotation/direction: mean sim 0.299 vs null 0.297 (z +0.32, p 0.3553); as laid out: 0.171 vs 0.182 (z -0.57, p 0.7176)
+   lag z: 1:-0.4  2:+1.2  3:-0.3  4:-0.3  5:-0.7  6:-0.3  7:-1.0  8:-0.1  9:+2.0
+
+== control: roman numerals 1..30, 15% of characters corrupted
+   T0 nearest label on another page: mean similarity 0.781; exact match 41.7%
+   T1_full_pages: 13 ring pairs; best rotation/direction: mean sim 0.716 vs null 0.553 (z +20.55, p 0.0005); as laid out: 0.406 vs 0.429 (z -1.30, p 0.9070)
+   T1_half_pages: 12 ring pairs; best rotation/direction: mean sim 0.737 vs null 0.549 (z +14.57, p 0.0005); as laid out: 0.463 vs 0.395 (z +3.01, p 0.0040)
+   lag z: 1:+12.8  2:-2.5  3:-3.2  4:-1.3  5:+4.8  6:-1.4  7:-5.8  8:-0.8  9:+2.1
+
+== control: latin numerals 1..30, 15% of characters corrupted
+   T0 nearest label on another page: mean similarity 0.702; exact match 14.4%
+   T1_full_pages: 13 ring pairs; best rotation/direction: mean sim 0.686 vs null 0.472 (z +13.16, p 0.0005); as laid out: 0.300 vs 0.311 (z -0.44, p 0.6517)
+   T1_half_pages: 12 ring pairs; best rotation/direction: mean sim 0.818 vs null 0.543 (z +17.33, p 0.0005); as laid out: 0.334 vs 0.387 (z -2.55, p 0.9965)
+   lag z: 1:+11.2  2:+2.3  3:+3.8  4:-0.0  5:-4.1  6:-1.4  7:-4.7  8:-3.0  9:-1.5
+
+== control: roman numerals 1..30, 40% of characters corrupted
+   T0 nearest label on another page: mean similarity 0.590; exact match 12.7%
+   T1_full_pages: 13 ring pairs; best rotation/direction: mean sim 0.387 vs null 0.358 (z +3.52, p 0.0005); as laid out: 0.265 vs 0.258 (z +0.42, p 0.3363)
+   T1_half_pages: 12 ring pairs; best rotation/direction: mean sim 0.460 vs null 0.386 (z +7.85, p 0.0005); as laid out: 0.253 vs 0.269 (z -0.93, p 0.8271)
+   lag z: 1:+8.2  2:-2.0  3:-1.3  4:-0.0  5:+2.5  6:-0.9  7:-2.7  8:-2.0  9:+0.5
+
+== control: latin numerals 1..30, 40% of characters corrupted
+   T0 nearest label on another page: mean similarity 0.422; exact match 0.7%
+   T1_full_pages: 13 ring pairs; best rotation/direction: mean sim 0.362 vs null 0.281 (z +12.26, p 0.0005); as laid out: 0.202 vs 0.194 (z +0.61, p 0.2724)
+   T1_half_pages: 12 ring pairs; best rotation/direction: mean sim 0.372 vs null 0.284 (z +11.31, p 0.0005); as laid out: 0.213 vs 0.190 (z +1.61, p 0.0525)
+   lag z: 1:+5.4  2:+0.9  3:+3.2  4:-0.9  5:-1.5  6:-1.3  7:-2.5  8:-2.2  9:-0.3

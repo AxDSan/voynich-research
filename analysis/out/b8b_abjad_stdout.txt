@@ -1,0 +1,9 @@
+CIPHER vowelless latin_pliny T=6 vs vowelless latin_pliny LL=-5.7725 shuf=-5.9081 gain=+0.1356  ACC=0.943
+Voynich B vs vowelless latin_pliny           LL=-6.5273 shuf=-6.5884 gain=+0.0610
+Voynich A vs vowelless latin_pliny           LL=-5.5845 shuf=-5.6197 gain=+0.0352
+CIPHER vowelless italian T=6 vs vowelless italian LL=-5.6936 shuf=-5.9475 gain=+0.2539  ACC=0.946
+Voynich B vs vowelless italian               LL=-6.4728 shuf=-6.5546 gain=+0.0818
+Voynich A vs vowelless italian               LL=-5.5429 shuf=-5.5848 gain=+0.0419
+CIPHER vowelless german_luther T=6 vs vowelless german_luther LL=-5.6632 shuf=-6.0381 gain=+0.3750  ACC=0.926
+Voynich B vs vowelless german_luther         LL=-6.4416 shuf=-6.5210 gain=+0.0794
+Voynich A vs vowelless german_luther         LL=-5.5166 shuf=-5.5519 gain=+0.0353

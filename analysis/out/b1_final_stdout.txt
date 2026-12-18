@@ -1,0 +1,22 @@
+Naibbe(Latin Pliny) published tables vs Latin LM words= 34729 |U|= 127 |P|= 135 |S|= 132 LL=-5.9385 shuffled=-6.2481 gain=+0.3096 bits/token  LETTER ACCURACY=0.920
+      decode sample: i pomiperaearhoreshaeremitioribussucisumoluptatemprimaetibis attuleruntetnecessarioalimentodeliciasmiscerecocueruntsive
+Naibbe(Latin Pliny) vs ITALIAN LM (wrong) words= 34729 |U|= 127 |P|= 135 |S|= 132 LL=-6.0021 shuffled=-6.2424 gain=+0.2403 bits/token  LETTER ACCURACY=0.395
+      decode sample: i cevicorisermerandiavevigierifunsapinovemuttetanchineacifis ettomorantassesostorieemilentodamupiandisteradepuelanzzide
+Naibbe(Latin Pliny) relabelled tables #11 vs Latin LM words= 34729 |U|= 134 |P|= 130 |S|= 134 LL=-5.9383 shuffled=-6.2690 gain=+0.3307 bits/token  LETTER ACCURACY=0.935
+      decode sample: i pomiferaearhorescaepemitioribussucisveluptatemprimaecibis attuleruntetnecessarioalimentodeliciasmiscerecocueruntsive
+Naibbe(Latin Pliny) relabelled tables #12 vs Latin LM words= 34729 |U|= 142 |P|= 126 |S|= 136 LL=-5.9428 shuffled=-6.2686 gain=+0.3258 bits/token  LETTER ACCURACY=0.928
+      decode sample: i pomiferaearhoreshaepemitioribussucisholuntatemprimaexibis attuleruntetnecessarioalimentodelibiasmisceredocueruntsive
+Naibbe(Italian Dante) relabelled vs Italian LM words= 41188 |U|= 171 |P|= 129 |S|= 127 LL=-5.8584 shuffled=-6.2703 gain=+0.4119 bits/token  LETTER ACCURACY=0.961
+      decode sample: chesonquincentroselunchiatibasti etternalmenteacotestolavoro latinsiamboichetuvedisiguasti
+Naibbe(Italian Dante) relabelled vs LATIN LM (wrong) words= 41188 |U|= 171 |P|= 129 |S|= 127 LL=-6.0687 shuffled=-6.3016 gain=+0.2329 bits/token  LETTER ACCURACY=0.425
+      decode sample: ctesemquintempresununtquapilosfi umpormancentuetepespenodere natunsiarmiathopubedisiluisti
+Self-citation generator vs Latin LM    words= 37907 |U|= 303 |P|= 559 |S|= 430 LL=-6.4784 shuffled=-6.4939 gain=+0.0156 bits/token
+      decode sample: rerintiusenacat amerimatatiamim riplasiaratinal
+Voynich A vs Latin LM                  words= 11172 |U|=  97 |P|= 493 |S|= 423 LL=-5.5223 shuffled=-5.5349 gain=+0.0125 bits/token
+      decode sample: llillistorequmcoe rarequmibislloperef xiprilisprerofira
+Voynich A vs Italian LM                words= 11172 |U|=  97 |P|= 493 |S|= 423 LL=-5.4935 shuffled=-5.5071 gain=+0.0136 bits/token
+      decode sample: manquliacippostin aronooacolichiorora cheroaliestocolar
+Voynich B vs Latin LM                  words= 22586 |U|= 203 |P|= 643 |S|= 567 LL=-6.4442 shuffled=-6.4966 gain=+0.0524 bits/token
+      decode sample: quntisibuminurhom idisqunfllitq modiosamcintqum
+Voynich B vs Italian LM                words= 22586 |U|= 203 |P|= 643 |S|= 567 LL=-6.4099 shuffled=-6.4799 gain=+0.0700 bits/token
+      decode sample: costterzzzzacache labbentorignd esuivediarpecic

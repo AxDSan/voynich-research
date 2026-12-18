@@ -1,0 +1,235 @@
+pages with >= 80 words: 172; features: 188
+PCA explained variance: [0.206 0.097 0.063 0.048 0.04  0.033]
+2-means vs Currier A/B agreement: 0.980 on 148 pages
+ k=2 inertia=26.167
+    cluster 0 {'astro-cosmo/?/1': 1, 'astro-cosmo/?/4': 7, 'astro-cosmo/B/2': 3, 'astro-cosmo/B/4': 1, 'bio/B/2': 19, 'herbal/B/2': 19, 'herbal/B/3': 3, 'herbal/B/5': 5, 'pharma/A/1': 1, 'stars/A/3': 2, 'stars/B/2': 1, 'stars/B/3': 22, 'text/B/2': 4, 'text/B/5': 1, 'zodiac/?/4': 12}
+    cluster 1 {'astro-cosmo/?/4': 4, 'herbal/A/1': 51, 'pharma/A/1': 15, 'text/A/1': 1}
+ k=3 inertia=23.644
+    cluster 0 {'astro-cosmo/?/1': 1, 'astro-cosmo/?/4': 11, 'astro-cosmo/B/4': 1, 'herbal/A/1': 4, 'herbal/B/2': 1, 'herbal/B/5': 2, 'pharma/A/1': 16, 'stars/A/3': 2, 'zodiac/?/4': 12}
+    cluster 1 {'herbal/A/1': 47, 'text/A/1': 1}
+    cluster 2 {'astro-cosmo/B/2': 3, 'bio/B/2': 19, 'herbal/B/2': 18, 'herbal/B/3': 3, 'herbal/B/5': 3, 'stars/B/2': 1, 'stars/B/3': 22, 'text/B/2': 4, 'text/B/5': 1}
+ k=4 inertia=22.222
+    cluster 0 {'astro-cosmo/?/1': 1, 'astro-cosmo/?/4': 8, 'astro-cosmo/B/4': 1, 'herbal/B/2': 1, 'stars/A/3': 2, 'zodiac/?/4': 12}
+    cluster 1 {'astro-cosmo/B/2': 3, 'bio/B/2': 19, 'herbal/B/2': 18, 'herbal/B/3': 3, 'herbal/B/5': 5, 'stars/B/2': 1, 'stars/B/3': 22, 'text/B/2': 4, 'text/B/5': 1}
+    cluster 2 {'herbal/A/1': 38, 'text/A/1': 1}
+    cluster 3 {'astro-cosmo/?/4': 3, 'herbal/A/1': 13, 'pharma/A/1': 16}
+ k=5 inertia=20.875
+    cluster 0 {'bio/B/2': 19, 'herbal/B/5': 1, 'stars/B/3': 7, 'text/B/2': 1}
+    cluster 1 {'herbal/A/1': 38, 'text/A/1': 1}
+    cluster 2 {'astro-cosmo/?/1': 1, 'astro-cosmo/?/4': 7, 'stars/A/3': 1, 'zodiac/?/4': 12}
+    cluster 3 {'astro-cosmo/?/4': 4, 'herbal/A/1': 13, 'pharma/A/1': 16}
+    cluster 4 {'astro-cosmo/B/2': 3, 'astro-cosmo/B/4': 1, 'herbal/B/2': 19, 'herbal/B/3': 3, 'herbal/B/5': 4, 'stars/A/3': 1, 'stars/B/2': 1, 'stars/B/3': 15, 'text/B/2': 3, 'text/B/5': 1}
+ k=6 inertia=20.163
+    cluster 0 {'herbal/B/2': 8, 'herbal/B/5': 5, 'text/B/5': 1}
+    cluster 1 {'herbal/A/1': 38, 'text/A/1': 1}
+    cluster 2 {'astro-cosmo/?/1': 1, 'astro-cosmo/?/4': 8, 'stars/A/3': 1, 'zodiac/?/4': 12}
+    cluster 3 {'bio/B/2': 19, 'stars/B/3': 7, 'text/B/2': 1}
+    cluster 4 {'astro-cosmo/?/4': 3, 'herbal/A/1': 13, 'pharma/A/1': 16}
+    cluster 5 {'astro-cosmo/B/2': 3, 'astro-cosmo/B/4': 1, 'herbal/B/2': 11, 'herbal/B/3': 3, 'stars/A/3': 1, 'stars/B/2': 1, 'stars/B/3': 15, 'text/B/2': 3}
+PERMANOVA language        R2=0.239 (null 0.012) p=0.001 levels=3
+PERMANOVA scribe          R2=0.264 (null 0.023) p=0.001 levels=5
+PERMANOVA section         R2=0.247 (null 0.035) p=0.001 levels=7
+PERMANOVA scribe+section  R2=0.391 (null 0.082) p=0.001 levels=15
+
+groups (section, lang, scribe): pages
+   ('astro-cosmo', '?', '4') 11
+   ('bio', 'B', '2') 19
+   ('herbal', 'A', '1') 51
+   ('herbal', 'B', '2') 19
+   ('herbal', 'B', '5') 5
+   ('pharma', 'A', '1') 16
+   ('stars', 'B', '3') 22
+   ('text', 'B', '2') 4
+   ('zodiac', '?', '4') 12
+
+centroid Hellinger distances (diag = split-half within-group baseline):
+                           astro-cosmo     bio/B/2  herbal/A/1  herbal/B/2  herbal/B/5  pharma/A/1   stars/B/3    text/B/2  zodiac/?/4
+astro-cosmo/?/4                  0.224       0.518       0.393       0.365       0.402       0.326       0.410       0.424       0.308
+bio/B/2                          0.517       0.113       0.540       0.350       0.411       0.471       0.285       0.308       0.540
+herbal/A/1                       0.393       0.539       0.116       0.433       0.511       0.318       0.466       0.447       0.503
+herbal/B/2                       0.367       0.349       0.433       0.167       0.310       0.395       0.278       0.266       0.424
+herbal/B/5                       0.400       0.416       0.510       0.308       0.390       0.460       0.367       0.388       0.463
+pharma/A/1                       0.328       0.471       0.318       0.394       0.459       0.160       0.403       0.416       0.426
+stars/B/3                        0.411       0.284       0.466       0.276       0.367       0.401       0.108       0.226       0.427
+text/B/2                         0.424       0.311       0.449       0.262       0.386       0.416       0.224       0.287       0.442
+zodiac/?/4                       0.308       0.542       0.504       0.423       0.463       0.426       0.427       0.444       0.192
+
+A tokens 11499, B tokens 23949; shared types 1136 of A 3369 / B 5015
+most B-specific words: qokeedy(0/307) chedy(1/497) otedy(0/160) okedy(0/115) qokedy(1/275) qotedy(0/89) shedy(2/424) qoteedy(0/76) keedy(0/62) opchedy(0/50) qokchdy(0/49) lkaiin(0/48) kedy(0/47) olkeedy(0/45) lshedy(0/40) tedy(0/40) lchedy(1/115) oteedy(1/97) qokain(4/275) sheedy(1/81) qotar(1/63) okeedy(2/104) kain(1/42) otain(3/92) qokchedy(1/39) qotain(2/58) qol(6/136) lchey(2/47) checkhy(2/46) shdy(2/41)
+most A-specific words: qotol(22/22) dy(125/114) dam(43/38) otol(39/30) dol(62/45) qokchy(41/26) daiin(499/313) cheor(51/31) s(200/111) chodaiin(30/15) okeol(38/19) okol(44/22) shy(63/31) dor(45/22) shol(118/58) d(38/17) qokeol(34/15) otchy(29/12) shor(69/27) chol(276/99) chy(111/36) cthey(37/11) cho(56/16) chaiin(38/10) qotchy(49/13) chor(179/27) sho(103/15) cthy(94/6) cthol(52/3) cthor(41/2)
+endings[2] B-specific: ed(0/8) dy(67/236) ar(47/81) al(37/59) ir(12/17) ey(84/111) in(148/166) am(18/20) es(7/8) ky(19/19) eo(11/11) ry(8/6) | A-specific: ry(8/6) ly(14/10) ty(15/10) ol(140/70) ls(5/2) hy(91/42) os(14/6) od(9/4) or(100/39) an(6/2) om(10/2) ho(27/3)
+endings[3] B-specific: edy(2/170) hdy(2/28) qol(1/6) tar(3/11) kar(5/19) ain(22/58) kal(6/16) tal(4/8) lor(2/5) eky(3/5) eeo(2/5) kam(2/4) | A-specific: dol(7/3) shy(13/5) tol(10/3) tor(5/2) eor(20/6) kol(13/4) kor(7/2) chy(47/13) cho(12/2) hol(63/9) hor(46/5) sho(13/1)
+
+page PC1 ('B-ness') in manuscript order:
+  f1r     text        L=A H=1 pc1=-0.252 ######
+  f1v     herbal      L=A H=1 pc1=-0.281 ####
+  f2r     herbal      L=A H=1 pc1=-0.284 ####
+  f3r     herbal      L=A H=1 pc1=-0.217 ########
+  f3v     herbal      L=A H=1 pc1=-0.302 ##
+  f4v     herbal      L=A H=1 pc1=-0.258 #####
+  f6r     herbal      L=A H=1 pc1=-0.350 
+  f6v     herbal      L=A H=1 pc1=-0.284 ####
+  f8r     herbal      L=A H=1 pc1=-0.240 ######
+  f8v     herbal      L=A H=1 pc1=-0.278 ####
+  f9r     herbal      L=A H=1 pc1=-0.295 ###
+  f9v     herbal      L=A H=1 pc1=-0.265 #####
+  f10r    herbal      L=A H=1 pc1=-0.310 ##
+  f15r    herbal      L=A H=1 pc1=-0.285 ####
+  f16r    herbal      L=A H=1 pc1=-0.206 ########
+  f17v    herbal      L=A H=1 pc1=-0.235 #######
+  f18r    herbal      L=A H=1 pc1=-0.281 ####
+  f20r    herbal      L=A H=1 pc1=-0.243 ######
+  f20v    herbal      L=A H=1 pc1=-0.280 ####
+  f21r    herbal      L=A H=1 pc1=-0.214 ########
+  f22r    herbal      L=A H=1 pc1=-0.292 ###
+  f23r    herbal      L=A H=1 pc1=-0.162 ###########
+  f23v    herbal      L=A H=1 pc1=-0.218 ########
+  f24r    herbal      L=A H=1 pc1=-0.212 ########
+  f24v    herbal      L=A H=1 pc1=-0.306 ##
+  f26r    herbal      L=B H=2 pc1=+0.182 #################################
+  f26v    herbal      L=B H=2 pc1=+0.166 ################################
+  f27r    herbal      L=A H=1 pc1=-0.247 ######
+  f29v    herbal      L=A H=1 pc1=-0.308 ##
+  f30r    herbal      L=A H=1 pc1=-0.220 ########
+  f31r    herbal      L=B H=2 pc1=+0.163 ###############################
+  f31v    herbal      L=B H=2 pc1=+0.104 ############################
+  f32v    herbal      L=A H=1 pc1=-0.306 ##
+  f33v    herbal      L=B H=2 pc1=+0.056 #########################
+  f34r    herbal      L=B H=2 pc1=+0.118 #############################
+  f34v    herbal      L=B H=2 pc1=+0.183 #################################
+  f35r    herbal      L=A H=1 pc1=-0.213 ########
+  f35v    herbal      L=A H=1 pc1=-0.315 ##
+  f37v    herbal      L=A H=1 pc1=-0.313 ##
+  f39r    herbal      L=B H=2 pc1=+0.140 ##############################
+  f39v    herbal      L=B H=2 pc1=+0.093 ###########################
+  f40r    herbal      L=B H=2 pc1=+0.094 ###########################
+  f40v    herbal      L=B H=2 pc1=+0.144 ##############################
+  f41r    herbal      L=B H=5 pc1=+0.279 #######################################
+  f42r    herbal      L=A H=1 pc1=-0.307 ##
+  f42v    herbal      L=A H=1 pc1=-0.207 ########
+  f43r    herbal      L=B H=2 pc1=+0.139 ##############################
+  f43v    herbal      L=B H=2 pc1=+0.155 ###############################
+  f44v    herbal      L=A H=1 pc1=-0.221 #######
+  f45r    herbal      L=A H=1 pc1=-0.178 ##########
+  f45v    herbal      L=A H=1 pc1=-0.269 #####
+  f46r    herbal      L=B H=2 pc1=+0.118 #############################
+  f46v    herbal      L=B H=2 pc1=+0.177 ################################
+  f47v    herbal      L=A H=1 pc1=-0.228 #######
+  f48r    herbal      L=B H=5 pc1=+0.164 ###############################
+  f48v    herbal      L=B H=5 pc1=+0.199 ##################################
+  f49r    herbal      L=A H=1 pc1=-0.303 ##
+  f49v    herbal      L=A H=1 pc1=-0.289 ###
+  f50r    herbal      L=B H=2 pc1=+0.150 ###############################
+  f50v    herbal      L=B H=2 pc1=+0.142 ##############################
+  f51r    herbal      L=A H=1 pc1=-0.133 #############
+  f51v    herbal      L=A H=1 pc1=-0.155 ############
+  f54r    herbal      L=A H=1 pc1=-0.257 #####
+  f54v    herbal      L=A H=1 pc1=-0.138 #############
+  f55r    herbal      L=B H=2 pc1=+0.042 ########################
+  f55v    herbal      L=B H=2 pc1=+0.115 ############################
+  f56r    herbal      L=A H=1 pc1=-0.261 #####
+  f56v    herbal      L=A H=1 pc1=-0.281 ####
+  f57r    herbal      L=B H=5 pc1=+0.081 ##########################
+  f57v    astro-cosmo L=? H=1 pc1=+0.019 ######################
+  f58r    stars       L=A H=3 pc1=-0.025 ####################
+  f58v    stars       L=A H=3 pc1=+0.045 ########################
+  f66r    text        L=B H=5 pc1=+0.116 ############################
+  f66v    herbal      L=B H=5 pc1=+0.047 ########################
+  f67r1   astro-cosmo L=? H=4 pc1=+0.023 #######################
+  f67r2   astro-cosmo L=? H=4 pc1=-0.085 ################
+  f68r2   astro-cosmo L=? H=4 pc1=-0.111 ##############
+  f68r3   astro-cosmo L=? H=4 pc1=-0.039 ###################
+  f68v3   astro-cosmo L=? H=4 pc1=-0.054 ##################
+  f68v2   astro-cosmo L=? H=4 pc1=+0.026 #######################
+  f68v1   astro-cosmo L=? H=4 pc1=-0.043 ###################
+  f69r    astro-cosmo L=? H=4 pc1=-0.054 ##################
+  f69v    astro-cosmo L=? H=4 pc1=-0.025 ####################
+  f70r1   astro-cosmo L=? H=4 pc1=-0.018 ####################
+  f70r2   astro-cosmo L=? H=4 pc1=-0.025 ####################
+  f70v2   zodiac      L=? H=4 pc1=+0.030 #######################
+  f70v1   zodiac      L=? H=4 pc1=-0.007 #####################
+  f71r    zodiac      L=? H=4 pc1=+0.019 ######################
+  f71v    zodiac      L=? H=4 pc1=-0.036 ###################
+  f72r1   zodiac      L=? H=4 pc1=+0.009 ######################
+  f72r2   zodiac      L=? H=4 pc1=+0.044 ########################
+  f72r3   zodiac      L=? H=4 pc1=+0.023 #######################
+  f72v3   zodiac      L=? H=4 pc1=+0.075 ##########################
+  f72v2   zodiac      L=? H=4 pc1=+0.087 ###########################
+  f72v1   zodiac      L=? H=4 pc1=+0.070 ##########################
+  f73r    zodiac      L=? H=4 pc1=+0.142 ##############################
+  f73v    zodiac      L=? H=4 pc1=+0.109 ############################
+  f75r    bio         L=B H=2 pc1=+0.291 #######################################
+  f75v    bio         L=B H=2 pc1=+0.265 ######################################
+  f76r    text        L=B H=2 pc1=+0.271 ######################################
+  f76v    bio         L=B H=2 pc1=+0.282 #######################################
+  f77r    bio         L=B H=2 pc1=+0.280 #######################################
+  f77v    bio         L=B H=2 pc1=+0.253 #####################################
+  f78r    bio         L=B H=2 pc1=+0.275 ######################################
+  f78v    bio         L=B H=2 pc1=+0.269 ######################################
+  f79r    bio         L=B H=2 pc1=+0.190 #################################
+  f79v    bio         L=B H=2 pc1=+0.293 ########################################
+  f80r    bio         L=B H=2 pc1=+0.224 ###################################
+  f80v    bio         L=B H=2 pc1=+0.231 ####################################
+  f81r    bio         L=B H=2 pc1=+0.265 ######################################
+  f81v    bio         L=B H=2 pc1=+0.268 ######################################
+  f82r    bio         L=B H=2 pc1=+0.270 ######################################
+  f82v    bio         L=B H=2 pc1=+0.270 ######################################
+  f83r    bio         L=B H=2 pc1=+0.276 ######################################
+  f83v    bio         L=B H=2 pc1=+0.268 ######################################
+  f84r    bio         L=B H=2 pc1=+0.261 #####################################
+  f84v    bio         L=B H=2 pc1=+0.270 ######################################
+  f85r1   text        L=B H=2 pc1=+0.141 ##############################
+  f85r2   astro-cosmo L=B H=2 pc1=+0.130 #############################
+  fRos    astro-cosmo L=B H=4 pc1=+0.114 ############################
+  f86v4   astro-cosmo L=B H=2 pc1=+0.107 ############################
+  f86v6   text        L=B H=2 pc1=+0.112 ############################
+  f86v5   text        L=B H=2 pc1=+0.064 #########################
+  f86v3   astro-cosmo L=B H=2 pc1=+0.125 #############################
+  f87r    herbal      L=A H=1 pc1=-0.200 #########
+  f87v    herbal      L=A H=1 pc1=-0.137 #############
+  f88r    pharma      L=A H=1 pc1=-0.138 #############
+  f88v    pharma      L=A H=1 pc1=-0.003 #####################
+  f89r1   pharma      L=A H=1 pc1=-0.068 #################
+  f89r2   pharma      L=A H=1 pc1=-0.058 ##################
+  f89v2   pharma      L=A H=1 pc1=-0.113 ##############
+  f89v1   pharma      L=A H=1 pc1=-0.109 ###############
+  f90v1   herbal      L=A H=1 pc1=-0.108 ###############
+  f93r    herbal      L=A H=1 pc1=-0.247 ######
+  f93v    herbal      L=A H=1 pc1=-0.198 #########
+  f94v    herbal      L=B H=3 pc1=+0.136 ##############################
+  f95r1   herbal      L=B H=3 pc1=+0.116 #############################
+  f95v1   herbal      L=B H=3 pc1=+0.105 ############################
+  f96r    herbal      L=A H=1 pc1=-0.246 ######
+  f99r    pharma      L=A H=1 pc1=-0.084 ################
+  f99v    pharma      L=A H=1 pc1=-0.048 ##################
+  f100r   pharma      L=A H=1 pc1=-0.134 #############
+  f100v   pharma      L=A H=1 pc1=-0.129 #############
+  f101r   pharma      L=A H=1 pc1=-0.157 ############
+  f101v   pharma      L=A H=1 pc1=-0.111 ##############
+  f102r1  pharma      L=A H=1 pc1=-0.076 #################
+  f102r2  pharma      L=A H=1 pc1=-0.077 ################
+  f102v2  pharma      L=A H=1 pc1=-0.068 #################
+  f102v1  pharma      L=A H=1 pc1=-0.062 #################
+  f103r   stars       L=B H=3 pc1=+0.250 #####################################
+  f103v   stars       L=B H=3 pc1=+0.257 #####################################
+  f104r   stars       L=B H=3 pc1=+0.137 ##############################
+  f104v   stars       L=B H=3 pc1=+0.123 #############################
+  f105r   stars       L=B H=3 pc1=+0.187 #################################
+  f105v   stars       L=B H=3 pc1=+0.123 #############################
+  f106r   stars       L=B H=3 pc1=+0.159 ###############################
+  f106v   stars       L=B H=3 pc1=+0.129 #############################
+  f107r   stars       L=B H=3 pc1=+0.144 ##############################
+  f107v   stars       L=B H=3 pc1=+0.191 #################################
+  f108r   stars       L=B H=3 pc1=+0.266 ######################################
+  f108v   stars       L=B H=3 pc1=+0.287 #######################################
+  f111r   stars       L=B H=3 pc1=+0.273 ######################################
+  f111v   stars       L=B H=3 pc1=+0.255 #####################################
+  f112r   stars       L=B H=3 pc1=+0.226 ###################################
+  f112v   stars       L=B H=3 pc1=+0.205 ##################################
+  f113r   stars       L=B H=3 pc1=+0.107 ############################
+  f113v   stars       L=B H=3 pc1=+0.156 ###############################
+  f114r   stars       L=B H=3 pc1=+0.134 ##############################
+  f114v   stars       L=B H=3 pc1=+0.135 ##############################
+  f115r   stars       L=B H=2 pc1=+0.113 ############################
+  f115v   stars       L=B H=3 pc1=+0.181 #################################
+  f116r   stars       L=B H=3 pc1=+0.242 ####################################

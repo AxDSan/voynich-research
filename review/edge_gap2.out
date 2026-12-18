@@ -1,0 +1,23 @@
+tokens with clean ink extents: 27871 of 33437
+ink pairs: 19240 Counter({('B', 'certain'): 12939, ('A', 'certain'): 5288, ('B', 'uncertain'): 724, ('A', 'uncertain'): 289})
+[ink A] n=5288 edges=[-0.93, 0.71, 0.96, 1.22, 1.63, 5.93]
+   Q1 n=1058 MI_corr=0.231
+   Q2 n=1057 MI_corr=0.100
+   Q3 n=1058 MI_corr=0.125
+   Q4 n=1057 MI_corr=0.069
+   Q5 n=1058 MI_corr=0.069
+[ink B] n=12939 edges=[-1.0, 0.69, 0.94, 1.17, 1.49, 4.82]
+   Q1 n=2588 MI_corr=0.402
+   Q2 n=2588 MI_corr=0.254
+   Q3 n=2586 MI_corr=0.204
+   Q4 n=2588 MI_corr=0.138
+   Q5 n=2589 MI_corr=0.113
+pairs dropped for null box (any strictness): 55
+selection: included n=25925, excluded-by-strict/alpha n=1283 (both single-box, same-line, trimmed gap)
+  mean gap included 0.453  excluded 0.452;  frac gap<0.2 included 0.088 excluded 0.105
+B certain pairs total 16981
+B certain pairs: all P* loci n=16981 MI=0.212; P0/P1 only n=16859 MI=0.212
+null N=150: corrected MI mean=-0.0104 sd=0.0499 (20 reps)
+null N=500: corrected MI mean=+0.0034 sd=0.0188 (20 reps)
+null N=2000: corrected MI mean=+0.0000 sd=0.0082 (20 reps)
+null N=8000: corrected MI mean=-0.0003 sd=0.0022 (20 reps)

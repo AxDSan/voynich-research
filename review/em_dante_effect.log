@@ -1,0 +1,8 @@
+disjoint pool lines: 8536 using 5406
+OVERLAP Dante LM                       words= 41110 |U|= 165 |P|= 131 |S|= 129 LL=-5.8554 shuffled=-6.2767 gain=+0.4213 bits/token  LETTER ACCURACY=0.961
+      decode sample: chesonquincentroselunghiatibasti etternalmenteacotestolavoro latinsiagnoichetuvessiguasti
+RESULT overlap keys: ['P', 'S', 'U', 'gain', 'letter_accuracy', 'll', 'll_shuffled', 'n_tokens', 'n_words', 'restarts', 'sample']
+RESULT overlap: {'n_words': 41110, 'n_tokens': 61397, 'U': 165, 'P': 131, 'S': 129, 'll': -5.8554279818851604, 'll_shuffled': -6.2767181973410375, 'gain': 0.4212902154558771, 'letter_accuracy': 0.9611745776347547}
+DISJOINT Dante LM                      words= 41110 |U|= 165 |P|= 131 |S|= 129 LL=-5.8573 shuffled=-6.2769 gain=+0.4196 bits/token  LETTER ACCURACY=0.961
+      decode sample: chesonquincentroselunghiatibasti etternalmenteacotestolavoro latinsiamnoichetuvessiguasti
+RESULT disjoint: {'n_words': 41110, 'n_tokens': 61397, 'U': 165, 'P': 131, 'S': 129, 'll': -5.857268404931482, 'll_shuffled': -6.276908081019175, 'gain': 0.4196396760876935, 'letter_accuracy': 0.9609332260659694}

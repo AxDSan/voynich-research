@@ -1,0 +1,4 @@
+paragraphs= 707 lines= 3953 words= 34165
+LINE folds: H_real=15.221449 H_lineShuf=16.117583 I_order=0.896134
+PARA folds: H_real=15.263983 H_lineShuf=16.132835 I_order=0.868851
+leakage delta (para - line): H_real +0.042535 I_order -0.027283

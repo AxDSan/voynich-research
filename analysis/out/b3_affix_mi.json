@@ -1,0 +1,83 @@
+{
+ "Naibbe(Latin) published": {
+  "n_within": 18047,
+  "n_across": 33731,
+  "mi_within": 0.38412232695252535,
+  "mi_across": 0.27844904942553284,
+  "U": 121,
+  "P": 132,
+  "S": 132
+ },
+ "Naibbe(Latin) relabelled": {
+  "n_within": 17634,
+  "n_across": 33753,
+  "mi_within": 0.357993079275185,
+  "mi_across": 0.3058973958917127,
+  "U": 145,
+  "P": 132,
+  "S": 130
+ },
+ "Naibbe(Italian) relabelled": {
+  "n_within": 20287,
+  "n_across": 38910,
+  "mi_within": 0.37863167300668743,
+  "mi_across": 0.32454540932030784,
+  "U": 165,
+  "P": 131,
+  "S": 129
+ },
+ "Naibbe-XL T=6 (Latin, Voynich-B affixes)": {
+  "n_within": 17728,
+  "n_across": 33665,
+  "mi_within": 0.34306091565557967,
+  "mi_across": 0.29178686602044535,
+  "U": 136,
+  "P": 132,
+  "S": 133
+ },
+ "Naibbe-XL T=20 (Latin, Voynich-B affixes)": {
+  "n_within": 18129,
+  "n_across": 33586,
+  "mi_within": 0.11185949399301709,
+  "mi_across": 0.12744017384540623,
+  "U": 161,
+  "P": 428,
+  "S": 424
+ },
+ "Self-citation generator": {
+  "n_within": 16326,
+  "n_across": 33707,
+  "mi_within": 0.2764117416778294,
+  "mi_across": 0.10274905505395143,
+  "U": 303,
+  "P": 559,
+  "S": 430
+ },
+ "Voynich A": {
+  "n_within": 8686,
+  "n_across": 9638,
+  "mi_within": 0.23102958627772105,
+  "mi_across": 0.1614639871239214,
+  "U": 97,
+  "P": 493,
+  "S": 423
+ },
+ "Voynich B": {
+  "n_within": 10594,
+  "n_across": 20212,
+  "mi_within": 0.42441744435316553,
+  "mi_across": 0.22717648462645185,
+  "U": 203,
+  "P": 643,
+  "S": 567
+ },
+ "Voynich B (uncertain spaces joined)": {
+  "n_within": 10558,
+  "n_across": 18613,
+  "mi_within": 0.42835181636005804,
+  "mi_across": 0.17317737178697862,
+  "U": 207,
+  "P": 827,
+  "S": 714
+ }
+}

@@ -1,0 +1,66 @@
+paragraph tokens 34486; with a darkness residual 31709; glyph composition explains R2=0.041 of the page-detrended contrast
+
+== charge signal: 26091 within-line increments, robust SD 0.0375; skewness +0.357 [+0.282, +0.436] (page bootstrap)
+   upward / downward jumps beyond 2, 3, 4 SD: {2: '1379/968 ratio 1.42', 3: '443/242 ratio 1.83', 4: '126/57 ratio 2.21'}
+   autocorrelation of the residual at lags 1,2,3,5,8: [0.359, 0.174, 0.101, 0.058, 0.064]
+
+== events at 2.0 SD of the step statistic (SD 0.0346): 1062 dips, 692 drops among 27224 positions (one dip per 25.6 words)
+   mean residual around a dip (offsets -6..+6, sign-flipped for drops): -0.004 -0.005 -0.008 -0.014 -0.045 -0.051 +0.048 +0.046 +0.016 +0.009 +0.009 +0.006 +0.002
+   mean residual around a drop (offsets -6..+6, sign-flipped for drops): -0.002 -0.004 -0.004 -0.003 -0.050 -0.041 +0.039 +0.050 +0.005 -0.003 -0.000 -0.002 -0.000
+
+== where dips fall (share of positions that start a dip | a drop)
+   certain          n= 22297  dip   3.7%   drop   2.3%
+   line             n=  3043  dip   6.0%   drop   3.5%
+   uncertain        n=  1242  dip   2.5%   drop   3.6%
+   after a drawing  n=   591  dip   5.2%   drop   4.2%
+
+== [A] 6395 within-line pairs with a certain space; 290 straddle a dip, 219 a drop
+   mean PMI (bits) by gap quintile, all pairs: +0.143 +0.154 +0.080 +0.056 +0.022
+   share of pairs that straddle a dip, by gap quintile: 4.1% 3.9% 3.7% 5.3% 5.7%
+   dip: mean PMI +0.088 vs others +0.091; gap-stratified difference +0.005 [-0.084, +0.090]
+         shuffle-corrected MI of the 290 dip pairs +0.087; gap-matched samples of other pairs +0.085 ± 0.041
+   drop: mean PMI +0.101 vs others +0.091; gap-stratified difference +0.009 [-0.064, +0.082]
+         shuffle-corrected MI of the 219 drop pairs +0.153; gap-matched samples of other pairs +0.081 ± 0.048
+   mean PMI by upward step size (below median, 50-80%, 80-95%, top 5%): +0.089 +0.090 +0.099 +0.095
+   first glyph after a dip vs other pairs: q 13.4/11.3%  o 19.3/16.7%  y 4.5/4.2%  d 12.4/14.4%  ch 25.2/22.0%  sh 7.2/9.9%  k 4.1/3.6%  t 1.7/2.0%  s 4.8/3.6%  a 1.0/2.2%  l 0.3/0.5%
+
+== [B] 15833 within-line pairs with a certain space; 523 straddle a dip, 293 a drop
+   mean PMI (bits) by gap quintile, all pairs: +0.375 +0.277 +0.208 +0.113 +0.042
+   share of pairs that straddle a dip, by gap quintile: 2.5% 3.2% 3.2% 3.3% 4.3%
+   dip: mean PMI -0.006 vs others +0.212; gap-stratified difference -0.198 [-0.264, -0.137]
+         shuffle-corrected MI of the 523 dip pairs +0.039; gap-matched samples of other pairs +0.188 ± 0.035
+   drop: mean PMI +0.194 vs others +0.212; gap-stratified difference -0.028 [-0.118, +0.070]
+         shuffle-corrected MI of the 293 drop pairs +0.171; gap-matched samples of other pairs +0.214 ± 0.049
+   mean PMI by upward step size (below median, 50-80%, 80-95%, top 5%): +0.237 +0.201 +0.163 +0.024
+   first glyph after a dip vs other pairs: q 27.0/20.9%  o 35.4/24.5%  y 2.7/2.4%  d 4.6/5.6%  ch 11.7/16.9%  sh 3.8/9.8%  k 2.5/2.3%  t 1.5/1.5%  s 1.0/1.4%  a 4.0/5.5%  l 3.8/5.7%
+
+== [AB] 22228 within-line pairs with a certain space; 813 straddle a dip, 512 a drop
+   mean PMI (bits) by gap quintile, all pairs: +0.291 +0.242 +0.171 +0.111 +0.035
+   share of pairs that straddle a dip, by gap quintile: 3.2% 3.4% 3.2% 4.0% 4.5%
+   dip: mean PMI +0.028 vs others +0.178; gap-stratified difference -0.138 [-0.197, -0.084]
+         shuffle-corrected MI of the 813 dip pairs +0.069; gap-matched samples of other pairs +0.160 ± 0.024
+   drop: mean PMI +0.154 vs others +0.178; gap-stratified difference -0.032 [-0.093, +0.032]
+         shuffle-corrected MI of the 512 drop pairs +0.161; gap-matched samples of other pairs +0.169 ± 0.033
+   mean PMI by upward step size (below median, 50-80%, 80-95%, top 5%): +0.196 +0.167 +0.141 +0.047
+   first glyph after a dip vs other pairs: q 22.1/18.2%  o 29.6/22.3%  y 3.3/2.9%  d 7.4/8.1%  ch 16.5/18.4%  sh 5.0/9.8%  k 3.1/2.6%  t 1.6/1.7%  s 2.3/2.0%  a 3.0/4.5%  l 2.6/4.3%
+
+== robustness: gap-stratified effect on the mean PMI of the pair (bits) [95% page bootstrap]
+   variant                                       dips   effect at dips                drops   effect at drops
+   B, 1.5 SD                                      945   -0.170 [-0.219, -0.121]       770   -0.015 [-0.074, +0.041]   (all pairs +0.204; if the first glyph ignored the previous word -0.010)
+   B, 2 SD (main)                                 523   -0.198 [-0.260, -0.134]       293   -0.028 [-0.127, +0.069]   (all pairs +0.204; if the first glyph ignored the previous word -0.011)
+   B, 2.5 SD                                      291   -0.222 [-0.319, -0.132]       115   -0.018 [-0.135, +0.113]   (all pairs +0.204; if the first glyph ignored the previous word -0.010)
+   B, 3 SD                                        141   -0.363 [-0.504, -0.225]        39   -0.058 [-0.247, +0.121]   (all pairs +0.204; if the first glyph ignored the previous word -0.009)
+   B, word-type means removed                     505   -0.215 [-0.294, -0.140]       275   -0.025 [-0.107, +0.055]   (all pairs +0.204; if the first glyph ignored the previous word -0.010)
+   B, pair's own two words left out               354   -0.023 [-0.098, +0.049]       233   -0.023 [-0.115, +0.068]   (all pairs +0.204; if the first glyph ignored the previous word -0.009)
+   B, scribe 2                                    222   -0.265 [-0.376, -0.166]       104   -0.096 [-0.272, +0.058]   (all pairs +0.223; if the first glyph ignored the previous word -0.013)
+   B, scribe 3                                    265   -0.181 [-0.275, -0.095]       157   +0.020 [-0.103, +0.145]   (all pairs +0.192; if the first glyph ignored the previous word -0.013)
+   A (scribe 1), 1.5 SD                           486   +0.004 [-0.079, +0.075]       432   -0.044 [-0.106, +0.015]   (all pairs +0.091; if the first glyph ignored the previous word -0.019)
+   A (scribe 1), 2 SD                             290   +0.005 [-0.090, +0.097]       219   +0.009 [-0.070, +0.087]   (all pairs +0.091; if the first glyph ignored the previous word -0.021)
+   A (scribe 1), 3 SD                              69   -0.024 [-0.231, +0.202]        51   +0.066 [-0.071, +0.183]   (all pairs +0.091; if the first glyph ignored the previous word -0.022)
+   mean PMI of the pair that ends 4 words before ... 4 words after a dip: +0.181 +0.185 +0.162 +0.192 -0.006 +0.235 +0.279 +0.183 +0.226
+   mean PMI of the pair that ends 4 words before ... 4 words after a drop: +0.208 +0.120 +0.160 +0.231 +0.194 +0.109 +0.170 +0.143 +0.248
+   dips split by the ink level just before (driest third first): level -0.086: PMI -0.115 (n=175)  level -0.050: PMI +0.070 (n=174)  level -0.019: PMI +0.028 (n=174)
+   by gap quintile, dip pairs vs others: -0.104/+0.387 (n=81)  +0.162/+0.281 (n=100)  +0.078/+0.212 (n=106)  -0.146/+0.122 (n=99)  -0.033/+0.046 (n=137)
+   dip   pairs: next word begins with q in 33.7% of cases after a word ending in y, 20.7% after any other ending
+   drop  pairs: next word begins with q in 27.1% of cases after a word ending in y, 5.5% after any other ending
+   other pairs: next word begins with q in 34.5% of cases after a word ending in y, 8.4% after any other ending

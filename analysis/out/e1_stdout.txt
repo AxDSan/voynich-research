@@ -1,0 +1,20 @@
+external PMI tables: Latin Vulgate NT 171406 pairs, English KJV NT 163666 pairs
+
+== PS101: 8423 word pairs with a measured space, 48 manuscripts, 772 distinct text positions; median space 0.57 character widths
+   (A) share of the variance of the within-manuscript space rank that belongs to the text position (ICC, 318 positions in >= 10 MSS): 0.195
+       mean space rank after a word of each class (0.5 = average): PREP 0.30 (n=857)  CONJcoord_7 0.35 (n=277)  NEG 0.42 (n=93)  VERpartpast 0.44 (n=193)  DETind 0.45 (n=122)  ADJ 0.47 (n=136)  DETposs 0.51 (n=579)  SUBST 0.51 (n=2416)  CONJsub 0.52 (n=400)  PRONpers 0.52 (n=766)  VERcjg 0.57 (n=1312)  CONJcoord 0.59 (n=479)  ADV 0.65 (n=417)
+   PS101 Latin, PMI from the Vulgate, 48 MSS      n=  8423  mean +0.005 [-0.025, +0.033]  by gap quintile: +0.035 +0.017 -0.004 -0.009 -0.015   slope per quintile -0.0127 [-0.0261, +0.0012]
+      of which manuscripts dated 1375 or later    n=  3808  mean +0.005 [-0.026, +0.036]  by gap quintile: +0.014 +0.025 -0.002 -0.009 -0.005   slope per quintile -0.0073 [-0.0229, +0.0079]
+      without pairs that begin with a preposition n=  7566  mean -0.010 [-0.035, +0.015]  by gap quintile: +0.001 -0.005 -0.015 -0.013 -0.016   slope per quintile -0.0041 [-0.0115, +0.0035]
+
+== GW: 4138 word pairs on one line, 20 pages; median gap 0.16 box heights; 554 pairs have punctuation between
+   GW English, PMI from the KJV                   n=  4138  mean +0.029 [+0.016, +0.042]  by gap quintile: +0.068 +0.014 +0.025 +0.047 -0.008   slope per quintile -0.0119 [-0.0239, +0.0006]
+      without pairs separated by punctuation      n=  3584  mean +0.035 [+0.021, +0.049]  by gap quintile: +0.062 +0.019 +0.030 +0.045 +0.015   slope per quintile -0.0068 [-0.0193, +0.0057]
+   GW English, PMI cross-fitted on GW itself      n=  4138  mean +0.075 [+0.047, +0.105]  by gap quintile: +0.122 +0.079 +0.071 +0.081 +0.024   slope per quintile -0.0194 [-0.0396, -0.0004]
+      without pairs separated by punctuation      n=  3584  mean +0.093 [+0.060, +0.125]  by gap quintile: +0.116 +0.088 +0.075 +0.115 +0.066   slope per quintile -0.0069 [-0.0302, +0.0151]
+       share of pairs with punctuation between, by gap quintile: 7% 10% 10% 13% 26%
+       mean gap rank after a function word 0.485 (n=1648) against 0.510 after other words
+
+== Voynich, same statistic (PMI cross-fitted by page, quintiles within dialect, certain spaces)
+   Voynich A                                      n=  7300  mean +0.094 [+0.077, +0.110]  by gap quintile: +0.167 +0.146 +0.075 +0.052 +0.027   slope per quintile -0.0373 [-0.0493, -0.0258]
+   Voynich B                                      n= 16981  mean +0.202 [+0.183, +0.221]  by gap quintile: +0.374 +0.266 +0.209 +0.110 +0.042   slope per quintile -0.0819 [-0.0947, -0.0697]

@@ -1,0 +1,77 @@
+== CIPHER of italian (T=6, 22516 words)
+      vs latin_pliny    K=22 LL=-5.9402 shuf=-6.1445 gain=+0.2043
+      vs italian        K=21 LL=-5.7780 shuf=-6.1295 gain=+0.3514  ACC=0.934  nqupartitoeglichiamatidioedesuoiffeigli edaensoldatodiquecosiritenevan
+      vs german_luther  K=24 LL=-5.9647 shuf=-6.1168 gain=+0.1521
+      vs english        K=24 LL=-5.9662 shuf=-6.1267 gain=+0.1604
+      vs greek          K=27 LL=-5.9317 shuf=-6.1287 gain=+0.1970
+      vs hebrew         K=27 LL=-6.0643 shuf=-6.1761 gain=+0.1118
+      vs arabic         K=31 LL=-6.0380 shuf=-6.1570 gain=+0.1190
+      vs turkish        K=23 LL=-5.9852 shuf=-6.1555 gain=+0.1703
+== CIPHER of italian (T=12, 22513 words)
+      vs italian        K=21 LL=-6.4784 shuf=-6.8234 gain=+0.3451  ACC=0.929  qumartitoeglichiamatiduedesuoifamigli edunsoldatodiquevesiritenevanode
+== CIPHER of german_luther (T=6, 22519 words)
+      vs latin_pliny    K=22 LL=-6.1268 shuf=-6.3273 gain=+0.2005
+      vs italian        K=21 LL=-6.1177 shuf=-6.3054 gain=+0.1877
+      vs german_luther  K=24 LL=-5.8579 shuf=-6.2746 gain=+0.4167  ACC=0.890  undessahenihnalledihzufddaundzusaron wohnetendiebekehretensihedemjerrn
+      vs english        K=24 LL=-6.0684 shuf=-6.2956 gain=+0.2272
+      vs greek          K=27 LL=-6.1030 shuf=-6.2999 gain=+0.1969
+      vs hebrew         K=27 LL=-6.2120 shuf=-6.3362 gain=+0.1242
+      vs arabic         K=31 LL=-6.1574 shuf=-6.3178 gain=+0.1604
+      vs turkish        K=23 LL=-6.1602 shuf=-6.3323 gain=+0.1721
+== CIPHER of german_luther (T=12, 22520 words)
+      vs german_luther  K=24 LL=-6.4361 shuf=-6.8704 gain=+0.4343  ACC=0.897  undessabenihnahaediezunddaundjusardn wohnetendiebetehretensichzudemher
+== CIPHER of hebrew (T=6, 22508 words)
+      vs latin_pliny    K=22 LL=-6.3568 shuf=-6.4220 gain=+0.0652
+      vs italian        K=21 LL=-6.3536 shuf=-6.4076 gain=+0.0540
+      vs german_luther  K=24 LL=-6.3195 shuf=-6.3854 gain=+0.0659
+      vs english        K=24 LL=-6.3243 shuf=-6.3974 gain=+0.0731
+      vs greek          K=27 LL=-6.3279 shuf=-6.4042 gain=+0.0763
+      vs hebrew         K=27 LL=-6.3047 shuf=-6.4181 gain=+0.1134  ACC=0.728  בירוכויםאתקראיהכםהזהולמיתוסאתהאהנהלהבבגםאתורים וישתומנוכלהשמעיםויאשרוה
+      vs arabic         K=31 LL=-6.3428 shuf=-6.4061 gain=+0.0633
+      vs turkish        K=23 LL=-6.3729 shuf=-6.4270 gain=+0.0541
+== CIPHER of hebrew (T=12, 22521 words)
+      vs hebrew         K=27 LL=-6.9418 shuf=-7.0197 gain=+0.0779  ACC=0.470  הברוכליראתעןאמהשרהיכהויםעןיאתהאיםהלהםמשראתוימר אמעלופנועלהםועברויאמרוה
+== CIPHER of arabic (T=6, 22527 words)
+      vs latin_pliny    K=22 LL=-6.5636 shuf=-6.6646 gain=+0.1010
+      vs italian        K=21 LL=-6.5494 shuf=-6.6441 gain=+0.0947
+      vs german_luther  K=24 LL=-6.5234 shuf=-6.6250 gain=+0.1017
+      vs english        K=24 LL=-6.5231 shuf=-6.6381 gain=+0.1150
+      vs greek          K=27 LL=-6.5368 shuf=-6.6401 gain=+0.1033
+      vs hebrew         K=27 LL=-6.5501 shuf=-6.6588 gain=+0.1088
+      vs arabic         K=31 LL=-6.4330 shuf=-6.6472 gain=+0.2143  ACC=0.778  خمنهالامالكثمبرة مطبوخامعالكراثينفعمنالداعضانحاماذاخلحفيها
+      vs turkish        K=23 LL=-6.5733 shuf=-6.6633 gain=+0.0900
+== CIPHER of arabic (T=12, 22527 words)
+      vs arabic         K=31 LL=-6.8565 shuf=-7.0898 gain=+0.2333  ACC=0.788  خمسهايامالروممرة مطبوخامزالكراثينفعمناوجاعالارحاماذاخلىفيها
+== CIPHER of turkish (T=6, 22523 words)
+      vs latin_pliny    K=22 LL=-6.0838 shuf=-6.3474 gain=+0.2636
+      vs italian        K=21 LL=-6.0680 shuf=-6.3398 gain=+0.2718
+      vs german_luther  K=24 LL=-6.0609 shuf=-6.3145 gain=+0.2536
+      vs english        K=24 LL=-6.1024 shuf=-6.3163 gain=+0.2139
+      vs greek          K=27 LL=-6.0276 shuf=-6.3258 gain=+0.2982
+      vs hebrew         K=27 LL=-6.2353 shuf=-6.3875 gain=+0.1522
+      vs arabic         K=31 LL=-6.2035 shuf=-6.3730 gain=+0.1695
+      vs turkish        K=23 LL=-5.9149 shuf=-6.3521 gain=+0.4372  ACC=0.899  bulunuyoruz icamancetrklsozalıpsoylededilanrınıninsanler
+== CIPHER of turkish (T=12, 22527 words)
+      vs turkish        K=23 LL=-6.5974 shuf=-7.0015 gain=+0.4041  ACC=0.848  bilunuyorız ızemenpetrastutemıpsoylededutanrınıninennler
+== CIPHER of greek (T=6, 22504 words)
+      vs latin_pliny    K=22 LL=-6.0773 shuf=-6.3150 gain=+0.2377
+      vs italian        K=21 LL=-6.0930 shuf=-6.3182 gain=+0.2252
+      vs german_luther  K=24 LL=-6.0559 shuf=-6.2914 gain=+0.2355
+      vs english        K=24 LL=-6.0848 shuf=-6.2960 gain=+0.2112
+      vs greek          K=27 LL=-5.8663 shuf=-6.3097 gain=+0.4433  ACC=0.935  τιναεαυτονμεγις διροσειστονπαντεναπομιπρουεωςμεγαλουλεγωντες
+      vs hebrew         K=27 LL=-6.1981 shuf=-6.3490 gain=+0.1509
+      vs arabic         K=31 LL=-6.1734 shuf=-6.3406 gain=+0.1672
+      vs turkish        K=23 LL=-6.0666 shuf=-6.3327 gain=+0.2661
+== CIPHER of greek (T=12, 22501 words)
+      vs greek          K=27 LL=-6.4634 shuf=-6.8844 gain=+0.4210  ACC=0.920  τιναεαυτονμεγαν ωπροσειδονκαντεςαπομιπρουεωςμεγατουλεγοντες
+== CIPHER of latin_pliny (T=6, 22517 words)
+      vs latin_pliny    K=22 LL=-5.8964 shuf=-6.1939 gain=+0.2976  ACC=0.925  fascemderbaesupinospaumamordicusampredensa indicemdetradianspheumideoq
+      vs italian        K=21 LL=-5.9683 shuf=-6.2062 gain=+0.2379
+      vs german_luther  K=24 LL=-6.0093 shuf=-6.1825 gain=+0.1732
+      vs english        K=24 LL=-6.0221 shuf=-6.1835 gain=+0.1614
+      vs greek          K=27 LL=-5.9911 shuf=-6.1888 gain=+0.1977
+      vs hebrew         K=27 LL=-6.1074 shuf=-6.2277 gain=+0.1202
+      vs arabic         K=31 LL=-6.1186 shuf=-6.2219 gain=+0.1033
+      vs turkish        K=23 LL=-6.0271 shuf=-6.2124 gain=+0.1853
+== CIPHER of latin_pliny (T=12, 22518 words)
+      vs latin_pliny    K=22 LL=-6.6095 shuf=-6.8980 gain=+0.2885  ACC=0.907  faspemverbaesepiiescaumamorvicusapprerensa indicemdetrabiadspecumideoq

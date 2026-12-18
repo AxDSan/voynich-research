@@ -1,0 +1,18 @@
+oracle       restart 0  LL=-6.0361  acc=0.0523
+oracle       restart 1  LL=-6.0215  acc=0.0039
+oracle       restart 2  LL=-6.0225  acc=0.0209
+oracle       restart 3  LL=-6.0208  acc=0.0072
+oracle       restart 4  LL=-5.7650  acc=0.9614
+oracle       restart 5  LL=-6.0236  acc=0.0219
+oracle       restart 6  LL=-6.0167  acc=0.0074
+oracle       restart 7  LL=-6.0188  acc=0.0077
+oracle       SELECTED (best LL) restart 4 LL=-5.7650 acc=0.9614
+segmenter    restart 0  LL=-5.7567  acc=0.9479
+segmenter    restart 1  LL=-5.7583  acc=0.9446
+segmenter    restart 2  LL=-5.9999  acc=0.0225
+segmenter    restart 3  LL=-5.9966  acc=0.0056
+segmenter    restart 4  LL=-5.9939  acc=0.0079
+segmenter    restart 5  LL=-5.7596  acc=0.9472
+segmenter    restart 6  LL=-5.9949  acc=0.0094
+segmenter    restart 7  LL=-5.7601  acc=0.9427
+segmenter    SELECTED (best LL) restart 0 LL=-5.7567 acc=0.9479

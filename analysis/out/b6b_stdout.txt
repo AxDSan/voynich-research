@@ -1,0 +1,4 @@
+surrogate of Voynich B, chained model vs latin_pliny: gain=+0.1755
+surrogate of Voynich B, chained model vs hebrew: gain=+0.1722
+surrogate of Voynich A, chained model vs latin_pliny: gain=+0.0951
+surrogate of Voynich A, chained model vs hebrew: gain=+0.0917

@@ -1,0 +1,45 @@
+== scribe1_herbalA (7927 words)
+      vs latin_pliny    K=22 LL=-5.3101 shuf=-5.3214 gain=+0.0113
+      vs italian        K=21 LL=-5.2882 shuf=-5.3078 gain=+0.0196
+      vs german_luther  K=24 LL=-5.2467 shuf=-5.2687 gain=+0.0220
+      vs french         K=24 LL=-5.2745 shuf=-5.2866 gain=+0.0121
+      vs hebrew         K=27 LL=-5.3209 shuf=-5.3348 gain=+0.0139
+      vs arabic         K=31 LL=-5.3020 shuf=-5.3225 gain=+0.0205
+      vs greek          K=27 LL=-5.2758 shuf=-5.3025 gain=+0.0267
+      vs turkish        K=23 LL=-5.3167 shuf=-5.3383 gain=+0.0216
+== scribe1_pharma (2297 words)
+      vs latin_pliny    K=22 LL=-5.0543 shuf=-5.0606 gain=+0.0063
+      vs italian        K=21 LL=-5.0416 shuf=-5.0449 gain=+0.0033
+      vs german_luther  K=24 LL=-4.9531 shuf=-4.9714 gain=+0.0183
+      vs french         K=24 LL=-5.0024 shuf=-5.0066 gain=+0.0042
+      vs hebrew         K=27 LL=-5.0714 shuf=-5.0742 gain=+0.0028
+      vs arabic         K=31 LL=-5.0340 shuf=-5.0510 gain=+0.0170
+      vs greek          K=27 LL=-4.9900 shuf=-5.0032 gain=+0.0132
+      vs turkish        K=23 LL=-5.0637 shuf=-5.0722 gain=+0.0085
+== scribe2_bio (6176 words)
+      vs latin_pliny    K=22 LL=-5.4123 shuf=-5.4617 gain=+0.0494
+      vs italian        K=21 LL=-5.3631 shuf=-5.4314 gain=+0.0683
+      vs german_luther  K=24 LL=-5.3142 shuf=-5.3967 gain=+0.0825
+      vs french         K=24 LL=-5.3586 shuf=-5.4163 gain=+0.0577
+      vs hebrew         K=27 LL=-5.4337 shuf=-5.4816 gain=+0.0479
+      vs arabic         K=31 LL=-5.4014 shuf=-5.4607 gain=+0.0593
+      vs greek          K=27 LL=-5.3535 shuf=-5.4301 gain=+0.0766
+      vs turkish        K=23 LL=-5.4112 shuf=-5.4736 gain=+0.0624
+== scribe2_other (4333 words)
+      vs latin_pliny    K=22 LL=-5.2745 shuf=-5.2968 gain=+0.0224
+      vs italian        K=21 LL=-5.2556 shuf=-5.2791 gain=+0.0235
+      vs german_luther  K=24 LL=-5.2005 shuf=-5.2280 gain=+0.0275
+      vs french         K=24 LL=-5.2267 shuf=-5.2476 gain=+0.0209
+      vs hebrew         K=27 LL=-5.3142 shuf=-5.3343 gain=+0.0201
+      vs arabic         K=31 LL=-5.2706 shuf=-5.2978 gain=+0.0272
+      vs greek          K=27 LL=-5.2332 shuf=-5.2568 gain=+0.0236
+      vs turkish        K=23 LL=-5.2988 shuf=-5.3167 gain=+0.0179
+== scribe3_stars (11433 words)
+      vs latin_pliny    K=22 LL=-6.0631 shuf=-6.0916 gain=+0.0285
+      vs italian        K=21 LL=-6.0334 shuf=-6.0676 gain=+0.0342
+      vs german_luther  K=24 LL=-5.9809 shuf=-6.0244 gain=+0.0435
+      vs french         K=24 LL=-6.0104 shuf=-6.0546 gain=+0.0441
+      vs hebrew         K=27 LL=-6.0809 shuf=-6.1150 gain=+0.0341
+      vs arabic         K=31 LL=-6.0465 shuf=-6.0888 gain=+0.0422
+      vs greek          K=27 LL=-6.0156 shuf=-6.0531 gain=+0.0375
+      vs turkish        K=23 LL=-6.0789 shuf=-6.1045 gain=+0.0255

@@ -1,0 +1,20 @@
+# Third-party material: not redistributed, see RESOURCES.md for sources
+/external/
+/data/**
+!/data/**/
+!/data/**/MANIFEST.md
+!/data/corpora/fetch_corpora.py
+!/data/images/fetch_images.sh
+!/data/images/urls.txt
+/literature/pdfs/
+/literature/txt/
+/scratch/
+/tools/selfcitation/*.jar
+/tools/selfcitation/generate/
+/review/_zl_*.txt
+*.zip
+
+__pycache__/
+*.pyc
+codedb.snapshot
+.directory

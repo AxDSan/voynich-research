@@ -1,0 +1,10 @@
+ntok real 16977 ntok shuffled 16977
+role counts real Counter({'P': 5802, 'S': 5802, 'U': 5373}) shuffled Counter({'P': 5802, 'S': 5802, 'U': 5373})
+per-line multisets equal: n/a (lines permuted, compare totals)
+type multiset equal: True
+real restarts n=8 lls [-5.7567, -5.7583, -5.9999, -5.9966, -5.9939, -5.7596, -5.9949, -5.7601] best -5.7567
+shuffled restarts n=8 lls [-6.1221, -6.13, -6.1207, -6.1676, -6.1544, -6.1289, -6.1247, -6.1309] best -6.1207
+shuffled restarts n=4 (code setting) lls [-6.1221, -6.13, -6.1207, -6.1676] best -6.1207
+GAIN equal restarts 8 vs 8: 0.3641
+GAIN asymmetric 8 vs 4 (as in attack): 0.3641
+GAIN equal restarts 4 vs 4: 0.3641

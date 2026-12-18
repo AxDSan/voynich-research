@@ -1,0 +1,38 @@
+== Voynich B: edge MI real 0.253, surrogate 0.276
+   surrogate:
+      vs latin_pliny    K=22 LL=-6.4573 shuf=-6.5017 gain=+0.0444
+      vs italian        K=21 LL=-6.4246 shuf=-6.4830 gain=+0.0584
+      vs german_luther  K=24 LL=-6.3982 shuf=-6.4439 gain=+0.0457
+      vs english        K=24 LL=-6.4228 shuf=-6.4797 gain=+0.0569
+      vs hebrew         K=27 LL=-6.4843 shuf=-6.5081 gain=+0.0238
+      vs arabic         K=31 LL=-6.4609 shuf=-6.4935 gain=+0.0326
+      vs esperanto      K=23 LL=-6.4081 shuf=-6.4705 gain=+0.0623
+      vs pinyin         K=25 LL=-6.3766 shuf=-6.4395 gain=+0.0629
+   real (same restart budget in both arms):
+      vs latin_pliny    K=22 LL=-6.4489 shuf=-6.5018 gain=+0.0529
+      vs italian        K=21 LL=-6.4207 shuf=-6.4838 gain=+0.0631
+      vs german_luther  K=24 LL=-6.4008 shuf=-6.4695 gain=+0.0687
+      vs english        K=24 LL=-6.4136 shuf=-6.4908 gain=+0.0772
+      vs hebrew         K=27 LL=-6.4751 shuf=-6.5195 gain=+0.0444
+      vs arabic         K=31 LL=-6.4397 shuf=-6.5005 gain=+0.0608
+      vs esperanto      K=23 LL=-6.3959 shuf=-6.4830 gain=+0.0871
+      vs pinyin         K=25 LL=-6.3823 shuf=-6.4484 gain=+0.0661
+== Voynich A: edge MI real 0.143, surrogate 0.171
+   surrogate:
+      vs latin_pliny    K=22 LL=-5.7179 shuf=-5.7246 gain=+0.0068
+      vs italian        K=21 LL=-5.6879 shuf=-5.6986 gain=+0.0107
+      vs german_luther  K=24 LL=-5.6562 shuf=-5.6694 gain=+0.0133
+      vs english        K=24 LL=-5.6789 shuf=-5.6863 gain=+0.0074
+      vs hebrew         K=27 LL=-5.7234 shuf=-5.7207 gain=-0.0027
+      vs arabic         K=31 LL=-5.7070 shuf=-5.7128 gain=+0.0058
+      vs esperanto      K=23 LL=-5.6694 shuf=-5.6781 gain=+0.0087
+      vs pinyin         K=25 LL=-5.6571 shuf=-5.6563 gain=-0.0007
+   real (same restart budget in both arms):
+      vs latin_pliny    K=22 LL=-5.5277 shuf=-5.5412 gain=+0.0135
+      vs italian        K=21 LL=-5.5004 shuf=-5.5275 gain=+0.0271
+      vs german_luther  K=24 LL=-5.4849 shuf=-5.4937 gain=+0.0088
+      vs english        K=24 LL=-5.5039 shuf=-5.5169 gain=+0.0130
+      vs hebrew         K=27 LL=-5.5434 shuf=-5.5586 gain=+0.0152
+      vs arabic         K=31 LL=-5.5220 shuf=-5.5462 gain=+0.0242
+      vs esperanto      K=23 LL=-5.4848 shuf=-5.5124 gain=+0.0276
+      vs pinyin         K=25 LL=-5.4697 shuf=-5.4809 gain=+0.0112

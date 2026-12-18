@@ -1,0 +1,4 @@
+[A certain only] n=7300 MI_corr=0.111 null_mean=0.042
+[A certain+uncertain] n=7705 MI_corr=0.128 null_mean=0.041
+[B certain only] n=16981 MI_corr=0.212 null_mean=0.018
+[B certain+uncertain] n=17909 MI_corr=0.234 null_mean=0.017

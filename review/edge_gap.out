@@ -1,0 +1,25 @@
+trimmed (-0.5,2.5) pairs total: 25925 Counter({('B', 'certain'): 16981, ('A', 'certain'): 7300, ('B', 'uncertain'): 928, ('A', 'uncertain'): 405, ('?', 'certain'): 303, ('?', 'uncertain'): 8})
+untrimmed pairs total: 26013 Counter({('B', 'certain'): 17038, ('A', 'certain'): 7306, ('B', 'uncertain'): 933, ('A', 'uncertain'): 406, ('?', 'certain'): 322, ('?', 'uncertain'): 8})
+[B trimmed] certain n=16981 edges=[-0.463, 0.32, 0.435, 0.52, 0.636, 2.12]
+   Q1 n=3100 MI_corr=0.463 (null sd 0.0049) cond={'pq_y': 0.288, 'pq_noty': 0.055, 'cvdiff': 0.396}
+   Q2 n=3679 MI_corr=0.319 (null sd 0.0042) cond={'pq_y': 0.468, 'pq_noty': 0.105, 'cvdiff': 0.266}
+   Q3 n=3129 MI_corr=0.208 (null sd 0.0044) cond={'pq_y': 0.434, 'pq_noty': 0.115, 'cvdiff': 0.202}
+   Q4 n=3624 MI_corr=0.130 (null sd 0.0040) cond={'pq_y': 0.338, 'pq_noty': 0.102, 'cvdiff': 0.144}
+   Q5 n=3449 MI_corr=0.071 (null sd 0.0033) cond={'pq_y': 0.195, 'pq_noty': 0.062, 'cvdiff': 0.04}
+[A trimmed] certain n=7300 edges=[-0.4, 0.29, 0.382, 0.471, 0.583, 2.375]
+   Q1 n=1454 MI_corr=0.264 (null sd 0.0094) cond={'pq_y': 0.123, 'pq_noty': 0.059, 'cvdiff': 0.219}
+   Q2 n=1457 MI_corr=0.166 (null sd 0.0091) cond={'pq_y': 0.203, 'pq_noty': 0.07, 'cvdiff': 0.108}
+   Q3 n=1467 MI_corr=0.063 (null sd 0.0080) cond={'pq_y': 0.194, 'pq_noty': 0.103, 'cvdiff': 0.066}
+   Q4 n=1425 MI_corr=0.054 (null sd 0.0084) cond={'pq_y': 0.182, 'pq_noty': 0.107, 'cvdiff': 0.051}
+   Q5 n=1497 MI_corr=0.048 (null sd 0.0075) cond={'pq_y': 0.16, 'pq_noty': 0.069, 'cvdiff': 0.039}
+additive fit on real certain B pairs: R2=0.212, n=16981
+SIM independent glyphs, gap=alpha[final]+beta[init]+resid; quintile MI (real pipeline style):
+   sim Q1 n=3396 MI_corr=0.022 (null sd 0.0046)
+   sim Q2 n=3396 MI_corr=0.022 (null sd 0.0042)
+   sim Q3 n=3397 MI_corr=-0.003 (null sd 0.0040)
+   sim Q4 n=3394 MI_corr=-0.002 (null sd 0.0039)
+   sim Q5 n=3398 MI_corr=0.001 (null sd 0.0035)
+Real-data quintile MI (certain B, trimmed) printed above; compare.
+   sim replicate 0: quintile MI = [0.02, 0.012, 0.005, 0.006, -0.003]
+   sim replicate 1: quintile MI = [0.011, 0.006, 0.007, 0.001, -0.0]
+   sim replicate 2: quintile MI = [0.023, 0.01, 0.016, 0.009, 0.004]

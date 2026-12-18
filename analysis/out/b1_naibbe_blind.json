@@ -1,0 +1,239 @@
+{
+ "Naibbe(Latin Pliny) published tables vs Latin LM": {
+  "n_words": 34729,
+  "n_tokens": 52817,
+  "U": 127,
+  "P": 135,
+  "S": 132,
+  "ll": -5.938502666981321,
+  "ll_shuffled": -6.248105672391574,
+  "gain": 0.30960300541025365,
+  "restarts": [
+   -6.098830490024222,
+   -6.089555770563873,
+   -6.10027132062555,
+   -6.101916610797055,
+   -6.106431655657118,
+   -5.938579456383295,
+   -6.110250187566077,
+   -5.938502666981321
+  ],
+  "letter_accuracy": 0.9197860962566845,
+  "sample": "i pomiperaearhoreshaeremitioribussucisumoluptatemprimaetibis attuleruntetnecessarioalimentodeliciasmiscerecocueruntsive"
+ },
+ "Naibbe(Latin Pliny) vs ITALIAN LM (wrong)": {
+  "n_words": 34729,
+  "n_tokens": 52817,
+  "U": 127,
+  "P": 135,
+  "S": 132,
+  "ll": -6.00214222315859,
+  "ll_shuffled": -6.242426213669564,
+  "gain": 0.2402839905109735,
+  "restarts": [
+   -6.085388391789605,
+   -6.077958034221396,
+   -6.081735110347184,
+   -6.084123169441075,
+   -6.0954163273735045,
+   -6.00265534787321,
+   -6.085179395893103,
+   -6.00214222315859
+  ],
+  "letter_accuracy": 0.39515703848761013,
+  "sample": "i cevicorisermerandiavevigierifunsapinovemuttetanchineacifis ettomorantassesostorieemilentodamupiandisteradepuelanzzide"
+ },
+ "Naibbe(Latin Pliny) relabelled tables #11 vs Latin LM": {
+  "n_words": 34729,
+  "n_tokens": 52623,
+  "U": 134,
+  "P": 130,
+  "S": 134,
+  "ll": -5.938284112893089,
+  "ll_shuffled": -6.268991252173311,
+  "gain": 0.33070713928022233,
+  "restarts": [
+   -6.101394299256647,
+   -6.104835072244734,
+   -6.114159808969773,
+   -5.9384971135807,
+   -6.107983761140252,
+   -5.938284112893089,
+   -5.938321933412459,
+   -6.117150040587599
+  ],
+  "letter_accuracy": 0.9348039957620705,
+  "sample": "i pomiferaearhorescaepemitioribussucisveluptatemprimaecibis attuleruntetnecessarioalimentodeliciasmiscerecocueruntsive"
+ },
+ "Naibbe(Latin Pliny) relabelled tables #12 vs Latin LM": {
+  "n_words": 34729,
+  "n_tokens": 52610,
+  "U": 142,
+  "P": 126,
+  "S": 136,
+  "ll": -5.94277694635865,
+  "ll_shuffled": -6.268580218749149,
+  "gain": 0.3258032723904982,
+  "restarts": [
+   -6.1121291884039675,
+   -5.944753704390299,
+   -5.943962376142982,
+   -6.113486625757493,
+   -5.9429376442604775,
+   -6.111429472550812,
+   -6.109313612115704,
+   -5.94277694635865
+  ],
+  "letter_accuracy": 0.9281945573857296,
+  "sample": "i pomiferaearhoreshaepemitioribussucisholuntatemprimaexibis attuleruntetnecessarioalimentodelibiasmisceredocueruntsive"
+ },
+ "Naibbe(Italian Dante) relabelled vs Italian LM": {
+  "n_words": 41188,
+  "n_tokens": 61343,
+  "U": 171,
+  "P": 129,
+  "S": 127,
+  "ll": -5.858382533255348,
+  "ll_shuffled": -6.2702575837761785,
+  "gain": 0.4118750505208304,
+  "restarts": [
+   -6.112338482701224,
+   -5.858382533255348,
+   -5.859381595437754,
+   -6.116946464944211,
+   -6.115170134042902,
+   -5.858995845166047,
+   -6.113196009086827,
+   -6.124376201253911
+  ],
+  "letter_accuracy": 0.9611416061684078,
+  "sample": "chesonquincentroselunchiatibasti etternalmenteacotestolavoro latinsiamboichetuvedisiguasti"
+ },
+ "Naibbe(Italian Dante) relabelled vs LATIN LM (wrong)": {
+  "n_words": 41188,
+  "n_tokens": 61343,
+  "U": 171,
+  "P": 129,
+  "S": 127,
+  "ll": -6.068712448314706,
+  "ll_shuffled": -6.30164898684362,
+  "gain": 0.23293653852891438,
+  "restarts": [
+   -6.150571036161694,
+   -6.143376148134869,
+   -6.068712448314706,
+   -6.134459917980832,
+   -6.138101789406957,
+   -6.080752987097279,
+   -6.143095153019091,
+   -6.150068250861751
+  ],
+  "letter_accuracy": 0.42454485456272234,
+  "sample": "ctesemquintempresununtquapilosfi umpormancentuetepespenodere natunsiarmiathopubedisiluisti"
+ },
+ "Self-citation generator vs Latin LM": {
+  "n_words": 37907,
+  "n_tokens": 54233,
+  "U": 303,
+  "P": 559,
+  "S": 430,
+  "ll": -6.478359970784093,
+  "ll_shuffled": -6.493920302867289,
+  "gain": 0.015560332083195405,
+  "restarts": [
+   -6.485452056122087,
+   -6.485184353316283,
+   -6.482899784183942,
+   -6.480415561838258,
+   -6.482874726497127,
+   -6.488468636666235,
+   -6.478359970784093,
+   -6.481917799420154
+  ],
+  "sample": "rerintiusenacat amerimatatiamim riplasiaratinal"
+ },
+ "Voynich A vs Latin LM": {
+  "n_words": 11172,
+  "n_tokens": 19858,
+  "U": 97,
+  "P": 493,
+  "S": 423,
+  "ll": -5.5223488220480395,
+  "ll_shuffled": -5.534890933596735,
+  "gain": 0.012542111548695445,
+  "restarts": [
+   -5.52885705608297,
+   -5.529337846625223,
+   -5.528620668037277,
+   -5.536656930718793,
+   -5.5366525603811,
+   -5.536844546418371,
+   -5.522890648954313,
+   -5.5223488220480395
+  ],
+  "sample": "llillistorequmcoe rarequmibislloperef xiprilisprerofira"
+ },
+ "Voynich A vs Italian LM": {
+  "n_words": 11172,
+  "n_tokens": 19858,
+  "U": 97,
+  "P": 493,
+  "S": 423,
+  "ll": -5.493524086432196,
+  "ll_shuffled": -5.507091488739023,
+  "gain": 0.01356740230682707,
+  "restarts": [
+   -5.510410532935178,
+   -5.514703487343984,
+   -5.500988471745105,
+   -5.5163892858241175,
+   -5.499488595356489,
+   -5.493524086432196,
+   -5.502993672595886,
+   -5.495020945714527
+  ],
+  "sample": "manquliacippostin aronooacolichiorora cheroaliestocolar"
+ },
+ "Voynich B vs Latin LM": {
+  "n_words": 22586,
+  "n_tokens": 33180,
+  "U": 203,
+  "P": 643,
+  "S": 567,
+  "ll": -6.444210682864098,
+  "ll_shuffled": -6.496604317209148,
+  "gain": 0.05239363434505062,
+  "restarts": [
+   -6.453599877510523,
+   -6.447302115222617,
+   -6.474099473330398,
+   -6.448479169258117,
+   -6.458653749050465,
+   -6.444210682864098,
+   -6.456769709489771,
+   -6.458760163786323
+  ],
+  "sample": "quntisibuminurhom idisqunfllitq modiosamcintqum"
+ },
+ "Voynich B vs Italian LM": {
+  "n_words": 22586,
+  "n_tokens": 33180,
+  "U": 203,
+  "P": 643,
+  "S": 567,
+  "ll": -6.4099156379530635,
+  "ll_shuffled": -6.479918330065726,
+  "gain": 0.07000269211266286,
+  "restarts": [
+   -6.436415492188444,
+   -6.420353466894897,
+   -6.438440180950957,
+   -6.424126944839157,
+   -6.453256993800961,
+   -6.420873896762936,
+   -6.428253056684005,
+   -6.4099156379530635
+  ],
+  "sample": "costterzzzzacache labbentorignd esuivediarpecic"
+ }
+}

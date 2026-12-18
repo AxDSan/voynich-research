@@ -1,0 +1,6 @@
+[A certain] n=7300 MI_corr=0.111 (null mean 0.042) P(q|y)=0.173 P(q|~y)=0.081 cvdiff=0.089
+[A uncertain] n=405 MI_corr=0.349 (null mean 0.332) P(q|y)=0.027 P(q|~y)=0.006 cvdiff=0.211
+[A certain with gap <= uncertain median 0.172] n=427 MI_corr=0.328
+[B certain] n=16981 MI_corr=0.212 (null mean 0.018) P(q|y)=0.341 P(q|~y)=0.088 cvdiff=0.189
+[B uncertain] n=928 MI_corr=0.519 (null mean 0.178) P(q|y)=0.153 P(q|~y)=0.016 cvdiff=0.424
+[B certain with gap <= uncertain median 0.174] n=771 MI_corr=0.502

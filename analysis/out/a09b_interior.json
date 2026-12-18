@@ -1,0 +1,93 @@
+{
+ "VMS-all": {
+  "n": 32892,
+  "H_real": 15.19825189848753,
+  "H_interior_shuf": 15.672364638118875,
+  "I_interior": 0.4741127396313445,
+  "I_per_interior_word": 0.6065073207822878
+ },
+ "VMS-A": {
+  "n": 10255,
+  "H_real": 16.040346651678536,
+  "H_interior_shuf": 16.452168583869543,
+  "I_interior": 0.4118219321910068,
+  "I_per_interior_word": 0.5472636924476837
+ },
+ "VMS-B": {
+  "n": 22231,
+  "H_real": 14.794249811616702,
+  "H_interior_shuf": 15.388672600311457,
+  "I_interior": 0.5944227886947555,
+  "I_per_interior_word": 0.7473060575396205
+ },
+ "VMS-all (uncertain spaces joined)": {
+  "n": 30209,
+  "H_real": 16.323640712470084,
+  "H_interior_shuf": 16.747578497796866,
+  "I_interior": 0.42393778532678184,
+  "I_per_interior_word": 0.5521335010535353
+ },
+ "SYN-naibbe_nathist": {
+  "n": 32892,
+  "H_real": 14.859963085682772,
+  "H_interior_shuf": 15.274495078567783,
+  "I_interior": 0.41453199288501175,
+  "I_per_interior_word": 0.5302888266169028
+ },
+ "SYN-selfcitation_timm": {
+  "n": 32892,
+  "H_real": 14.718250620020562,
+  "H_interior_shuf": 14.895228262576628,
+  "I_interior": 0.17697764255606607,
+  "I_per_interior_word": 0.22639812612609386
+ },
+ "english_kjv": {
+  "n": 32892,
+  "H_real": 9.966895419045608,
+  "H_interior_shuf": 12.765570255836089,
+  "I_interior": 2.7986748367904806,
+  "I_per_interior_word": 3.580196512589938
+ },
+ "finnish_kalevala": {
+  "n": 32892,
+  "H_real": 18.77781247056773,
+  "H_interior_shuf": 21.453342883438673,
+  "I_interior": 2.675530412870941,
+  "I_per_interior_word": 3.4226643722834083
+ },
+ "french_miserables1": {
+  "n": 32892,
+  "H_real": 13.542119328211118,
+  "H_interior_shuf": 15.415906669590703,
+  "I_interior": 1.8737873413795842,
+  "I_per_interior_word": 2.3970369178849285
+ },
+ "german_faust": {
+  "n": 26660,
+  "H_real": 16.01179453300244,
+  "H_interior_shuf": 16.9595100890024,
+  "I_interior": 0.9477155559999595,
+  "I_per_interior_word": 1.2216466842161744
+ },
+ "italian_dante_commedia": {
+  "n": 32892,
+  "H_real": 14.646739569187739,
+  "H_interior_shuf": 15.815260513193298,
+  "I_interior": 1.168520944005559,
+  "I_per_interior_word": 1.494826963683527
+ },
+ "latin_caesar_bg": {
+  "n": 32892,
+  "H_real": 17.22513430860179,
+  "H_interior_shuf": 18.576977374206542,
+  "I_interior": 1.3518430656047542,
+  "I_per_interior_word": 1.7293412458724164
+ },
+ "spanish_quijote": {
+  "n": 32892,
+  "H_real": 13.758094857196065,
+  "H_interior_shuf": 15.312207021306168,
+  "I_interior": 1.5541121641101032,
+  "I_per_interior_word": 1.9880933922646824
+ }
+}

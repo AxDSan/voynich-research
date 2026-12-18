@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Voynich Manuscript: investigation report"
+type: report
+authors:
+  - name: "AxDSan"
+date-released: 2026-11-10
+url: "https://github.com/AxDSan/voynich-research"
+license: CC-BY-4.0

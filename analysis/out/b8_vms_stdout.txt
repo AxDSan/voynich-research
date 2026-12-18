@@ -1,0 +1,10 @@
+Voynich B vs hebrew                          LL=-6.4146 shuf=-6.5200 gain=+0.1054
+Voynich B vs arabic                          LL=-6.4245 shuf=-6.4968 gain=+0.0723
+Voynich B vs latin_pliny                     LL=-6.4215 shuf=-6.5115 gain=+0.0899
+Voynich B vs italian                         LL=-6.3942 shuf=-6.4899 gain=+0.0957
+Voynich B vs german_luther                   LL=-6.3648 shuf=-6.4730 gain=+0.1082
+Voynich A vs hebrew                          LL=-5.5022 shuf=-5.5575 gain=+0.0553
+Voynich A vs arabic                          LL=-5.4860 shuf=-5.5389 gain=+0.0529
+Voynich A vs latin_pliny                     LL=-5.5021 shuf=-5.5456 gain=+0.0435
+Voynich A vs italian                         LL=-5.4817 shuf=-5.5314 gain=+0.0496
+Voynich A vs german_luther                   LL=-5.4526 shuf=-5.5053 gain=+0.0526

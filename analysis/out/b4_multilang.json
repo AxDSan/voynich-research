@@ -1,0 +1,436 @@
+{
+ "cipher_italian_T6": {
+  "latin_pliny": {
+   "ll": -5.940210416815473,
+   "ll_shuffled": -6.144461119855147,
+   "gain": 0.20425070303967363,
+   "K": 22
+  },
+  "italian": {
+   "ll": -5.778045003515367,
+   "ll_shuffled": -6.129488054236032,
+   "gain": 0.35144305072066473,
+   "K": 21,
+   "letter_accuracy": 0.9343775474554559,
+   "sample": "nqupartitoeglichiamatidioedesuoiffeigli edaensoldatodiquecosiritenevanodel"
+  },
+  "german_luther": {
+   "ll": -5.964686663378516,
+   "ll_shuffled": -6.116760536746675,
+   "gain": 0.1520738733681588,
+   "K": 24
+  },
+  "english": {
+   "ll": -5.966248469341458,
+   "ll_shuffled": -6.1266819229714615,
+   "gain": 0.16043345363000316,
+   "K": 24
+  },
+  "greek": {
+   "ll": -5.931697287861092,
+   "ll_shuffled": -6.1286636099910075,
+   "gain": 0.19696632212991538,
+   "K": 27
+  },
+  "hebrew": {
+   "ll": -6.064278716892604,
+   "ll_shuffled": -6.1760743222813295,
+   "gain": 0.11179560538872568,
+   "K": 27
+  },
+  "arabic": {
+   "ll": -6.038028727625141,
+   "ll_shuffled": -6.157000647002297,
+   "gain": 0.1189719193771559,
+   "K": 31
+  },
+  "turkish": {
+   "ll": -5.98518936018729,
+   "ll_shuffled": -6.155458776873781,
+   "gain": 0.17026941668649087,
+   "K": 23
+  }
+ },
+ "cipher_italian_T12": {
+  "italian": {
+   "ll": -6.478367184550002,
+   "ll_shuffled": -6.823433667399932,
+   "gain": 0.3450664828499299,
+   "K": 21,
+   "letter_accuracy": 0.9293486230460157,
+   "sample": "qumartitoeglichiamatiduedesuoifamigli edunsoldatodiquevesiritenevanodel"
+  }
+ },
+ "cipher_german_luther_T6": {
+  "latin_pliny": {
+   "ll": -6.126772174945423,
+   "ll_shuffled": -6.327297107059561,
+   "gain": 0.20052493211413758,
+   "K": 22
+  },
+  "italian": {
+   "ll": -6.117655174960127,
+   "ll_shuffled": -6.305370580203027,
+   "gain": 0.18771540524289954,
+   "K": 21
+  },
+  "german_luther": {
+   "ll": -5.8579018434424395,
+   "ll_shuffled": -6.274602602931928,
+   "gain": 0.4167007594894887,
+   "K": 24,
+   "letter_accuracy": 0.889578597656933,
+   "sample": "undessahenihnalledihzufddaundzusaron wohnetendiebekehretensihedemjerrn"
+  },
+  "english": {
+   "ll": -6.068407580702615,
+   "ll_shuffled": -6.295581059361079,
+   "gain": 0.2271734786584636,
+   "K": 24
+  },
+  "greek": {
+   "ll": -6.103026567247024,
+   "ll_shuffled": -6.299908206233159,
+   "gain": 0.19688163898613453,
+   "K": 27
+  },
+  "hebrew": {
+   "ll": -6.212035821636494,
+   "ll_shuffled": -6.3362433043519735,
+   "gain": 0.12420748271547932,
+   "K": 27
+  },
+  "arabic": {
+   "ll": -6.157397472387949,
+   "ll_shuffled": -6.3177584730137495,
+   "gain": 0.16036100062580072,
+   "K": 31
+  },
+  "turkish": {
+   "ll": -6.160164043906345,
+   "ll_shuffled": -6.3322510662044635,
+   "gain": 0.17208702229811834,
+   "K": 23
+  }
+ },
+ "cipher_german_luther_T12": {
+  "german_luther": {
+   "ll": -6.4361341734480675,
+   "ll_shuffled": -6.8704140231450195,
+   "gain": 0.434279849696952,
+   "K": 24,
+   "letter_accuracy": 0.8969223110486397,
+   "sample": "undessabenihnahaediezunddaundjusardn wohnetendiebetehretensichzudemherrn"
+  }
+ },
+ "cipher_hebrew_T6": {
+  "latin_pliny": {
+   "ll": -6.356804305689619,
+   "ll_shuffled": -6.421958655644464,
+   "gain": 0.06515434995484526,
+   "K": 22
+  },
+  "italian": {
+   "ll": -6.353554430176238,
+   "ll_shuffled": -6.407588374304789,
+   "gain": 0.05403394412855089,
+   "K": 21
+  },
+  "german_luther": {
+   "ll": -6.319491963057231,
+   "ll_shuffled": -6.385384507129101,
+   "gain": 0.06589254407187006,
+   "K": 24
+  },
+  "english": {
+   "ll": -6.324349738212171,
+   "ll_shuffled": -6.397400598883625,
+   "gain": 0.0730508606714535,
+   "K": 24
+  },
+  "greek": {
+   "ll": -6.327907012598909,
+   "ll_shuffled": -6.404223490342756,
+   "gain": 0.07631647774384653,
+   "K": 27
+  },
+  "hebrew": {
+   "ll": -6.304703681425613,
+   "ll_shuffled": -6.418097478391349,
+   "gain": 0.11339379696573637,
+   "K": 27,
+   "letter_accuracy": 0.7276232764664641,
+   "sample": "\u05d1\u05d9\u05e8\u05d5\u05db\u05d5\u05d9\u05dd\u05d0\u05ea\u05e7\u05e8\u05d0\u05d9\u05d4\u05db\u05dd\u05d4\u05d6\u05d4\u05d5\u05dc\u05de\u05d9\u05ea\u05d5\u05e1\u05d0\u05ea\u05d4\u05d0\u05d4\u05e0\u05d4\u05dc\u05d4\u05d1\u05d1\u05d2\u05dd\u05d0\u05ea\u05d5\u05e8\u05d9\u05dd \u05d5\u05d9\u05e9\u05ea\u05d5\u05de\u05e0\u05d5\u05db\u05dc\u05d4\u05e9\u05de\u05e2\u05d9\u05dd\u05d5\u05d9\u05d0\u05e9\u05e8\u05d5\u05d4\u05dc\u05d0\u05d6\u05d4\u05d4\u05d5\u05d0\u05d9\u05dd\u05d4\u05d0\u05dc\u05d9\u05e9"
+  },
+  "arabic": {
+   "ll": -6.342822044759346,
+   "ll_shuffled": -6.406075150992954,
+   "gain": 0.06325310623360725,
+   "K": 31
+  },
+  "turkish": {
+   "ll": -6.3729179365758535,
+   "ll_shuffled": -6.427026989177682,
+   "gain": 0.05410905260182819,
+   "K": 23
+  }
+ },
+ "cipher_hebrew_T12": {
+  "hebrew": {
+   "ll": -6.941845998259738,
+   "ll_shuffled": -7.019721443329413,
+   "gain": 0.07787544506967503,
+   "K": 27,
+   "letter_accuracy": 0.4699318769086211,
+   "sample": "\u05d4\u05d1\u05e8\u05d5\u05db\u05dc\u05d9\u05e8\u05d0\u05ea\u05e2\u05df\u05d0\u05de\u05d4\u05e9\u05e8\u05d4\u05d9\u05db\u05d4\u05d5\u05d9\u05dd\u05e2\u05df\u05d9\u05d0\u05ea\u05d4\u05d0\u05d9\u05dd\u05d4\u05dc\u05d4\u05dd\u05de\u05e9\u05e8\u05d0\u05ea\u05d5\u05d9\u05de\u05e8 \u05d0\u05de\u05e2\u05dc\u05d5\u05e4\u05e0\u05d5\u05e2\u05dc\u05d4\u05dd\u05d5\u05e2\u05d1\u05e8\u05d5\u05d9\u05d0\u05de\u05e8\u05d5\u05d4\u05dc\u05d0\u05d6\u05d4\u05d4\u05d5\u05d0\u05d0\u05e9\u05e8\u05d4\u05d0\u05dd\u05e4\u05e0"
+  }
+ },
+ "cipher_arabic_T6": {
+  "latin_pliny": {
+   "ll": -6.563631553858755,
+   "ll_shuffled": -6.664612388567297,
+   "gain": 0.10098083470854213,
+   "K": 22
+  },
+  "italian": {
+   "ll": -6.5494266919683355,
+   "ll_shuffled": -6.644110343580161,
+   "gain": 0.09468365161182568,
+   "K": 21
+  },
+  "german_luther": {
+   "ll": -6.523389444836326,
+   "ll_shuffled": -6.625049605135432,
+   "gain": 0.1016601602991063,
+   "K": 24
+  },
+  "english": {
+   "ll": -6.523086573632668,
+   "ll_shuffled": -6.638070352424088,
+   "gain": 0.1149837787914203,
+   "K": 24
+  },
+  "greek": {
+   "ll": -6.536782608847757,
+   "ll_shuffled": -6.640059939361155,
+   "gain": 0.10327733051339827,
+   "K": 27
+  },
+  "hebrew": {
+   "ll": -6.5500540977975135,
+   "ll_shuffled": -6.658828871864128,
+   "gain": 0.10877477406661473,
+   "K": 27
+  },
+  "arabic": {
+   "ll": -6.432971837652387,
+   "ll_shuffled": -6.647237047859318,
+   "gain": 0.21426521020693112,
+   "K": 31,
+   "letter_accuracy": 0.7782194423335477,
+   "sample": "\u062e\u0645\u0646\u0647\u0627\u0644\u0627\u0645\u0627\u0644\u0643\u062b\u0645\u0628\u0631\u0629 \u0645\u0637\u0628\u0648\u062e\u0627\u0645\u0639\u0627\u0644\u0643\u0631\u0627\u062b\u064a\u0646\u0641\u0639\u0645\u0646\u0627\u0644\u062f\u0627\u0639\u0636\u0627\u0646\u062d\u0627\u0645\u0627\u0630\u0627\u062e\u0644\u062d\u0641\u064a\u0647\u0627"
+  },
+  "turkish": {
+   "ll": -6.573252006227627,
+   "ll_shuffled": -6.6632896483990995,
+   "gain": 0.09003764217147214,
+   "K": 23
+  }
+ },
+ "cipher_arabic_T12": {
+  "arabic": {
+   "ll": -6.856483634636871,
+   "ll_shuffled": -7.089812538510636,
+   "gain": 0.23332890387376537,
+   "K": 31,
+   "letter_accuracy": 0.7876358296622614,
+   "sample": "\u062e\u0645\u0633\u0647\u0627\u064a\u0627\u0645\u0627\u0644\u0631\u0648\u0645\u0645\u0631\u0629 \u0645\u0637\u0628\u0648\u062e\u0627\u0645\u0632\u0627\u0644\u0643\u0631\u0627\u062b\u064a\u0646\u0641\u0639\u0645\u0646\u0627\u0648\u062c\u0627\u0639\u0627\u0644\u0627\u0631\u062d\u0627\u0645\u0627\u0630\u0627\u062e\u0644\u0649\u0641\u064a\u0647\u0627"
+  }
+ },
+ "cipher_turkish_T6": {
+  "latin_pliny": {
+   "ll": -6.083776227684968,
+   "ll_shuffled": -6.347362964445689,
+   "gain": 0.263586736760721,
+   "K": 22
+  },
+  "italian": {
+   "ll": -6.068009848543507,
+   "ll_shuffled": -6.339815384665838,
+   "gain": 0.27180553612233105,
+   "K": 21
+  },
+  "german_luther": {
+   "ll": -6.0608879444168275,
+   "ll_shuffled": -6.314479636760889,
+   "gain": 0.2535916923440613,
+   "K": 24
+  },
+  "english": {
+   "ll": -6.102423815100314,
+   "ll_shuffled": -6.316346615510476,
+   "gain": 0.21392280041016143,
+   "K": 24
+  },
+  "greek": {
+   "ll": -6.027600190936616,
+   "ll_shuffled": -6.325844279719099,
+   "gain": 0.2982440887824822,
+   "K": 27
+  },
+  "hebrew": {
+   "ll": -6.235329337055838,
+   "ll_shuffled": -6.387529635975586,
+   "gain": 0.15220029891974818,
+   "K": 27
+  },
+  "arabic": {
+   "ll": -6.203450949224988,
+   "ll_shuffled": -6.372952368346574,
+   "gain": 0.16950141912158667,
+   "K": 31
+  },
+  "turkish": {
+   "ll": -5.914926957025193,
+   "ll_shuffled": -6.352115362842268,
+   "gain": 0.43718840581707497,
+   "K": 23,
+   "letter_accuracy": 0.8987829437002014,
+   "sample": "bulunuyoruz icamancetrklsozal\u0131psoylededilanr\u0131n\u0131ninsanler"
+  }
+ },
+ "cipher_turkish_T12": {
+  "turkish": {
+   "ll": -6.597440265077049,
+   "ll_shuffled": -7.001493270234716,
+   "gain": 0.4040530051576674,
+   "K": 23,
+   "letter_accuracy": 0.8483792568299611,
+   "sample": "bilunuyor\u0131z \u0131zemenpetrastutem\u0131psoylededutanr\u0131n\u0131ninennler"
+  }
+ },
+ "cipher_greek_T6": {
+  "latin_pliny": {
+   "ll": -6.077293412227057,
+   "ll_shuffled": -6.3149542010494395,
+   "gain": 0.2376607888223825,
+   "K": 22
+  },
+  "italian": {
+   "ll": -6.093016029528038,
+   "ll_shuffled": -6.318223038291096,
+   "gain": 0.225207008763058,
+   "K": 21
+  },
+  "german_luther": {
+   "ll": -6.055863109125602,
+   "ll_shuffled": -6.291366943550899,
+   "gain": 0.23550383442529643,
+   "K": 24
+  },
+  "english": {
+   "ll": -6.084830839882707,
+   "ll_shuffled": -6.295984836097653,
+   "gain": 0.21115399621494646,
+   "K": 24
+  },
+  "greek": {
+   "ll": -5.866338583627334,
+   "ll_shuffled": -6.3096676747967875,
+   "gain": 0.4433290911694536,
+   "K": 27,
+   "letter_accuracy": 0.9350748013090229,
+   "sample": "\u03c4\u03b9\u03bd\u03b1\u03b5\u03b1\u03c5\u03c4\u03bf\u03bd\u03bc\u03b5\u03b3\u03b9\u03c2 \u03b4\u03b9\u03c1\u03bf\u03c3\u03b5\u03b9\u03c3\u03c4\u03bf\u03bd\u03c0\u03b1\u03bd\u03c4\u03b5\u03bd\u03b1\u03c0\u03bf\u03bc\u03b9\u03c0\u03c1\u03bf\u03c5\u03b5\u03c9\u03c2\u03bc\u03b5\u03b3\u03b1\u03bb\u03bf\u03c5\u03bb\u03b5\u03b3\u03c9\u03bd\u03c4\u03b5\u03c2"
+  },
+  "hebrew": {
+   "ll": -6.198099581773139,
+   "ll_shuffled": -6.34900131726451,
+   "gain": 0.1509017354913711,
+   "K": 27
+  },
+  "arabic": {
+   "ll": -6.17338036139819,
+   "ll_shuffled": -6.340579109928178,
+   "gain": 0.16719874852998728,
+   "K": 31
+  },
+  "turkish": {
+   "ll": -6.066585024779196,
+   "ll_shuffled": -6.3326526262455145,
+   "gain": 0.26606760146631814,
+   "K": 23
+  }
+ },
+ "cipher_greek_T12": {
+  "greek": {
+   "ll": -6.463399310654157,
+   "ll_shuffled": -6.884356163965394,
+   "gain": 0.4209568533112362,
+   "K": 27,
+   "letter_accuracy": 0.9199283554041754,
+   "sample": "\u03c4\u03b9\u03bd\u03b1\u03b5\u03b1\u03c5\u03c4\u03bf\u03bd\u03bc\u03b5\u03b3\u03b1\u03bd \u03c9\u03c0\u03c1\u03bf\u03c3\u03b5\u03b9\u03b4\u03bf\u03bd\u03ba\u03b1\u03bd\u03c4\u03b5\u03c2\u03b1\u03c0\u03bf\u03bc\u03b9\u03c0\u03c1\u03bf\u03c5\u03b5\u03c9\u03c2\u03bc\u03b5\u03b3\u03b1\u03c4\u03bf\u03c5\u03bb\u03b5\u03b3\u03bf\u03bd\u03c4\u03b5\u03c2"
+  }
+ },
+ "cipher_latin_pliny_T6": {
+  "latin_pliny": {
+   "ll": -5.8963671922088885,
+   "ll_shuffled": -6.1939265591715875,
+   "gain": 0.297559366962699,
+   "K": 22,
+   "letter_accuracy": 0.9246427529892097,
+   "sample": "fascemderbaesupinospaumamordicusampredensa indicemdetradianspheumideoqueillotempore"
+  },
+  "italian": {
+   "ll": -5.968314254380451,
+   "ll_shuffled": -6.206164785705716,
+   "gain": 0.23785053132526457,
+   "K": 21
+  },
+  "german_luther": {
+   "ll": -6.0092816353414,
+   "ll_shuffled": -6.182519978242434,
+   "gain": 0.17323834290103424,
+   "K": 24
+  },
+  "english": {
+   "ll": -6.022127424718326,
+   "ll_shuffled": -6.183533639321553,
+   "gain": 0.16140621460322713,
+   "K": 24
+  },
+  "greek": {
+   "ll": -5.991060538506425,
+   "ll_shuffled": -6.188761059595085,
+   "gain": 0.19770052108865954,
+   "K": 27
+  },
+  "hebrew": {
+   "ll": -6.107411516242246,
+   "ll_shuffled": -6.22765179484086,
+   "gain": 0.12024027859861341,
+   "K": 27
+  },
+  "arabic": {
+   "ll": -6.118582852815454,
+   "ll_shuffled": -6.221929525558806,
+   "gain": 0.10334667274335185,
+   "K": 31
+  },
+  "turkish": {
+   "ll": -6.027080634372455,
+   "ll_shuffled": -6.212392848919154,
+   "gain": 0.18531221454669922,
+   "K": 23
+  }
+ },
+ "cipher_latin_pliny_T12": {
+  "latin_pliny": {
+   "ll": -6.609545373107865,
+   "ll_shuffled": -6.898029579068076,
+   "gain": 0.28848420596021107,
+   "K": 22,
+   "letter_accuracy": 0.9067486458790807,
+   "sample": "faspemverbaesepiiescaumamorvicusapprerensa indicemdetrabiadspecumideoqueentotempore"
+  }
+ }
+}

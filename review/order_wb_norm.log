@@ -1,0 +1,6 @@
+full {'n_ctx': 1001, 'alphabet': 28, 'max_abs_dev': 5.551115123125783e-16, 'worst_ctx': 'fyzooyrn', 'neg': 0, 'bos_mass_mean': 4.780179318882445e-07, 'bos_mass_max': 4.712821597709359e-06}
+fold0-train {'n_ctx': 1001, 'alphabet': 28, 'max_abs_dev': 4.440892098500626e-16, 'worst_ctx': 'edy lkedy', 'neg': 0, 'bos_mass_mean': 5.694400327511028e-07, 'bos_mass_max': 5.887401484148498e-06}
+lines(len>=2)= 3953 words= 34165
+a09 json H_real VMS-all-eva = 15.221448697473697
+independent WB H_real bits/word (BOS in base mass) = 15.221448697474 unseen-char test tokens=1
+independent WB H_real bits/word (BOS base mass 0) = 15.221445479365 delta=+0.000003

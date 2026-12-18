@@ -1,0 +1,12 @@
+CONTROL chained cipher (Latin), plain   model: gain=+0.1143 letter accuracy=0.387
+CONTROL chained cipher (Latin), chained model: gain=+0.5480 letter accuracy=0.891
+Voynich B chained model vs latin_pliny    gain=+0.2109
+Voynich B chained model vs italian        gain=+0.2144
+Voynich B chained model vs german_luther  gain=+0.2191
+Voynich B chained model vs hebrew         gain=+0.2160
+Voynich B chained model vs arabic         gain=+0.2214
+Voynich A chained model vs latin_pliny    gain=+0.1265
+Voynich A chained model vs italian        gain=+0.1132
+Voynich A chained model vs german_luther  gain=+0.1095
+Voynich A chained model vs hebrew         gain=+0.1080
+Voynich A chained model vs arabic         gain=+0.1192

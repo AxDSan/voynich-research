@@ -1,0 +1,50 @@
+{
+ "CIPHER vowelless latin_pliny T=6 vs vowelless latin_pliny": {
+  "ll": -5.772469616125258,
+  "ll_shuffled": -5.908063691347524,
+  "gain": 0.13559407522226596,
+  "letter_accuracy": 0.9428596661662104
+ },
+ "Voynich B vs vowelless latin_pliny": {
+  "ll": -6.527333885492227,
+  "ll_shuffled": -6.588357765560918,
+  "gain": 0.061023880068691305
+ },
+ "Voynich A vs vowelless latin_pliny": {
+  "ll": -5.584509318365382,
+  "ll_shuffled": -5.619664760848064,
+  "gain": 0.0351554424826821
+ },
+ "CIPHER vowelless italian T=6 vs vowelless italian": {
+  "ll": -5.693636320959477,
+  "ll_shuffled": -5.947543975352553,
+  "gain": 0.2539076543930756,
+  "letter_accuracy": 0.9460649584774063
+ },
+ "Voynich B vs vowelless italian": {
+  "ll": -6.472799895237181,
+  "ll_shuffled": -6.5545801172264335,
+  "gain": 0.08178022198925294
+ },
+ "Voynich A vs vowelless italian": {
+  "ll": -5.542859720925388,
+  "ll_shuffled": -5.584765735911272,
+  "gain": 0.04190601498588453
+ },
+ "CIPHER vowelless german_luther T=6 vs vowelless german_luther": {
+  "ll": -5.66315492403061,
+  "ll_shuffled": -6.03813033264852,
+  "gain": 0.37497540861791023,
+  "letter_accuracy": 0.9262422588124798
+ },
+ "Voynich B vs vowelless german_luther": {
+  "ll": -6.441590628383999,
+  "ll_shuffled": -6.52102306794571,
+  "gain": 0.0794324395617112
+ },
+ "Voynich A vs vowelless german_luther": {
+  "ll": -5.516571450379776,
+  "ll_shuffled": -5.551886132875332,
+  "gain": 0.035314682495555694
+ }
+}

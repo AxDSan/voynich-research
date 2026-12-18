@@ -1,0 +1,442 @@
+{
+ "latin_pliny": {
+  "cipher_simple": {
+   "ll": -3.4247166197744505,
+   "dict_hit": 0.7129480467176802,
+   "letters_used": 21,
+   "top3_share": 0.3193821400801483,
+   "sample": "fascem herbae supinos cauda mordicus adprehensa | invicem detravi ad specum ideoque illo tempore | detrito esse dorso sunt his pares et in aegypto"
+  },
+  "cipher_homophonic": {
+   "ll": -4.214460672019537,
+   "dict_hit": 0.712897704389851,
+   "letters_used": 21,
+   "top3_share": 0.31942699922244155,
+   "sample": "fascem herbae supinos cauda mordicus adprehensa | invicem detrahi ad specum ideoque illo tempore | detrito esse dorso sunt his pares et in aegypto"
+  },
+  "voynich_A": {
+   "ll": -3.180580119683016,
+   "dict_hit": 0.12681779298545764,
+   "letters_used": 20,
+   "top3_share": 0.3566052117574198,
+   "sample": "nutat abus us unum pis pesa hyra a nis pisco | tesa lus is a bum glum dus uar cus cus qum | taum prba is abum pic ciuma fra qusum ta"
+  },
+  "surrogate_A": {
+   "ll": -3.1805059231550965,
+   "dict_hit": 0.14955332524539539,
+   "letters_used": 20,
+   "top3_share": 0.34535677746318016,
+   "sample": "ano dinta vinis veris vibum vibrico qusa tus ntuset um | vino qum diqum fis inisum vino cico dict qum tus pe | is pra vibum desis vino vibus des alla ciqum"
+  },
+  "voynich_B": {
+   "ll": -3.1895176840399277,
+   "dict_hit": 0.20883024613042375,
+   "letters_used": 19,
+   "top3_share": 0.3540598838202631,
+   "sample": "xviaro anum pat axcan cexvit exvint um caca vixint | ngit uniant orilit vint orint nt vilint es | aum det lint amat orint aevint qus s dit s um c"
+  },
+  "surrogate_B": {
+   "ll": -3.18527137329315,
+   "dict_hit": 0.12001251760287905,
+   "letters_used": 19,
+   "top3_share": 0.31172149814496036,
+   "sample": "gnt viont qum um qum nas arum gnt von | diont coraspion fle qum qus erus alint det | sus coxin erumaedint corit dit are nint ca andit dent calum asit"
+  }
+ },
+ "latin_vulgate": {
+  "cipher_simple": {
+   "ll": -3.340833197125996,
+   "dict_hit": 0.8192809930678704,
+   "letters_used": 21,
+   "top3_share": 0.33526688787841546,
+   "sample": "perditionem | radix enim omnium malorum est cupiditas quam | quidam appetentes erraverunt a fide et inseruerunt"
+  },
+  "cipher_homophonic": {
+   "ll": -4.156869640793469,
+   "dict_hit": 0.8202482669675963,
+   "letters_used": 21,
+   "top3_share": 0.3354389414608168,
+   "sample": "perditionem | radix enim omnium malorum est cupiditas quam | quidam appetentes erraverunt a fide et inseruerunt"
+  },
+  "voynich_A": {
+   "ll": -3.1415490231124545,
+   "dict_hit": 0.27074422583404617,
+   "letters_used": 19,
+   "top3_share": 0.4054594826354152,
+   "sample": "cudot arus um urum des dest psat t ces desct | dest fum es t cum irum pum usa pum pum qum | stum hant es arum den peust pat qusum st"
+  },
+  "surrogate_A": {
+   "ll": -3.1394497734896825,
+   "dict_hit": 0.26061541855078857,
+   "letters_used": 20,
+   "top3_share": 0.39812986271384043,
+   "sample": "ant derit veres praes verum veraent qust dus niuses um | vert qum doqum pes eresum vert nont donc qum dus fe | es fat verum deses vent verus des arit noqum"
+  },
+  "voynich_B": {
+   "ll": -3.135097583629364,
+   "dict_hit": 0.16280131946206547,
+   "letters_used": 19,
+   "top3_share": 0.29511575260550144,
+   "sample": "rauict enom vit ephin atraut traunt em hili qurint | nqut enaent erulut qunt trunt nt qulunt ss | iom fat qunt esit trant esqunt nos t fat d em d"
+  },
+  "surrogate_B": {
+   "ll": -3.098221713849441,
+   "dict_hit": 0.22536900850153863,
+   "letters_used": 19,
+   "top3_share": 0.35013739054197096,
+   "sample": "int hient qum um qum nes erum int don | dient verescaen prt qum qum trum erint dit | sum velin trumeshint verit fat ert nint ve endit dint verus esit"
+  }
+ },
+ "italian": {
+  "cipher_simple": {
+   "ll": -3.1944920579351392,
+   "dict_hit": 0.8371357718536888,
+   "letters_used": 21,
+   "top3_share": 0.34014869888475835,
+   "sample": "fu partito egli chiamati due de suoi famigli | ed un sondato di que che si ritenevano del | continuo appresso di lui uomo pio"
+  },
+  "cipher_homophonic": {
+   "ll": -3.982372179275819,
+   "dict_hit": 0.8370117792932424,
+   "letters_used": 21,
+   "top3_share": 0.34004220879801733,
+   "sample": "fu partito egli chiamati due de suoi famigli | ed un sondato di que che si ritenevano del | continuo appresso di lui uomo pio"
+  },
+  "voynich_A": {
+   "ll": -3.276328147549775,
+   "dict_hit": 0.21963216424294268,
+   "letters_used": 19,
+   "top3_share": 0.3204230384450479,
+   "sample": "attol mave ve vave gri glio peta o ase grino | alio che se o ave dave che vai che che che | love dino se mave dun prvio pia cheve co"
+  },
+  "surrogate_A": {
+   "ll": -3.2796924817774005,
+   "dict_hit": 0.2490349619499283,
+   "letters_used": 20,
+   "top3_share": 0.3326512646030122,
+   "sample": "sso duato quara fatra quave quntuco chio che schera ve | quno che drche pre marave quno cico drci che che du | ra dio quave grera quno quave gra mato ciche"
+  },
+  "voynich_B": {
+   "ll": -3.205263056618584,
+   "dict_hit": 0.1526516112661761,
+   "letters_used": 19,
+   "top3_share": 0.3348176148983427,
+   "sample": "ndisto sche quo uadun dondio ondino ve guau dinino | ndio rciuno orilio dino orino co dilino al | ste glo lino pamo orino pedino che o dio a ve a"
+  },
+  "surrogate_B": {
+   "ll": -3.2190691214761538,
+   "dict_hit": 0.1686746987951807,
+   "letters_used": 18,
+   "top3_share": 0.3251611799548803,
+   "sample": "sto gluto che ve ahe iui dave sto sut | gluto quadegndi sio che ahe mave dalto glo | ere quegi mavedislto quano gno dio isto qu diglo glto quari dino"
+  }
+ },
+ "french": {
+  "cipher_simple": {
+   "ll": -3.1524918104347366,
+   "dict_hit": 0.8417835542401235,
+   "letters_used": 23,
+   "top3_share": 0.3377573303368881,
+   "sample": "alors pierre prenant la parole dit en verite | je reconnais que dieu n a point d egard a | l apparence des personnes"
+  },
+  "cipher_homophonic": {
+   "ll": -4.048749116980932,
+   "dict_hit": 0.8408184274868099,
+   "letters_used": 23,
+   "top3_share": 0.33797994360463884,
+   "sample": "alors pierre prenant la parole dit en verite | je reconnais que dieu n a point d egard a | l apparence des personnes"
+  },
+  "voynich_A": {
+   "ll": -3.151347567692994,
+   "dict_hit": 0.13462360992301112,
+   "letters_used": 20,
+   "top3_share": 0.35424705826306513,
+   "sample": "luaet aret es urus jet jese lsot e ces jetre | lese les es e lus prux jus eta jus jus qus | leux vome es arus dil jeuse jot qusux le"
+  },
+  "surrogate_A": {
+   "ll": -3.14733701950962,
+   "dict_hit": 0.1449211426050513,
+   "letters_used": 20,
+   "top3_share": 0.35354160222703374,
+   "sample": "pre decan dilet droit dilux deroile quse dus causet ux | dere qus dilux fes eretus dere lele dill qux dus je | et von dilux diset dile dilet dit eron lelux"
+  },
+  "voynich_B": {
+   "ll": -3.0241148905552397,
+   "dict_hit": 0.14732301446333418,
+   "letters_used": 20,
+   "top3_share": 0.33649410558687853,
+   "sample": "iluros dent crs dipre lsilus siluis nt prir quiles | ilus jeures soueus quis souis es queuis de | rnt les quis ders souis deluis ent s qus e nt a"
+  },
+  "surrogate_B": {
+   "ll": -3.0303426930658857,
+   "dict_hit": 0.15229750169509207,
+   "letters_used": 19,
+   "top3_share": 0.3343454971185408,
+   "sample": "lis qures ant nt ant ere vont les pre | qures chorelure les ent ant sant vouis les | ent chale santreluis chous qus des iles cr dilus quis chont deus"
+  }
+ },
+ "german_luther": {
+  "cipher_simple": {
+   "ll": -3.1553031842737425,
+   "dict_hit": 0.8422404186249334,
+   "letters_used": 24,
+   "top3_share": 0.3415856451067983,
+   "sample": "und es sahen ihn alle die zu ldda und zu saron | wohneten die bekehreten sich zu dem herrn | zu joppe aber war eine jungerin mit wamen taber"
+  },
+  "cipher_homophonic": {
+   "ll": -3.9581162101598952,
+   "dict_hit": 0.8446145646591404,
+   "letters_used": 24,
+   "top3_share": 0.3419798040466985,
+   "sample": "und es sahen ihn alle die zu ldda und zu saron | wohneten die betehreten sich zu dem herrn | zu joppe aber war eine jungerin mit wamen taber"
+  },
+  "voynich_A": {
+   "ll": -3.1207082909601915,
+   "dict_hit": 0.1146278870829769,
+   "letters_used": 21,
+   "top3_share": 0.3375970654089848,
+   "sample": "meham aben en efer dun dant gnem t ben dunst | mant gen un t ger kler den eme gen gen sor | mter debt un aber dus sient gem voner mt"
+  },
+  "surrogate_A": {
+   "ll": -3.118927767701488,
+   "dict_hit": 0.1206573287746774,
+   "letters_used": 21,
+   "top3_share": 0.3394798829379714,
+   "sample": "uft dicht waben schen waber wachast vont den fkenam er | wach sor daspr zun ufuner wach sist dass sor den de | un det waber dunen wact waben dun icht saspr"
+  },
+  "voynich_B": {
+   "ll": -3.0235930750448388,
+   "dict_hit": 0.16599847754377062,
+   "letters_used": 23,
+   "top3_share": 0.2932897659320007,
+   "sample": "ndauft uger vot undes denda\u00df hndach er dene danich | cka\u00df esauch hmasa\u00df dach hmich st dasich st | upr wa\u00df sich unet hmich undach gen h wa\u00df s er s"
+  },
+  "surrogate_B": {
+   "ll": -3.045710219242165,
+   "dict_hit": 0.2002816460647786,
+   "letters_used": 22,
+   "top3_share": 0.3311593195693314,
+   "sample": "ich dauch der er ser gen uber ich dac | wauch zufendaus ist ger ser hmer umich voh | rer zunis hmerundach zufat wot ust gich zu uckat voch zuben unih"
+  }
+ },
+ "english": {
+  "cipher_simple": {
+   "ll": -3.236261981481927,
+   "dict_hit": 0.8743338771071234,
+   "letters_used": 23,
+   "top3_share": 0.31138199348754597,
+   "sample": "and the angel of the lord spake unto philip saying arise and | go toward the south unto the way that goeth down from jerusalem unto | gan which is jesert"
+  },
+  "cipher_homophonic": {
+   "ll": -4.036407790078354,
+   "dict_hit": 0.8723762914627515,
+   "letters_used": 23,
+   "top3_share": 0.3110331120226667,
+   "sample": "and the angel of the lord spake unto philip saying arise and | go toward the south unto the way that goeth down from jerusalem unto | gad which is jesert"
+  },
+  "voynich_A": {
+   "ll": -3.0991113969551978,
+   "dict_hit": 0.24540205303678359,
+   "letters_used": 22,
+   "top3_share": 0.3869753703968367,
+   "sample": "antre sine ne nond the thes beoe s ive theas | thes and he s ind tind and neo and and and | ernd tous he sind the arnes bof anend as"
+  },
+  "surrogate_A": {
+   "ll": -3.0885108495270135,
+   "dict_hit": 0.26579905150545935,
+   "letters_used": 21,
+   "top3_share": 0.39967641390468484,
+   "sample": "wis thius thime withe thind thithay anes und ounehe nd | this and thand the himend this amay thea and und th | he tof thind there this thine the fous amand"
+  },
+  "voynich_B": {
+   "ll": -3.071637330301295,
+   "dict_hit": 0.22933265668612027,
+   "letters_used": 20,
+   "top3_share": 0.3300764565180249,
+   "sample": "uphous hind the buthe wexche suthis nd thal thalis | ithe nervis salaly this salis is thalis fa | ond way alis ofom saris hethis ind s pre f nd a"
+  },
+  "surrogate_B": {
+   "ll": -3.070497930792912,
+   "dict_hit": 0.13524226777238826,
+   "letters_used": 19,
+   "top3_share": 0.331790139956591,
+   "sample": "pis uthis and nd and ive hand wis whi | pthis thavepthe was ind and sand haris bes | end thope sanghouris thary ply has icis th hipry beis thang hels"
+  }
+ },
+ "hebrew": {
+  "cipher_simple": {
+   "ll": -3.6047216119803807,
+   "dict_hit": 0.7309890588427412,
+   "letters_used": 26,
+   "top3_share": 0.31652913003395317,
+   "sample": "\u05d1\u05d9\u05e8\u05d5\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05e7\u05e8\u05d0\u05d9 \u05d4\u05e9\u05dd \u05d4\u05d6\u05d4 \u05d5\u05dc\u05de\u05e2\u05df \u05d6\u05d0\u05ea \u05d1\u05d0 \u05d4\u05e0\u05d4 \u05dc\u05d4\u05d1\u05d9\u05d0\u05dd \u05d0\u05ea\u05d5\u05e8\u05d9\u05dd | \u05d5\u05d9\u05e9\u05ea\u05d5\u05de\u05de\u05d5 \u05db\u05dc \u05d4\u05e9\u05de\u05e2\u05d9\u05dd \u05d5\u05d9\u05d0\u05de\u05e8\u05d5 \u05d4\u05dc\u05d0 \u05d6\u05d4 \u05d4\u05d5\u05d0 \u05d0\u05e9\u05e8 \u05d4\u05d0\u05d1\u05d9\u05d3 | \u05db\u05d9 \u05d6\u05d4 \u05d4\u05d5\u05d0 \u05d4\u05de\u05e9\u05d9\u05d7"
+  },
+  "cipher_homophonic": {
+   "ll": -4.336550332976778,
+   "dict_hit": 0.7306080235153231,
+   "letters_used": 26,
+   "top3_share": 0.3163942167157601,
+   "sample": "\u05d1\u05d9\u05e8\u05d5\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05e7\u05e8\u05d0\u05d9 \u05d4\u05e9\u05dd \u05d4\u05d6\u05d4 \u05d5\u05dc\u05de\u05e2\u05df \u05d6\u05d0\u05ea \u05d1\u05d0 \u05d4\u05e0\u05d4 \u05dc\u05d4\u05d1\u05d9\u05d0\u05dd \u05d0\u05e1\u05d5\u05e8\u05d9\u05dd | \u05d5\u05d9\u05e9\u05ea\u05d5\u05de\u05de\u05d5 \u05db\u05dc \u05d4\u05e9\u05de\u05e2\u05d9\u05dd \u05d5\u05d9\u05d0\u05de\u05e8\u05d5 \u05d4\u05dc\u05d0 \u05d6\u05d4 \u05d4\u05d5\u05d0 \u05d0\u05e9\u05e8 \u05d4\u05d0\u05d1\u05d9\u05d3 | \u05db\u05d9 \u05d6\u05d4 \u05d4\u05d5\u05d0 \u05d4\u05de\u05e9\u05d9\u05d7"
+  },
+  "voynich_A": {
+   "ll": -3.2266261733616135,
+   "dict_hit": 0.33426005132591957,
+   "letters_used": 23,
+   "top3_share": 0.3823305226049259,
+   "sample": "\u05d5\u05d9\u05d0\u05e8\u05d5 \u05d4\u05d5\u05d9\u05dd \u05d9\u05dd \u05d9\u05d5\u05d9\u05dd \u05d0\u05dc\u05da \u05d0\u05dc\u05d4\u05e8 \u05de\u05d4\u05e0\u05d4 \u05d4 \u05d5\u05d9\u05dd \u05d0\u05dc\u05d3\u05d1\u05e8 | \u05d5\u05d9\u05d4\u05e8 \u05de\u05d9\u05dd \u05dc\u05dd \u05d4 \u05d5\u05e1\u05e3 \u05d0\u05d5\u05d9\u05dd \u05d0\u05d9\u05dd \u05d9\u05d4\u05d7 \u05db\u05d9\u05dd \u05db\u05d9\u05dd \u05db\u05d9\u05dd | \u05d5\u05e8\u05d9\u05dd \u05d0\u05d7\u05e4\u05e8 \u05dc\u05dd \u05d4\u05d5\u05d9\u05dd \u05d0\u05e9\u05d5 \u05db\u05dc\u05d9\u05d4\u05e8 \u05d0\u05e0\u05d4 \u05d1\u05d9\u05d4\u05d9\u05dd \u05d4\u05e8"
+  },
+  "surrogate_A": {
+   "ll": -3.226529091133286,
+   "dict_hit": 0.28421749200397045,
+   "letters_used": 24,
+   "top3_share": 0.3684598729448714,
+   "sample": "\u05d4\u05d5\u05e8 \u05d0\u05dc\u05d5\u05e2\u05df \u05d0\u05e9\u05d5\u05d9\u05dd \u05d0\u05de\u05e0\u05d9\u05dd \u05d0\u05ea\u05d5\u05d9\u05dd \u05d0\u05dc\u05d5\u05d7\u05d9\u05d1\u05df \u05db\u05d9\u05d3\u05e8 \u05d0\u05d9\u05dd \u05d5\u05e2\u05d9\u05d4\u05d9\u05d4 \u05d9\u05dd | \u05d0\u05dc\u05e4\u05e8 \u05db\u05d9\u05dd \u05d0\u05dc\u05db\u05d9\u05dd \u05db\u05d9\u05dd \u05dc\u05d5\u05d9\u05d3\u05d9\u05dd \u05d0\u05dc\u05e4\u05e8 \u05db\u05dc\u05d1\u05df \u05d0\u05dc\u05d1\u05d5 \u05db\u05d9\u05dd \u05d0\u05d9\u05dd \u05d0\u05dc | \u05dc\u05da \u05d0\u05de\u05e8 \u05d0\u05ea\u05d5\u05d9\u05dd \u05d0\u05dc\u05d4\u05d9\u05dd \u05d0\u05e9\u05de\u05e8 \u05d0\u05ea\u05d5\u05d9\u05dd \u05d0\u05dc\u05da \u05d4\u05e4\u05d8\u05e8 \u05db\u05dc\u05db\u05d9\u05dd"
+  },
+  "voynich_B": {
+   "ll": -3.1866062081168924,
+   "dict_hit": 0.2113676731793961,
+   "letters_used": 20,
+   "top3_share": 0.32660601400990946,
+   "sample": "\u05d3\u05d1\u05e8\u05d0\u05d7\u05dd \u05d0\u05d9\u05e2\u05df \u05d4\u05d0\u05dd \u05d0\u05d3\u05d1\u05d5\u05d9 \u05d1\u05d5\u05d3\u05d1\u05e8\u05dd \u05d5\u05d3\u05d1\u05e0\u05d9\u05dd \u05db\u05df \u05d1\u05d0\u05d3\u05d5 \u05d1\u05e0\u05e6\u05d3\u05d9\u05dd | \u05d9\u05d4\u05e8\u05dd \u05db\u05d9\u05e8\u05d5\u05d9\u05dd \u05d5\u05d7\u05e8\u05d2\u05e8\u05dd \u05d1\u05e0\u05d9\u05dd \u05d5\u05e9\u05e8\u05d9\u05dd \u05d9\u05dd \u05d1\u05e0\u05d2\u05e0\u05d9\u05dd \u05dc\u05d5 | \u05d5\u05e2\u05df \u05d4\u05d2\u05dd \u05d2\u05e0\u05d9\u05dd \u05d0\u05dc\u05d0\u05dd \u05d5\u05de\u05e8\u05d9\u05dd \u05d0\u05dc\u05e4\u05e0\u05d9\u05dd \u05d9\u05e2\u05dc \u05d5 \u05d1\u05e8\u05dd \u05d5 \u05db\u05df \u05d5"
+  },
+  "surrogate_B": {
+   "ll": -3.162396463267775,
+   "dict_hit": 0.21759766338079592,
+   "letters_used": 19,
+   "top3_share": 0.33668701686108055,
+   "sample": "\u05d0\u05de\u05e8 \u05d0\u05e9\u05dc\u05de\u05e8 \u05d5\u05d9\u05dd \u05d9\u05dd \u05d5\u05d9\u05dd \u05d1\u05dc\u05d4 \u05dc\u05d5\u05d9\u05dd \u05d0\u05de\u05e8 \u05d0\u05dc\u05de | \u05d0\u05e9\u05dc\u05de\u05e8 \u05d0\u05ea\u05d5\u05dc\u05d4\u05d0\u05d7\u05dc\u05d1 \u05d0\u05d5\u05df \u05d1\u05d9\u05dd \u05d5\u05d9\u05dd \u05e8\u05d5\u05d9\u05dd \u05dc\u05db\u05e9\u05de\u05e8 \u05d0\u05de\u05e8 | \u05d4\u05d9\u05dd \u05d0\u05ea\u05d5\u05d0\u05d1 \u05e8\u05d5\u05d9\u05d3\u05e0\u05d4\u05e2\u05e9\u05de\u05e8 \u05d0\u05ea\u05d5\u05e9\u05e8 \u05d0\u05d7\u05e8 \u05dc\u05db\u05df \u05d1\u05e2\u05de\u05e8 \u05d0\u05ea \u05dc\u05de\u05e2\u05e9\u05e8 \u05d0\u05de\u05de\u05e8 \u05d0\u05dc\u05db\u05d9\u05d4 \u05dc\u05d4\u05d7\u05e8"
+  }
+ },
+ "arabic": {
+  "cipher_simple": {
+   "ll": -3.688171904170443,
+   "dict_hit": 0.7866251785349928,
+   "letters_used": 30,
+   "top3_share": 0.3663456814385379,
+   "sample": "\u062e\u0645\u0633\u0629 \u0627\u064a\u0627\u0645 \u0643\u0644 \u064a\u0648\u0645 \u0645\u0631\u0629 | \u0645\u0637\u0628\u0648\u062e\u0627 \u0645\u0639 \u0627\u0644\u0643\u0631\u0627\u062b \u064a\u0646\u0641\u0639 \u0645\u0646 \u0627\u0648\u062c\u0627\u0639 \u0627\u0644\u0627\u0631\u062d\u0627\u0645 \u0627\u0630\u0627 \u062c\u0644\u0633 \u0641\u064a\u0647\u0627 | \u0627\u064a\u0636\u0627 \u0639\u0644\u064a\u0647\u0627 \u0648\u062e\u0635\u0648\u0635\u0627 \u0627\u0644\u0627\u0641\u0627\u0639\u064a \u0627\u0644\u0633\u062e\u0631\u064a\u0629 \u0648\u0645\u0639 \u0646\u0637\u0631\u0648\u0646 \u0639\u0644\u0649"
+  },
+  "cipher_homophonic": {
+   "ll": -4.385419933479808,
+   "dict_hit": 0.7802999387880024,
+   "letters_used": 30,
+   "top3_share": 0.366080377321411,
+   "sample": "\u062e\u0645\u0633\u0629 \u0627\u064a\u0627\u0645 \u0643\u0644 \u064a\u0648\u0645 \u0645\u0631\u0629 | \u0645\u0637\u0628\u0648\u062e\u0627 \u0645\u0639 \u0627\u0644\u0643\u0631\u0627\u062b \u064a\u0646\u0641\u0639 \u0645\u0646 \u0627\u0648\u062c\u0627\u0639 \u0627\u0644\u0627\u0631\u062d\u0627\u0645 \u0627\u0630\u0627 \u062c\u0644\u0633 \u0641\u064a\u0647\u0627 | \u0627\u064a\u0636\u0627 \u0639\u0644\u064a\u0647\u0627 \u0648\u062e\u0635\u0648\u0635\u0627 \u0627\u0644\u0627\u0641\u0627\u0639\u064a \u0627\u0644\u0633\u062e\u0631\u064a\u0629 \u0648\u0645\u0639 \u0646\u0637\u0631\u0648\u0646 \u0639\u0644\u0649"
+  },
+  "voynich_A": {
+   "ll": -3.229162607146513,
+   "dict_hit": 0.26325919589392643,
+   "letters_used": 23,
+   "top3_share": 0.43954551950836074,
+   "sample": "\u062e\u0631\u0627\u0646\u0628 \u0648\u0642\u0631\u0647 \u064a\u0629 \u064a\u062d\u0631\u0629 \u0627\u0644\u0649 \u0627\u0644\u0649\u0621 \u0627\u0642\u064a\u0628 \u0646 \u0628\u0644\u0649 \u0627\u0644\u0643\u0645\u0646 | \u0627\u0644\u0649\u0621 \u0641\u0631\u0629 \u0644\u0649 \u0646 \u0641\u0631\u0629 \u0627\u062d\u0631\u0629 \u0641\u0631\u0629 \u064a\u0628\u0639 \u0627\u0631\u0629 \u0627\u0631\u0629 \u0648\u0631\u0629 | \u0628\u0646\u062f\u0629 \u0641\u064a\u0645\u0646 \u0644\u0649 \u0648\u0642\u062f\u0629 \u0627\u0644\u0645 \u0627\u0644\u0631\u0647\u0646 \u0641\u0633\u0628 \u0648\u0631\u0642\u062f\u0629 \u0627\u0646"
+  },
+  "surrogate_A": {
+   "ll": -3.2222827939185077,
+   "dict_hit": 0.25322598433881105,
+   "letters_used": 24,
+   "top3_share": 0.44985605177377525,
+   "sample": "\u063a\u0645\u0646 \u0627\u0644\u0645\u0627\u0646 \u0627\u0644\u0630\u0644\u0649 \u0627\u0641\u064a\u0644\u0649 \u0627\u0644\u062d\u0631\u0629 \u0627\u0644\u0645\u0633\u0644\u0645\u0646 \u0648\u0631\u0643\u0646 \u0627\u0631\u0647 \u0645\u0627\u0631\u0642\u0644\u0628 \u064a\u0629 | \u0627\u0644\u0645\u0646 \u0648\u0631\u0629 \u0627\u0644\u0634\u0631\u0629 \u0627\u0644\u0649 \u0644\u062d\u0644\u0642\u0631\u0629 \u0627\u0644\u0645\u0646 \u0648\u0644\u0645\u0646 \u0627\u0644\u0645\u0639 \u0648\u0631\u0629 \u0627\u0631\u0647 \u0627\u0644 | \u0644\u0649 \u0641\u064a\u0646 \u0627\u0644\u062d\u0631\u0629 \u0627\u0644\u0642\u0644\u0649 \u0627\u0644\u0645\u0646 \u0627\u0644\u062d\u0631\u0647 \u0627\u0644\u0649 \u0648\u0641\u064a\u0646 \u0648\u0644\u0634\u0631\u0629"
+  },
+  "voynich_B": {
+   "ll": -3.1046707802383025,
+   "dict_hit": 0.23709718345597564,
+   "letters_used": 26,
+   "top3_share": 0.37325943960362207,
+   "sample": "\u062a\u0641\u064a\u0627\u0644\u0649 \u0627\u0644\u0645\u0646 \u0648\u0627\u0647 \u0627\u0644\u0641\u0627\u0631 \u0641\u0627\u0644\u0641\u064a\u0629 \u0627\u0644\u063a\u064a\u0631\u0629 \u0645\u0646 \u0641\u0627\u0644\u0627 \u0641\u064a\u062a\u0639\u0631\u0629 | \u0631\u0641\u064a\u0629 \u0645\u0631\u0642\u0627\u0631\u0629 \u0627\u0644\u064a\u0639\u0636\u0629 \u0641\u064a\u0631\u0629 \u0627\u0644\u0634\u062f\u0629 \u062f\u0629 \u0641\u064a\u0639\u0636\u0631\u0629 \u0633\u0628 | \u0627\u0645\u0646 \u0641\u064a\u0629 \u0639\u0636\u0631\u0629 \u0627\u0630\u0627\u0647 \u0627\u0644\u062d\u062f\u0629 \u0627\u0633\u0641\u064a\u0631\u0629 \u0648\u0645\u0646 \u0647 \u0641\u064a\u0629 \u0628 \u0645\u0646 \u0628"
+  },
+  "surrogate_B": {
+   "ll": -3.1178090162954466,
+   "dict_hit": 0.11484900641527147,
+   "letters_used": 29,
+   "top3_share": 0.37120037635385816,
+   "sample": "\u062a\u0631\u0629 \u0643\u062b\u0627\u0631\u0629 \u0648\u0645\u0646 \u0645\u0646 \u0644\u0645\u0646 \u0641\u0627\u0621 \u0627\u0644\u0645\u0646 \u0628\u0631\u0629 \u0628\u0627\u0631 | \u0641\u0635\u0627\u0631\u0629 \u0648\u0627\u0644\u0627\u0646\u0641\u0642\u0627\u0631 \u0643\u0644\u0649 \u0641\u064a\u0646 \u0644\u0645\u0646 \u0627\u0644\u0645\u0646 \u0627\u0644\u0639\u0631\u0629 \u0641\u064a\u0629 | \u063a\u064a\u0646 \u0648\u0627\u0644\u062a\u0631 \u0627\u0644\u0645\u0632\u0627\u0633\u062a\u0639\u0631\u0629 \u0648\u0627\u0644\u0639\u0629 \u0641\u0642\u0629 \u0627\u0644\u0649 \u0641\u062a\u0631\u0629 \u0648\u0627 \u0627\u0631\u0628\u0639\u0629 \u0641\u064a\u0631\u0629 \u0648\u0627\u0644\u0645\u0646 \u0627\u0633\u0642\u0629"
+  }
+ },
+ "turkish": {
+  "cipher_simple": {
+   "ll": -3.414894332802768,
+   "dict_hit": 0.6779661016949152,
+   "letters_used": 22,
+   "top3_share": 0.29159186841977586,
+   "sample": "bulunuyoruz | o zaman hetrus soz al\u0131p soyle dedi tanr\u0131n\u0131n insanlar | aras\u0131nda ayr\u0131m yapmad\u0131g\u0131n\u0131 ama kendisinden korkan ve"
+  },
+  "cipher_homophonic": {
+   "ll": -4.251359633498073,
+   "dict_hit": 0.6790611312131023,
+   "letters_used": 22,
+   "top3_share": 0.29159186841977586,
+   "sample": "bulunuyoruz | o zaman hetrus soz al\u0131p soyle dedi tanr\u0131n\u0131n insanlar | aras\u0131nda ayr\u0131m yapmad\u0131g\u0131n\u0131 ama kendisinden korkan ve"
+  },
+  "voynich_A": {
+   "ll": -3.1624468219126585,
+   "dict_hit": 0.1199743370402053,
+   "letters_used": 20,
+   "top3_share": 0.3504359011004716,
+   "sample": "r\u0131sek er\u0131n on or\u0131n bin bize hplk e yan bince | kize k\u0131n iz e y\u0131n or\u0131n b\u0131z okt huz huz g\u0131z | km\u0131n kare iz er\u0131n bim htuze vlk g\u0131n\u0131n ke"
+  },
+  "surrogate_A": {
+   "ll": -3.163627306971866,
+   "dict_hit": 0.11370905481416124,
+   "letters_used": 21,
+   "top3_share": 0.35946608294273,
+   "sample": "oye darde biran brlan bir\u0131n birlame g\u0131ne d\u0131n yd\u0131zak on | biye g\u0131n dig\u0131n hin oran\u0131n biye gime dicm g\u0131n d\u0131n bi | in kle bir\u0131n dizin biye bir\u0131n din erle gig\u0131n"
+  },
+  "voynich_B": {
+   "ll": -3.2341690171663298,
+   "dict_hit": 0.1453945699061152,
+   "letters_used": 18,
+   "top3_share": 0.35776524859046643,
+   "sample": "rserla orun bim ordir dardem ardera on diyi derara | rdem ordira aletem dera alera sa detera kk | run sta tera onim alara ondera dun a vam k on k"
+  },
+  "surrogate_B": {
+   "ll": -3.2161939380625246,
+   "dict_hit": 0.05585980284775466,
+   "letters_used": 18,
+   "top3_share": 0.34258892963679716,
+   "sample": "ime olame k\u0131n in s\u0131n dun or\u0131n ime yam | olame burunilam oge diz s\u0131n er\u0131n orlde ole | n\u0131n busim er\u0131zunilde burle ole oge dime bu acile olde bur\u0131n onle"
+  }
+ },
+ "greek": {
+  "cipher_simple": {
+   "ll": -3.238258528925311,
+   "dict_hit": 0.7373296709215275,
+   "letters_used": 24,
+   "top3_share": 0.30780776849839864,
+   "sample": "\u03c4\u03b9\u03bd\u03b1 \u03b5\u03b1\u03c5\u03c4\u03bf\u03bd \u03bc\u03b5\u03b3\u03b1\u03bd | \u03c9 \u03c0\u03c1\u03bf\u03c3\u03b5\u03b9\u03c0\u03bf\u03bd \u03c0\u03b1\u03bd\u03c4\u03b5\u03c2 \u03b1\u03c0\u03bf \u03bc\u03b9\u03ba\u03c1\u03bf\u03c5 \u03b5\u03c9\u03c2 \u03bc\u03b5\u03b3\u03b1\u03bb\u03bf\u03c5 \u03bb\u03b5\u03b3\u03bf\u03bd\u03c4\u03b5\u03c2 | \u03bf\u03c5\u03c4\u03bf\u03c2 \u03b5\u03c3\u03c4\u03b9\u03bd \u03b7 \u03b4\u03c5\u03bd\u03b1\u03bc\u03b9\u03c2 \u03c4\u03bf\u03c5 \u03b8\u03b5\u03bf\u03c5 \u03b7 \u03bc\u03b5\u03b3\u03b1\u03bb\u03b7"
+  },
+  "cipher_homophonic": {
+   "ll": -3.941230621443532,
+   "dict_hit": 0.7394301718102009,
+   "letters_used": 24,
+   "top3_share": 0.3079212154532206,
+   "sample": "\u03c4\u03b9\u03bd\u03b1 \u03b5\u03b1\u03c5\u03c4\u03bf\u03bd \u03bc\u03b5\u03b3\u03b1\u03bd | \u03c9 \u03c0\u03c1\u03bf\u03c3\u03b5\u03b9\u03c0\u03bf\u03bd \u03c0\u03b1\u03bd\u03c4\u03b5\u03c2 \u03b1\u03c0\u03bf \u03bc\u03b9\u03ba\u03c1\u03bf\u03c5 \u03b5\u03c9\u03c2 \u03bc\u03b5\u03b3\u03b1\u03bb\u03bf\u03c5 \u03bb\u03b5\u03b3\u03bf\u03bd\u03c4\u03b5\u03c2 | \u03bf\u03c5\u03c4\u03bf\u03c2 \u03b5\u03c3\u03c4\u03b9\u03bd \u03b7 \u03b4\u03c5\u03bd\u03b1\u03bc\u03b9\u03c2 \u03c4\u03bf\u03c5 \u03b8\u03b5\u03bf\u03c5 \u03b7 \u03bc\u03b5\u03b3\u03b1\u03bb\u03b7"
+  },
+  "voynich_A": {
+   "ll": -3.059965017730842,
+   "dict_hit": 0.18905047048759624,
+   "letters_used": 22,
+   "top3_share": 0.31196703349054355,
+   "sample": "\u03c3\u03bf\u03bc\u03b7\u03c2 \u03b7\u03c3\u03bf\u03bd \u03bf\u03bd \u03bf\u03bb\u03bf\u03c2 \u03ba\u03b1\u03bd \u03ba\u03b1\u03bd\u03b7 \u03c0\u03bd\u03b1\u03b9 \u03b9 \u03b3\u03b5\u03bd \u03ba\u03b1\u03c5\u03c4\u03b7 | \u03c4\u03c9\u03bd\u03b7 \u03c0\u03bf\u03bd \u03b5\u03bd \u03b9 \u03c0\u03bf\u03c5 \u03b5\u03bb\u03bf\u03c2 \u03c0\u03bf\u03bd \u03bf\u03b9\u03c1 \u03c0\u03bf\u03bd \u03c0\u03bf\u03bd \u03c4\u03bf\u03c5 | \u03c4\u03b9\u03bf\u03c2 \u03ba\u03c1\u03c7\u03b9 \u03b5\u03bd \u03b7\u03c3\u03bf\u03c2 \u03ba\u03b1\u03bd \u03c0\u03b5\u03bf\u03bd\u03b7 \u03c0\u03c1\u03b9 \u03c4\u03bf\u03bd\u03bf\u03c2 \u03c4\u03b7"
+  },
+  "surrogate_A": {
+   "ll": -3.0633124947041805,
+   "dict_hit": 0.18727252674534026,
+   "letters_used": 23,
+   "top3_share": 0.31454471912251064,
+   "sample": "\u03b2\u03bb\u03b7 \u03ba\u03b1\u03bb\u03b5\u03b9 \u03b4\u03b5\u03bb\u03b5\u03bd \u03ba\u03c5\u03b8\u03b5\u03bd \u03b4\u03b5\u03b3\u03bf\u03c2 \u03b4\u03b5\u03b3\u03c1\u03b1\u03c4\u03b9 \u03c4\u03bf\u03bd\u03b9 \u03c4\u03bf\u03bd \u03c3\u03c4\u03bf\u03bd\u03b1\u03b9 \u03bf\u03c2 | \u03b4\u03b5\u03b3\u03b9 \u03c4\u03bf\u03c2 \u03ba\u03b1\u03c4\u03bf\u03c2 \u03c0\u03b5\u03bd \u03b5\u03bb\u03b5\u03bd\u03bf\u03c2 \u03b4\u03b5\u03b3\u03b9 \u03c4\u03b1\u03c4\u03b9 \u03ba\u03b1\u03c4\u03b9 \u03c4\u03bf\u03c2 \u03c4\u03bf\u03bd \u03ba\u03b1 | \u03b5\u03bd \u03c0\u03c1\u03b9 \u03b4\u03b5\u03b3\u03bf\u03c2 \u03ba\u03b1\u03bd\u03b1\u03bd \u03b4\u03b5\u03bb\u03b9 \u03b4\u03b5\u03b3\u03bf\u03bd \u03ba\u03b1\u03bd \u03b7\u03c3\u03b1\u03b9 \u03c4\u03b1\u03c4\u03bf\u03c2"
+  },
+  "voynich_B": {
+   "ll": -3.011784786566295,
+   "dict_hit": 0.1697538695762497,
+   "letters_used": 21,
+   "top3_share": 0.3168460618486246,
+   "sample": "\u03c3\u03ba\u03c1\u03b5\u03bb\u03b7 \u03b5\u03b9\u03c9\u03bd \u03b4\u03b5\u03c2 \u03b5\u03c3\u03c0\u03b5\u03b9 \u03c4\u03b7\u03c3\u03ba\u03b1\u03c2 \u03b7\u03c3\u03ba\u03b1\u03b9\u03c2 \u03bf\u03bd \u03c0\u03b5\u03c3\u03b5 \u03ba\u03b1\u03c3\u03b1\u03b9\u03c2 | \u03b9\u03ba\u03b1\u03c2 \u03bf\u03b9\u03b8\u03b5\u03b9\u03c2 \u03b7\u03c3\u03b1\u03b2\u03b1\u03c2 \u03ba\u03b1\u03b9\u03c2 \u03b7\u03c3\u03b1\u03b9\u03c2 \u03b9\u03c2 \u03ba\u03b1\u03b2\u03b1\u03b9\u03c2 va | \u03b5\u03c9\u03bd \u03ba\u03b1\u03c2 \u03b2\u03b1\u03b9\u03c2 \u03b5\u03bd\u03bf\u03c2 \u03b7\u03c3\u03b1\u03b9\u03c2 \u03bf\u03c5\u03ba\u03b1\u03b9\u03c2 \u03c4\u03bf\u03c5 \u03b7 \u03ba\u03b1\u03c2 \u03b9 \u03bf\u03bd \u03c4"
+  },
+  "surrogate_B": {
+   "ll": -3.017175450407177,
+   "dict_hit": 0.1742033067334272,
+   "letters_used": 20,
+   "top3_share": 0.326775652471426,
+   "sample": "\u03b4\u03b9\u03c2 \u03c0\u03c1\u03b1\u03b9\u03c2 \u03c4\u03c9\u03bd \u03bf\u03bd \u03c4\u03c9\u03bd \u03c4\u03b1\u03c5 \u03b1\u03c4\u03c9\u03bd \u03b4\u03b9\u03c2 \u03bc\u03b1\u03b9 | \u03c0\u03c1\u03b1\u03b9\u03c2 \u03ba\u03b1\u03c4\u03b1\u03c5\u03b4\u03b5\u03b1\u03b9 \u03c0\u03b9\u03c2 \u03c4\u03c9\u03bd \u03c4\u03bf\u03bd \u03b7\u03c3\u03bf\u03bd \u03b1\u03bb\u03b5\u03b9\u03c2 \u03b4\u03b9\u03c2 | \u03bd\u03bf\u03bd \u03ba\u03b1\u03c3\u03bc\u03b9 \u03b7\u03c3\u03c9\u03bd\u03b1\u03c5\u03bc\u03b5\u03b9\u03c2 \u03ba\u03b1\u03bb\u03b5\u03c2 \u03b4\u03bf\u03c2 \u03b1\u03b9\u03b7 \u03b9\u03b4\u03b9\u03c2 \u03ba\u03b1 \u03b1\u03b9\u03b4\u03b5\u03c2 \u03b4\u03b5\u03b9\u03c2 \u03ba\u03b1\u03c0\u03bf\u03c5 \u03b1\u03c5\u03bf\u03c2"
+  }
+ }
+}

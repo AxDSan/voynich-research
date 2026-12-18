@@ -1,0 +1,7 @@
+lines 600 words 11175 word types 3201 LM lines 4000
+segmenter type agreement with truth: 3174/3201 = 0.9916
+truth PS types: 3074 of 3201
+oracle segmentation          ntok=16852 LL=-6.0215 acc=0.0039
+Segmenter segmentation       ntok=16977 LL=-5.7567 acc=0.9479
+all-unigram segmentation     ntok=11175 LL=-9.1608 acc=0.0252
+constant-letter decoder on Segmenter tokens (always e): acc=0.1195

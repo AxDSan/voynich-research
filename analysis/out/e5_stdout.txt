@@ -1,0 +1,40 @@
+[B] closest 40% of gaps: n=6921
+      I(x; first glyph of next word)     +0.3784  (shuffle sd 0.0023)
+      I(x; second glyph)                 +0.2690  (shuffle sd 0.0029)
+      I(x; second glyph | first)         +0.0209  (shuffle sd 0.0041)
+      I(x; prefix qo/q/o/none)           +0.1405  (shuffle sd 0.0011)
+      I(x; first glyph of the stem)      +0.2149  (shuffle sd 0.0021)
+      I(x; prefix | stem start)          +0.1711  (shuffle sd 0.0024)
+      I(x; stem start | prefix)          +0.2473  (shuffle sd 0.0036)
+      after a word ending in other           : none:67%  o:27%  qo:6%  q:0%
+      after a word ending in other | stem    : ch:23%  a:20%  sh:12%  k:10%  t:10%  l:10%  d:4%  y:3%
+      after a word ending in y,l,d,o         : none:60%  qo:30%  o:9%  q:1%
+      after a word ending in y,l,d,o | stem  : k:26%  l:19%  t:13%  ch:10%  d:8%  sh:6%  r:4%  p:3%
+[B] all gaps: n=16851
+      I(x; first glyph of next word)     +0.2130  (shuffle sd 0.0008)
+      I(x; second glyph)                 +0.1622  (shuffle sd 0.0011)
+      I(x; second glyph | first)         +0.0262  (shuffle sd 0.0023)
+      I(x; prefix qo/q/o/none)           +0.0840  (shuffle sd 0.0005)
+      I(x; first glyph of the stem)      +0.1255  (shuffle sd 0.0012)
+      I(x; prefix | stem start)          +0.0961  (shuffle sd 0.0012)
+      I(x; stem start | prefix)          +0.1395  (shuffle sd 0.0017)
+[A] closest 40% of gaps: n=2897
+      I(x; first glyph of next word)     +0.1980  (shuffle sd 0.0051)
+      I(x; second glyph)                 +0.1132  (shuffle sd 0.0054)
+      I(x; second glyph | first)         +0.0401  (shuffle sd 0.0080)
+      I(x; prefix qo/q/o/none)           +0.0277  (shuffle sd 0.0024)
+      I(x; first glyph of the stem)      +0.1449  (shuffle sd 0.0063)
+      I(x; prefix | stem start)          +0.0740  (shuffle sd 0.0042)
+      I(x; stem start | prefix)          +0.1897  (shuffle sd 0.0064)
+      after a word ending in other           : none:75%  o:18%  qo:7%  q:0%
+      after a word ending in other | stem    : ch:25%  d:13%  sh:12%  k:7%  a:7%  t:6%  cth:6%  y:6%
+      after a word ending in y,l,d,o         : none:78%  qo:12%  o:10%  q:0%
+      after a word ending in y,l,d,o | stem  : d:23%  k:17%  ch:17%  t:14%  sh:7%  cth:4%  s:3%  y:3%
+[A] all gaps: n=7098
+      I(x; first glyph of next word)     +0.1038  (shuffle sd 0.0023)
+      I(x; second glyph)                 +0.0619  (shuffle sd 0.0026)
+      I(x; second glyph | first)         +0.0291  (shuffle sd 0.0042)
+      I(x; prefix qo/q/o/none)           +0.0210  (shuffle sd 0.0011)
+      I(x; first glyph of the stem)      +0.0730  (shuffle sd 0.0021)
+      I(x; prefix | stem start)          +0.0384  (shuffle sd 0.0024)
+      I(x; stem start | prefix)          +0.0924  (shuffle sd 0.0038)

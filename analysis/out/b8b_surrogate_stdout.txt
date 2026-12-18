@@ -1,0 +1,5 @@
+edge-coupled surrogate of Voynich B vs hebrew LL=-6.4457 shuf=-6.5080 gain=+0.0623
+edge-coupled surrogate of Voynich B vs german_luther LL=-6.3850 shuf=-6.4552 gain=+0.0702
+edge-coupled surrogate of Voynich B vs latin_pliny LL=-6.4352 shuf=-6.5070 gain=+0.0717
+edge-coupled surrogate of Voynich B vs italian LL=-6.4063 shuf=-6.4887 gain=+0.0824
+edge-coupled surrogate of Voynich B vs arabic LL=-6.4283 shuf=-6.4946 gain=+0.0663

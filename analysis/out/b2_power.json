@@ -1,0 +1,122 @@
+{
+ "Naibbe-XL T= 6 B-size (Latin) vs Latin LM": {
+  "n_words": 22508,
+  "n_tokens": 34221,
+  "U": 119,
+  "P": 133,
+  "S": 131,
+  "ll": -5.917448205282161,
+  "ll_shuffled": -6.221424659364132,
+  "gain": 0.3039764540819707,
+  "restarts": [
+   -5.919551335797135,
+   -6.083963811409097,
+   -5.917874691444159,
+   -5.917644326390255,
+   -5.917448205282161,
+   -5.924018476755245
+  ],
+  "letter_accuracy": 0.8926494533612468,
+  "sample": "matimverineopusnaturaeortieruretcibessuoshomini nerrabimusfateriquecodemusignotaesseperquaevihagneme idurmqumaccodibumexistimaveritnominovilitatenoexptuspalo"
+ },
+ "Naibbe-XL T=12 B-size (Latin) vs Latin LM": {
+  "n_words": 22530,
+  "n_tokens": 34231,
+  "U": 151,
+  "P": 260,
+  "S": 261,
+  "ll": -6.568867268876275,
+  "ll_shuffled": -6.852675152148203,
+  "gain": 0.28380788327192796,
+  "restarts": [
+   -6.5826590153316555,
+   -6.729258194698288,
+   -6.729635429644511,
+   -6.568867268876275,
+   -6.731591033150407,
+   -6.611844815331296
+  ],
+  "letter_accuracy": 0.8573680523120037,
+  "sample": "maxiqumhineepuscaturanerdiamurespibossuoshomini narrabimuspateriquecogemusignotaessepermquaeviuetneme idharqumacmeribumeinisdimaveritnomibumvilitateverestuspagn"
+ },
+ "Naibbe-XL T=20 B-size (Latin) vs Latin LM": {
+  "n_words": 22530,
+  "n_tokens": 34458,
+  "U": 157,
+  "P": 422,
+  "S": 418,
+  "ll": -6.9529979830028825,
+  "ll_shuffled": -7.2444545732090075,
+  "gain": 0.291456590206125,
+  "restarts": [
+   -7.115839917388851,
+   -7.110650693479293,
+   -7.110752696724473,
+   -6.9529979830028825,
+   -7.108646278001355,
+   -6.959292136370337
+  ],
+  "letter_accuracy": 0.8194766767231376,
+  "sample": "malamumvineopugnaturarorfiererexcinnssuoshomini narrabisuspateriquecodemusignataesseperqueevivagnemo isparfumabhodibumavistimqutritnomibumvivitatedeneptuspex"
+ },
+ "Naibbe-XL T= 6 A-size (Latin) vs Latin LM": {
+  "n_words": 11025,
+  "n_tokens": 16951,
+  "U": 99,
+  "P": 132,
+  "S": 129,
+  "ll": -5.871801672504435,
+  "ll_shuffled": -6.145686911324203,
+  "gain": 0.27388523881976834,
+  "restarts": [
+   -6.0125054078174776,
+   -5.871801672504435,
+   -6.015154546368127,
+   -5.874457914282422,
+   -5.8785844906630444,
+   -5.95134331458138
+  ],
+  "letter_accuracy": 0.8163913222411664,
+  "sample": "matimferineopusnatureeordiemuratcibessuosuomini nerrabibusfateriquecobamusignotaessederquaevibagneme iverrprumaccovitumexistimaveritnominovilitatenoepentuspalo"
+ },
+ "Naibbe-XL T=12 A-size (Latin) vs Latin LM": {
+  "n_words": 11028,
+  "n_tokens": 16838,
+  "U": 140,
+  "P": 251,
+  "S": 246,
+  "ll": -6.575886752535873,
+  "ll_shuffled": -6.750403286515461,
+  "gain": 0.17451653397958733,
+  "restarts": [
+   -6.639936785355452,
+   -6.64245383123473,
+   -6.6297544541867826,
+   -6.647556187873088,
+   -6.633232444833698,
+   -6.575886752535873
+  ],
+  "letter_accuracy": 0.36666864502344354,
+  "sample": "rabusentemqulesmaduraeprhuodequmqulesseontacosi nebrilibesquteriviopodexisinodiosseculneraequentsequ excervigacturecereisistibacalumnonusincututadevecosquscius"
+ },
+ "Naibbe-XL T=20 A-size (Latin) vs Latin LM": {
+  "n_words": 11010,
+  "n_tokens": 16982,
+  "U": 139,
+  "P": 407,
+  "S": 385,
+  "ll": -6.902823270897726,
+  "ll_shuffled": -7.110645617446548,
+  "gain": 0.2078223465488218,
+  "restarts": [
+   -6.9992855582775295,
+   -6.9925391465682365,
+   -6.999181504738241,
+   -7.0066951958635695,
+   -6.902823270897726,
+   -6.919170393350871
+  ],
+  "letter_accuracy": 0.5376464355095073,
+  "sample": "matexemvindepugnetureaerviamopetconossuerveruni nerpaqumumviterabuaritumusignotaessegemqueativegnemo ippumqulismedibamiuemqumqutretneminulvivitefiterestustias"
+ }
+}

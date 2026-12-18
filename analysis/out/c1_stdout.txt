@@ -1,0 +1,70 @@
+== latin_pliny (K=22)
+   known answer: simple substitution              LL=-3.425 bits/sym  dict-hit= 71.3%  letters used=21 top3=32%  fascem herbae supinos cauda mordicus adprehensa | invicem detravi ad specum ideoque illo t
+   known answer: homophonic (1-3 variants)        LL=-4.214 bits/sym  dict-hit= 71.3%  letters used=21 top3=32%  fascem herbae supinos cauda mordicus adprehensa | invicem detrahi ad specum ideoque illo t
+   Voynich A                                      LL=-3.181 bits/sym  dict-hit= 12.7%  letters used=20 top3=36%  nutat abus us unum pis pesa hyra a nis pisco | tesa lus is a bum glum dus uar cus cus qum 
+   order-2 Markov surrogate of Voynich A          LL=-3.181 bits/sym  dict-hit= 15.0%  letters used=20 top3=35%  ano dinta vinis veris vibum vibrico qusa tus ntuset um | vino qum diqum fis inisum vino ci
+   Voynich B                                      LL=-3.190 bits/sym  dict-hit= 20.9%  letters used=19 top3=35%  xviaro anum pat axcan cexvit exvint um caca vixint | ngit uniant orilit vint orint nt vili
+   order-2 Markov surrogate of Voynich B          LL=-3.185 bits/sym  dict-hit= 12.0%  letters used=19 top3=31%  gnt viont qum um qum nas arum gnt von | diont coraspion fle qum qus erus alint det | sus c
+== latin_vulgate (K=22)
+   known answer: simple substitution              LL=-3.341 bits/sym  dict-hit= 81.9%  letters used=21 top3=34%  perditionem | radix enim omnium malorum est cupiditas quam | quidam appetentes erraverunt 
+   known answer: homophonic (1-3 variants)        LL=-4.157 bits/sym  dict-hit= 82.0%  letters used=21 top3=34%  perditionem | radix enim omnium malorum est cupiditas quam | quidam appetentes erraverunt 
+   Voynich A                                      LL=-3.142 bits/sym  dict-hit= 27.1%  letters used=19 top3=41%  cudot arus um urum des dest psat t ces desct | dest fum es t cum irum pum usa pum pum qum 
+   order-2 Markov surrogate of Voynich A          LL=-3.139 bits/sym  dict-hit= 26.1%  letters used=20 top3=40%  ant derit veres praes verum veraent qust dus niuses um | vert qum doqum pes eresum vert no
+   Voynich B                                      LL=-3.135 bits/sym  dict-hit= 16.3%  letters used=19 top3=30%  rauict enom vit ephin atraut traunt em hili qurint | nqut enaent erulut qunt trunt nt qulu
+   order-2 Markov surrogate of Voynich B          LL=-3.098 bits/sym  dict-hit= 22.5%  letters used=19 top3=35%  int hient qum um qum nes erum int don | dient verescaen prt qum qum trum erint dit | sum v
+== italian (K=21)
+   known answer: simple substitution              LL=-3.194 bits/sym  dict-hit= 83.7%  letters used=21 top3=34%  fu partito egli chiamati due de suoi famigli | ed un sondato di que che si ritenevano del 
+   known answer: homophonic (1-3 variants)        LL=-3.982 bits/sym  dict-hit= 83.7%  letters used=21 top3=34%  fu partito egli chiamati due de suoi famigli | ed un sondato di que che si ritenevano del 
+   Voynich A                                      LL=-3.276 bits/sym  dict-hit= 22.0%  letters used=19 top3=32%  attol mave ve vave gri glio peta o ase grino | alio che se o ave dave che vai che che che 
+   order-2 Markov surrogate of Voynich A          LL=-3.280 bits/sym  dict-hit= 24.9%  letters used=20 top3=33%  sso duato quara fatra quave quntuco chio che schera ve | quno che drche pre marave quno ci
+   Voynich B                                      LL=-3.205 bits/sym  dict-hit= 15.3%  letters used=19 top3=33%  ndisto sche quo uadun dondio ondino ve guau dinino | ndio rciuno orilio dino orino co dili
+   order-2 Markov surrogate of Voynich B          LL=-3.219 bits/sym  dict-hit= 16.9%  letters used=18 top3=33%  sto gluto che ve ahe iui dave sto sut | gluto quadegndi sio che ahe mave dalto glo | ere q
+== french (K=24)
+   known answer: simple substitution              LL=-3.152 bits/sym  dict-hit= 84.2%  letters used=23 top3=34%  alors pierre prenant la parole dit en verite | je reconnais que dieu n a point d egard a |
+   known answer: homophonic (1-3 variants)        LL=-4.049 bits/sym  dict-hit= 84.1%  letters used=23 top3=34%  alors pierre prenant la parole dit en verite | je reconnais que dieu n a point d egard a |
+   Voynich A                                      LL=-3.151 bits/sym  dict-hit= 13.5%  letters used=20 top3=35%  luaet aret es urus jet jese lsot e ces jetre | lese les es e lus prux jus eta jus jus qus 
+   order-2 Markov surrogate of Voynich A          LL=-3.147 bits/sym  dict-hit= 14.5%  letters used=20 top3=35%  pre decan dilet droit dilux deroile quse dus causet ux | dere qus dilux fes eretus dere le
+   Voynich B                                      LL=-3.024 bits/sym  dict-hit= 14.7%  letters used=20 top3=34%  iluros dent crs dipre lsilus siluis nt prir quiles | ilus jeures soueus quis souis es queu
+   order-2 Markov surrogate of Voynich B          LL=-3.030 bits/sym  dict-hit= 15.2%  letters used=19 top3=33%  lis qures ant nt ant ere vont les pre | qures chorelure les ent ant sant vouis les | ent c
+== german_luther (K=24)
+   known answer: simple substitution              LL=-3.155 bits/sym  dict-hit= 84.2%  letters used=24 top3=34%  und es sahen ihn alle die zu ldda und zu saron | wohneten die bekehreten sich zu dem herrn
+   known answer: homophonic (1-3 variants)        LL=-3.958 bits/sym  dict-hit= 84.5%  letters used=24 top3=34%  und es sahen ihn alle die zu ldda und zu saron | wohneten die betehreten sich zu dem herrn
+   Voynich A                                      LL=-3.121 bits/sym  dict-hit= 11.5%  letters used=21 top3=34%  meham aben en efer dun dant gnem t ben dunst | mant gen un t ger kler den eme gen gen sor 
+   order-2 Markov surrogate of Voynich A          LL=-3.119 bits/sym  dict-hit= 12.1%  letters used=21 top3=34%  uft dicht waben schen waber wachast vont den fkenam er | wach sor daspr zun ufuner wach si
+   Voynich B                                      LL=-3.024 bits/sym  dict-hit= 16.6%  letters used=23 top3=29%  ndauft uger vot undes dendaß hndach er dene danich | ckaß esauch hmasaß dach hmich st dasi
+   order-2 Markov surrogate of Voynich B          LL=-3.046 bits/sym  dict-hit= 20.0%  letters used=22 top3=33%  ich dauch der er ser gen uber ich dac | wauch zufendaus ist ger ser hmer umich voh | rer z
+== english (K=24)
+   known answer: simple substitution              LL=-3.236 bits/sym  dict-hit= 87.4%  letters used=23 top3=31%  and the angel of the lord spake unto philip saying arise and | go toward the south unto th
+   known answer: homophonic (1-3 variants)        LL=-4.036 bits/sym  dict-hit= 87.2%  letters used=23 top3=31%  and the angel of the lord spake unto philip saying arise and | go toward the south unto th
+   Voynich A                                      LL=-3.099 bits/sym  dict-hit= 24.5%  letters used=22 top3=39%  antre sine ne nond the thes beoe s ive theas | thes and he s ind tind and neo and and and 
+   order-2 Markov surrogate of Voynich A          LL=-3.089 bits/sym  dict-hit= 26.6%  letters used=21 top3=40%  wis thius thime withe thind thithay anes und ounehe nd | this and thand the himend this am
+   Voynich B                                      LL=-3.072 bits/sym  dict-hit= 22.9%  letters used=20 top3=33%  uphous hind the buthe wexche suthis nd thal thalis | ithe nervis salaly this salis is thal
+   order-2 Markov surrogate of Voynich B          LL=-3.070 bits/sym  dict-hit= 13.5%  letters used=19 top3=33%  pis uthis and nd and ive hand wis whi | pthis thavepthe was ind and sand haris bes | end t
+== hebrew (K=27)
+   known answer: simple substitution              LL=-3.605 bits/sym  dict-hit= 73.1%  letters used=26 top3=32%  בירושלים את קראי השם הזה ולמען זאת בא הנה להביאם אתורים | וישתוממו כל השמעים ויאמרו הלא זה
+   known answer: homophonic (1-3 variants)        LL=-4.337 bits/sym  dict-hit= 73.1%  letters used=26 top3=32%  בירושלים את קראי השם הזה ולמען זאת בא הנה להביאם אסורים | וישתוממו כל השמעים ויאמרו הלא זה
+   Voynich A                                      LL=-3.227 bits/sym  dict-hit= 33.4%  letters used=23 top3=38%  ויארו הוים ים יוים אלך אלהר מהנה ה וים אלדבר | ויהר מים לם ה וסף אוים אים יהח כים כים כים 
+   order-2 Markov surrogate of Voynich A          LL=-3.227 bits/sym  dict-hit= 28.4%  letters used=24 top3=37%  הור אלוען אשוים אמנים אתוים אלוחיבן כידר אים ועיהיה ים | אלפר כים אלכים כים לוידים אלפר כל
+   Voynich B                                      LL=-3.187 bits/sym  dict-hit= 21.1%  letters used=20 top3=33%  דבראחם איען האם אדבוי בודברם ודבנים כן באדו בנצדים | יהרם כירוים וחרגרם בנים ושרים ים בנגנ
+   order-2 Markov surrogate of Voynich B          LL=-3.162 bits/sym  dict-hit= 21.8%  letters used=19 top3=34%  אמר אשלמר וים ים וים בלה לוים אמר אלמ | אשלמר אתולהאחלב און בים וים רוים לכשמר אמר | הים א
+== arabic (K=31)
+   known answer: simple substitution              LL=-3.688 bits/sym  dict-hit= 78.7%  letters used=30 top3=37%  خمسة ايام كل يوم مرة | مطبوخا مع الكراث ينفع من اوجاع الارحام اذا جلس فيها | ايضا عليها وخ
+   known answer: homophonic (1-3 variants)        LL=-4.385 bits/sym  dict-hit= 78.0%  letters used=30 top3=37%  خمسة ايام كل يوم مرة | مطبوخا مع الكراث ينفع من اوجاع الارحام اذا جلس فيها | ايضا عليها وخ
+   Voynich A                                      LL=-3.229 bits/sym  dict-hit= 26.3%  letters used=23 top3=44%  خرانب وقره ية يحرة الى الىء اقيب ن بلى الكمن | الىء فرة لى ن فرة احرة فرة يبع ارة ارة ورة 
+   order-2 Markov surrogate of Voynich A          LL=-3.222 bits/sym  dict-hit= 25.3%  letters used=24 top3=45%  غمن المان الذلى افيلى الحرة المسلمن وركن اره مارقلب ية | المن ورة الشرة الى لحلقرة المن ول
+   Voynich B                                      LL=-3.105 bits/sym  dict-hit= 23.7%  letters used=26 top3=37%  تفيالى المن واه الفار فالفية الغيرة من فالا فيتعرة | رفية مرقارة اليعضة فيرة الشدة دة فيعض
+   order-2 Markov surrogate of Voynich B          LL=-3.118 bits/sym  dict-hit= 11.5%  letters used=29 top3=37%  ترة كثارة ومن من لمن فاء المن برة بار | فصارة والانفقار كلى فين لمن المن العرة فية | غين و
+== turkish (K=23)
+   known answer: simple substitution              LL=-3.415 bits/sym  dict-hit= 67.8%  letters used=22 top3=29%  bulunuyoruz | o zaman hetrus soz alıp soyle dedi tanrının insanlar | arasında ayrım yapmad
+   known answer: homophonic (1-3 variants)        LL=-4.251 bits/sym  dict-hit= 67.9%  letters used=22 top3=29%  bulunuyoruz | o zaman hetrus soz alıp soyle dedi tanrının insanlar | arasında ayrım yapmad
+   Voynich A                                      LL=-3.162 bits/sym  dict-hit= 12.0%  letters used=20 top3=35%  rısek erın on orın bin bize hplk e yan bince | kize kın iz e yın orın bız okt huz huz gız 
+   order-2 Markov surrogate of Voynich A          LL=-3.164 bits/sym  dict-hit= 11.4%  letters used=21 top3=36%  oye darde biran brlan birın birlame gıne dın ydızak on | biye gın digın hin oranın biye gi
+   Voynich B                                      LL=-3.234 bits/sym  dict-hit= 14.5%  letters used=18 top3=36%  rserla orun bim ordir dardem ardera on diyi derara | rdem ordira aletem dera alera sa dete
+   order-2 Markov surrogate of Voynich B          LL=-3.216 bits/sym  dict-hit=  5.6%  letters used=18 top3=34%  ime olame kın in sın dun orın ime yam | olame burunilam oge diz sın erın orlde ole | nın b
+== greek (K=27)
+   known answer: simple substitution              LL=-3.238 bits/sym  dict-hit= 73.7%  letters used=24 top3=31%  τινα εαυτον μεγαν | ω προσειπον παντες απο μικρου εως μεγαλου λεγοντες | ουτος εστιν η δυν
+   known answer: homophonic (1-3 variants)        LL=-3.941 bits/sym  dict-hit= 73.9%  letters used=24 top3=31%  τινα εαυτον μεγαν | ω προσειπον παντες απο μικρου εως μεγαλου λεγοντες | ουτος εστιν η δυν
+   Voynich A                                      LL=-3.060 bits/sym  dict-hit= 18.9%  letters used=22 top3=31%  σομης ησον ον ολος καν κανη πναι ι γεν καυτη | τωνη πον εν ι που ελος πον οιρ πον πον του 
+   order-2 Markov surrogate of Voynich A          LL=-3.063 bits/sym  dict-hit= 18.7%  letters used=23 top3=31%  βλη καλει δελεν κυθεν δεγος δεγρατι τονι τον στοναι ος | δεγι τος κατος πεν ελενος δεγι τα
+   Voynich B                                      LL=-3.012 bits/sym  dict-hit= 17.0%  letters used=21 top3=32%  σκρελη ειων δες εσπει τησκας ησκαις ον πεσε κασαις | ικας οιθεις ησαβας καις ησαις ις καβα
+   order-2 Markov surrogate of Voynich B          LL=-3.017 bits/sym  dict-hit= 17.4%  letters used=20 top3=33%  δις πραις των ον των ταυ ατων δις μαι | πραις καταυδεαι πις των τον ησον αλεις δις | νον κ

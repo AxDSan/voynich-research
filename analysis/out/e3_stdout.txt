@@ -1,0 +1,100 @@
+pairs by kind: Counter({'certain': 24281, 'line': 3158, 'uncertain': 1333, 'drawing': 644})
+
+== A: 7300 training pairs (certain space), 13 x 17 glyph classes; held-out bits per pair over 'no link' [95% page bootstrap]
+   M1  constant link                      +0.1049 [+0.0911, +0.1182]
+   M2  exponential decay (1 parameter)    +0.1062 [+0.0928, +0.1197]
+   M2s logistic step (2 parameters)       +0.1061 [+0.0930, +0.1195]
+   M4  mixture, share decays              +0.0982 [+0.0855, +0.1130]
+   M3  free table per gap fifth           +0.0542 [+0.0375, +0.0721]
+   M2 minus M1: +0.0013 [-0.0003, +0.0026]
+   M2 minus M3: +0.0520 [+0.0418, +0.0623]
+   M2 minus M4: +0.0079 [-0.0004, +0.0161]
+   M2 minus M2s: +0.0000 [-0.0014, +0.0016]
+   decay length g0 = 1.641 box heights [1.083, 2061.987] (strength halves every 1.137); mixture: coupled share 0.89 at gap 0.2, decay 0.219; step: midpoint 0.78, width 0.095
+   held-out bits over 'no link' by gap decile  gap: 0.17 0.26 0.32 0.36 0.41 0.45 0.50 0.56 0.62 0.76
+                                               M1: +0.244 +0.213 +0.180 +0.118 +0.062 +0.071 +0.077 +0.032 +0.047 -0.002
+                                               M2: +0.252 +0.215 +0.181 +0.119 +0.062 +0.070 +0.073 +0.032 +0.046 +0.005
+                                               M3: +0.251 +0.167 +0.103 +0.063 +0.003 +0.024 +0.036 -0.044 -0.005 -0.066
+   pairs across a certain   n= 7300 median gap  0.43: bits the previous last glyph adds: constant table +0.1270 [+0.1138, +0.1388]; decay model realised +0.1290 [+0.1163, +0.1423], predicted from the gaps alone +0.0972  (in sample)
+   pairs across a uncertain n=  405 median gap  0.17: bits the previous last glyph adds: constant table +0.3700 [+0.2922, +0.4537]; decay model realised +0.3858 [+0.2963, +0.4753], predicted from the gaps alone +0.1713
+   pairs across a drawing   n=  453 median gap  2.06: bits the previous last glyph adds: constant table -0.0126 [-0.0559, +0.0352]; decay model realised +0.0139 [-0.0081, +0.0398], predicted from the gaps alone +0.0136
+   pairs across a line      n= 1237 median gap   inf: bits the previous last glyph adds: constant table -0.0749 [-0.1075, -0.0428]; decay model realised -0.0000 [-0.0000, -0.0000], predicted from the gaps alone +0.0000
+
+== B: 16981 training pairs (certain space), 14 x 17 glyph classes; held-out bits per pair over 'no link' [95% page bootstrap]
+   M1  constant link                      +0.2099 [+0.1907, +0.2285]
+   M2  exponential decay (1 parameter)    +0.2206 [+0.2005, +0.2387]
+   M2s logistic step (2 parameters)       +0.2193 [+0.2000, +0.2381]
+   M4  mixture, share decays              +0.1937 [+0.1747, +0.2129]
+   M3  free table per gap fifth           +0.2010 [+0.1799, +0.2223]
+   M2 minus M1: +0.0107 [+0.0079, +0.0133]
+   M2 minus M3: +0.0196 [+0.0140, +0.0250]
+   M2 minus M4: +0.0269 [+0.0204, +0.0329]
+   M2 minus M2s: +0.0013 [-0.0005, +0.0032]
+   decay length g0 = 0.758 box heights [0.627, 0.947] (strength halves every 0.526); mixture: coupled share 1.04 at gap 0.2, decay 0.347; step: midpoint 0.70, width 0.125
+   held-out bits over 'no link' by gap decile  gap: 0.19 0.29 0.36 0.41 0.46 0.50 0.55 0.60 0.68 0.80
+                                               M1: +0.433 +0.380 +0.298 +0.277 +0.226 +0.173 +0.103 +0.091 +0.051 +0.030
+                                               M2: +0.474 +0.405 +0.302 +0.278 +0.222 +0.172 +0.107 +0.097 +0.066 +0.046
+                                               M3: +0.452 +0.402 +0.277 +0.255 +0.205 +0.141 +0.094 +0.070 +0.057 +0.017
+   pairs across a certain   n=16981 median gap  0.48: bits the previous last glyph adds: constant table +0.2237 [+0.2047, +0.2418]; decay model realised +0.2315 [+0.2136, +0.2501], predicted from the gaps alone +0.2033  (in sample)
+   pairs across a uncertain n=  928 median gap  0.17: bits the previous last glyph adds: constant table +0.5789 [+0.5190, +0.6454]; decay model realised +0.6473 [+0.5794, +0.7195], predicted from the gaps alone +0.4188
+   pairs across a drawing   n=  191 median gap  3.44: bits the previous last glyph adds: constant table -0.0184 [-0.1158, +0.0667]; decay model realised +0.0129 [+0.0009, +0.0250], predicted from the gaps alone +0.0069
+   pairs across a line      n= 1921 median gap   inf: bits the previous last glyph adds: constant table -0.2802 [-0.3257, -0.2390]; decay model realised -0.0000 [-0.0000, -0.0000], predicted from the gaps alone +0.0000
+
+== scribe1: 6761 training pairs (certain space), 13 x 17 glyph classes; held-out bits per pair over 'no link' [95% page bootstrap]
+   M1  constant link                      +0.1067 [+0.0926, +0.1211]
+   M2  exponential decay (1 parameter)    +0.1010 [+0.0847, +0.1162]
+   M2s logistic step (2 parameters)       +0.1071 [+0.0923, +0.1217]
+   M4  mixture, share decays              +0.0989 [+0.0837, +0.1151]
+   M3  free table per gap fifth           +0.0491 [+0.0305, +0.0688]
+   M2 minus M1: -0.0057 [-0.0159, +0.0011]
+   M2 minus M3: +0.0519 [+0.0336, +0.0671]
+   M2 minus M4: +0.0020 [-0.0145, +0.0150]
+   M2 minus M2s: -0.0062 [-0.0168, +0.0010]
+   decay length g0 = 2.458 box heights [1.125, 6560.615] (strength halves every 1.704); mixture: coupled share 0.87 at gap 0.2, decay 0.224; step: midpoint 0.81, width 0.098
+   held-out bits over 'no link' by gap decile  gap: 0.16 0.25 0.31 0.36 0.40 0.45 0.50 0.55 0.62 0.76
+                                               M1: +0.226 +0.219 +0.184 +0.112 +0.080 +0.063 +0.060 +0.048 +0.055 +0.006
+                                               M2: +0.230 +0.219 +0.122 +0.113 +0.080 +0.063 +0.061 +0.047 +0.054 +0.010
+                                               M3: +0.234 +0.165 +0.147 +0.049 +0.001 -0.013 -0.007 -0.028 -0.028 -0.046
+   pairs across a certain   n= 6761 median gap  0.42: bits the previous last glyph adds: constant table +0.1282 [+0.1141, +0.1422]; decay model realised +0.1295 [+0.1162, +0.1446], predicted from the gaps alone +0.0970  (in sample)
+   pairs across a uncertain n=  374 median gap  0.18: bits the previous last glyph adds: constant table +0.3596 [+0.2761, +0.4523]; decay model realised +0.3693 [+0.2801, +0.4539], predicted from the gaps alone +0.1546
+   pairs across a drawing   n=  453 median gap  2.06: bits the previous last glyph adds: constant table -0.0071 [-0.0528, +0.0415]; decay model realised +0.0150 [-0.0114, +0.0462], predicted from the gaps alone +0.0203
+   pairs across a line      n= 1166 median gap   inf: bits the previous last glyph adds: constant table -0.0730 [-0.1053, -0.0395]; decay model realised -0.0000 [-0.0000, -0.0000], predicted from the gaps alone +0.0000
+
+== scribe2: 7893 training pairs (certain space), 12 x 14 glyph classes; held-out bits per pair over 'no link' [95% page bootstrap]
+   M1  constant link                      +0.2237 [+0.1886, +0.2546]
+   M2  exponential decay (1 parameter)    +0.2318 [+0.1989, +0.2637]
+   M2s logistic step (2 parameters)       +0.2329 [+0.1992, +0.2641]
+   M4  mixture, share decays              +0.2118 [+0.1776, +0.2442]
+   M3  free table per gap fifth           +0.2090 [+0.1729, +0.2416]
+   M2 minus M1: +0.0081 [+0.0052, +0.0106]
+   M2 minus M3: +0.0228 [+0.0142, +0.0309]
+   M2 minus M4: +0.0200 [+0.0094, +0.0295]
+   M2 minus M2s: -0.0011 [-0.0045, +0.0025]
+   decay length g0 = 1.146 box heights [0.909, 2.268] (strength halves every 0.794); mixture: coupled share 1.06 at gap 0.2, decay 0.412; step: midpoint 0.77, width 0.110
+   held-out bits over 'no link' by gap decile  gap: 0.20 0.31 0.36 0.42 0.48 0.52 0.57 0.64 0.70 0.84
+                                               M1: +0.455 +0.400 +0.344 +0.268 +0.219 +0.212 +0.135 +0.057 +0.062 +0.039
+                                               M2: +0.479 +0.413 +0.347 +0.267 +0.218 +0.209 +0.139 +0.067 +0.075 +0.058
+                                               M3: +0.485 +0.416 +0.342 +0.240 +0.167 +0.182 +0.114 +0.038 +0.058 -0.005
+   pairs across a certain   n= 7893 median gap  0.48: bits the previous last glyph adds: constant table +0.2462 [+0.2158, +0.2764]; decay model realised +0.2524 [+0.2207, +0.2816], predicted from the gaps alone +0.2117  (in sample)
+   pairs across a uncertain n=  430 median gap  0.19: bits the previous last glyph adds: constant table +0.5881 [+0.5011, +0.6874]; decay model realised +0.6411 [+0.5502, +0.7548], predicted from the gaps alone +0.3623
+   pairs across a drawing   n=  146 median gap  2.96: bits the previous last glyph adds: constant table -0.0316 [-0.1506, +0.0598]; decay model realised +0.0222 [-0.0024, +0.0468], predicted from the gaps alone +0.0132
+   pairs across a line      n= 1026 median gap   inf: bits the previous last glyph adds: constant table -0.2986 [-0.3462, -0.2531]; decay model realised -0.0000 [-0.0000, -0.0000], predicted from the gaps alone -0.0000
+
+== scribe3: 9000 training pairs (certain space), 13 x 14 glyph classes; held-out bits per pair over 'no link' [95% page bootstrap]
+   M1  constant link                      +0.1940 [+0.1701, +0.2144]
+   M2  exponential decay (1 parameter)    +0.2023 [+0.1797, +0.2226]
+   M2s logistic step (2 parameters)       +0.2018 [+0.1794, +0.2223]
+   M4  mixture, share decays              +0.1817 [+0.1586, +0.2028]
+   M3  free table per gap fifth           +0.1752 [+0.1501, +0.1986]
+   M2 minus M1: +0.0083 [+0.0058, +0.0106]
+   M2 minus M3: +0.0271 [+0.0199, +0.0357]
+   M2 minus M4: +0.0206 [+0.0140, +0.0268]
+   M2 minus M2s: +0.0005 [-0.0014, +0.0024]
+   decay length g0 = 0.893 box heights [0.702, 1.213] (strength halves every 0.619); mixture: coupled share 1.14 at gap 0.2, decay 0.279; step: midpoint 0.66, width 0.099
+   held-out bits over 'no link' by gap decile  gap: 0.18 0.29 0.36 0.41 0.44 0.50 0.54 0.59 0.65 0.77
+                                               M1: +0.406 +0.357 +0.298 +0.258 +0.209 +0.147 +0.090 +0.098 +0.001 +0.046
+                                               M2: +0.437 +0.375 +0.302 +0.258 +0.207 +0.148 +0.095 +0.098 +0.019 +0.055
+                                               M3: +0.426 +0.347 +0.256 +0.233 +0.157 +0.123 +0.048 +0.071 +0.002 +0.057
+   pairs across a certain   n= 9000 median gap  0.46: bits the previous last glyph adds: constant table +0.2124 [+0.1905, +0.2333]; decay model realised +0.2195 [+0.1972, +0.2394], predicted from the gaps alone +0.1835  (in sample)
+   pairs across a uncertain n=  483 median gap  0.17: bits the previous last glyph adds: constant table +0.5862 [+0.5163, +0.6619]; decay model realised +0.6461 [+0.5675, +0.7299], predicted from the gaps alone +0.3655
+   pairs across a line      n=  884 median gap   inf: bits the previous last glyph adds: constant table -0.1508 [-0.2081, -0.0986]; decay model realised -0.0000 [-0.0000, -0.0000], predicted from the gaps alone -0.0000

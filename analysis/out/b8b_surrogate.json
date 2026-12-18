@@ -1,0 +1,27 @@
+{
+ "edge-coupled surrogate of Voynich B vs hebrew": {
+  "ll": -6.4457482930154315,
+  "ll_shuffled": -6.508025407182804,
+  "gain": 0.06227711416737236
+ },
+ "edge-coupled surrogate of Voynich B vs german_luther": {
+  "ll": -6.385042687776999,
+  "ll_shuffled": -6.455235579075184,
+  "gain": 0.07019289129818507
+ },
+ "edge-coupled surrogate of Voynich B vs latin_pliny": {
+  "ll": -6.435238649165349,
+  "ll_shuffled": -6.506965428132617,
+  "gain": 0.07172677896726753
+ },
+ "edge-coupled surrogate of Voynich B vs italian": {
+  "ll": -6.406271802978836,
+  "ll_shuffled": -6.488699504351147,
+  "gain": 0.08242770137231137
+ },
+ "edge-coupled surrogate of Voynich B vs arabic": {
+  "ll": -6.4283198780019095,
+  "ll_shuffled": -6.494644876468374,
+  "gain": 0.06632499846646489
+ }
+}

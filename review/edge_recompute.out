@@ -1,0 +1,17 @@
+paragraphs: 742
+[A len>=4] within-line interior n=6602 MI=0.1416 (raw 0.1926, null 0.0510+-0.0025); all-adjacent n=9448 MI=0.1444; across n=1189 MI=0.0013
+        cond within {'pq_y': 0.1592760180995475, 'pq_noty': 0.07764116575591985, 'cvdiff': 0.2439366923757007}
+        cond across {'pq_y': 0.15306122448979592, 'pq_noty': 0.1618569636135508, 'cvdiff': 0.012279295734396956}
+[A len>=3] within-line interior n=6602 MI=0.1416 (raw 0.1926, null 0.0510+-0.0025); all-adjacent n=9612 MI=0.1429; across n=1271 MI=0.0027
+        cond within {'pq_y': 0.1592760180995475, 'pq_noty': 0.07764116575591985, 'cvdiff': 0.2439366923757007}
+        cond across {'pq_y': 0.1496437054631829, 'pq_noty': 0.1588235294117647, 'cvdiff': 0.011333061557276758}
+[B len>=4] within-line interior n=15474 MI=0.2527 (raw 0.2740, null 0.0213+-0.0013); all-adjacent n=20152 MI=0.2508; across n=1876 MI=0.0115
+        cond within {'pq_y': 0.33476216814159293, 'pq_noty': 0.08323222518806116, 'cvdiff': 0.3732156210468071}
+        cond across {'pq_y': 0.16842105263157894, 'pq_noty': 0.14068100358422939, 'cvdiff': 0.014803362238134055}
+[B len>=3] within-line interior n=15474 MI=0.2527 (raw 0.2740, null 0.0213+-0.0013); all-adjacent n=20204 MI=0.2508; across n=1902 MI=0.0100
+        cond within {'pq_y': 0.33476216814159293, 'pq_noty': 0.08323222518806116, 'cvdiff': 0.3732156210468071}
+        cond across {'pq_y': 0.16688227684346701, 'pq_noty': 0.14260407440212577, 'cvdiff': 0.015234640671049682}
+[A] clean-word neighbour pairs: adjacent in raw line=9582, separated by an unclean word=56 (0.006)
+[B] clean-word neighbour pairs: adjacent in raw line=20158, separated by an unclean word=54 (0.003)
+[A] MI all clean-neighbour pairs=0.1416 (n=6602); raw-adjacent only=0.1434 (n=6564)
+[B] MI all clean-neighbour pairs=0.2527 (n=15474); raw-adjacent only=0.2535 (n=15441)

@@ -1,0 +1,110 @@
+{
+ "CIPHER hebrew T=6 n=22500 vs hebrew": {
+  "ll": -5.927550798469168,
+  "ll_shuffled": -6.419507050784174,
+  "gain": 0.4919562523150054,
+  "letter_accuracy": 0.9388291656929189
+ },
+ "CIPHER hebrew T=6 n=22500 vs arabic (wrong)": {
+  "ll": -6.313933829883456,
+  "ll_shuffled": -6.400387341887177,
+  "gain": 0.08645351200372087
+ },
+ "CIPHER hebrew T=6 n=22500 vs latin_pliny (wrong)": {
+  "ll": -6.338145361043696,
+  "ll_shuffled": -6.417250687779997,
+  "gain": 0.07910532673630044
+ },
+ "CIPHER hebrew T=6 n=22500 vs italian (wrong)": {
+  "ll": -6.342570628127752,
+  "ll_shuffled": -6.407142802595605,
+  "gain": 0.06457217446785357
+ },
+ "CIPHER hebrew T=6 n=22500 vs german_luther (wrong)": {
+  "ll": -6.309802011488005,
+  "ll_shuffled": -6.3869130191684516,
+  "gain": 0.07711100768044687
+ },
+ "CIPHER hebrew T=12 n=22500 vs hebrew": {
+  "ll": -6.53513737355863,
+  "ll_shuffled": -7.005041600685246,
+  "gain": 0.46990422712661584,
+  "letter_accuracy": 0.9361346018322763
+ },
+ "CIPHER hebrew T=20 n=22500 vs hebrew": {
+  "ll": -6.91831163079144,
+  "ll_shuffled": -7.3609374786382284,
+  "gain": 0.4426258478467888,
+  "letter_accuracy": 0.9197975187265918
+ },
+ "CIPHER hebrew T=6 n=11000 vs hebrew": {
+  "ll": -5.865141972448788,
+  "ll_shuffled": -6.306079581217715,
+  "gain": 0.4409376087689276,
+  "letter_accuracy": 0.9174476213215543
+ },
+ "CIPHER arabic T=6 n=22500 vs arabic": {
+  "ll": -6.117852307980192,
+  "ll_shuffled": -6.644451058393909,
+  "gain": 0.5265987504137177,
+  "letter_accuracy": 0.9082831589407845
+ },
+ "CIPHER arabic T=6 n=22500 vs hebrew (wrong)": {
+  "ll": -6.540188412677062,
+  "ll_shuffled": -6.648934537396521,
+  "gain": 0.10874612471945877
+ },
+ "CIPHER arabic T=6 n=22500 vs latin_pliny (wrong)": {
+  "ll": -6.566055018987848,
+  "ll_shuffled": -6.6645267367973355,
+  "gain": 0.09847171780948738
+ },
+ "CIPHER arabic T=6 n=22500 vs italian (wrong)": {
+  "ll": -6.541853984044927,
+  "ll_shuffled": -6.6472545560394805,
+  "gain": 0.10540057199455344
+ },
+ "CIPHER arabic T=6 n=22500 vs german_luther (wrong)": {
+  "ll": -6.509008507804298,
+  "ll_shuffled": -6.621382181404521,
+  "gain": 0.11237367360022343
+ },
+ "CIPHER arabic T=12 n=22500 vs arabic": {
+  "ll": -6.53803437273678,
+  "ll_shuffled": -7.071219300768325,
+  "gain": 0.5331849280315453,
+  "letter_accuracy": 0.9293979441997063
+ },
+ "CIPHER latin_pliny T=6 n=22500 vs latin_pliny": {
+  "ll": -5.700501953763717,
+  "ll_shuffled": -6.205001709797577,
+  "gain": 0.5044997560338604,
+  "letter_accuracy": 0.9487605715952173
+ },
+ "CIPHER latin_pliny T=6 n=22500 vs hebrew (wrong)": {
+  "ll": -6.115635465038637,
+  "ll_shuffled": -6.2366340542565615,
+  "gain": 0.12099858921792439
+ },
+ "CIPHER latin_pliny T=6 n=22500 vs arabic (wrong)": {
+  "ll": -6.114395864242783,
+  "ll_shuffled": -6.2285503916876666,
+  "gain": 0.11415452744488341
+ },
+ "CIPHER latin_pliny T=6 n=22500 vs italian (wrong)": {
+  "ll": -5.945135986651123,
+  "ll_shuffled": -6.206246128251352,
+  "gain": 0.26111014160022883
+ },
+ "CIPHER latin_pliny T=6 n=22500 vs german_luther (wrong)": {
+  "ll": -6.014594564556139,
+  "ll_shuffled": -6.190022752494201,
+  "gain": 0.1754281879380617
+ },
+ "CIPHER latin_pliny T=12 n=22500 vs latin_pliny": {
+  "ll": -6.408803679080941,
+  "ll_shuffled": -6.906988446088354,
+  "gain": 0.4981847670074133,
+  "letter_accuracy": 0.955057824623042
+ }
+}

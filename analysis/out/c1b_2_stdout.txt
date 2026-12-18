@@ -1,0 +1,12 @@
+arabic         surrogate seed 11: dict-hit 23.6%
+arabic         surrogate seed 12: dict-hit 19.4%
+arabic         surrogate seed 13: dict-hit 20.5%
+arabic         surrogate seed 14: dict-hit 23.5%
+turkish        surrogate seed 11: dict-hit 5.0%
+turkish        surrogate seed 12: dict-hit 5.5%
+turkish        surrogate seed 13: dict-hit 11.2%
+turkish        surrogate seed 14: dict-hit 5.9%
+german_luther  surrogate seed 11: dict-hit 16.1%
+german_luther  surrogate seed 12: dict-hit 13.1%
+german_luther  surrogate seed 13: dict-hit 19.9%
+german_luther  surrogate seed 14: dict-hit 15.7%

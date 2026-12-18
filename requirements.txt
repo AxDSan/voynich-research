@@ -1,0 +1,10 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+Pillow
+opencv-python
+requests
+beautifulsoup4
+lxml
+openpyxl

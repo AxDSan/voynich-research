@@ -1,0 +1,10 @@
+== CIPHER of latin_pliny (T=6, 22517 words)
+      vs latin_vulgate  K=22 LL=-5.9177 shuf=-6.2030 gain=+0.2853
+      vs latin_pliny    K=22 LL=-5.8964 shuf=-6.1939 gain=+0.2976  ACC=0.925  fascemderbaesupinospaumamordicusampredensa indicemdetradianspheumideoq
+      vs italian        K=21 LL=-5.9683 shuf=-6.2062 gain=+0.2379
+      vs french         K=24 LL=-5.9775 shuf=-6.1865 gain=+0.2090
+      vs german_luther  K=24 LL=-6.0093 shuf=-6.1825 gain=+0.1732
+      vs german         K=27 LL=-5.9713 shuf=-6.1674 gain=+0.1960
+      vs flemish        K=25 LL=-6.0087 shuf=-6.1749 gain=+0.1661
+      vs english        K=24 LL=-6.0221 shuf=-6.1835 gain=+0.1614
+      vs greek          K=27 LL=-5.9911 shuf=-6.1888 gain=+0.1977

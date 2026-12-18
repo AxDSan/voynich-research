@@ -1,0 +1,14 @@
+{
+ "A": {
+  "jsd_post_vs_lineinit": 0.13887159350045525,
+  "jsd_post_vs_ordinary": 0.11774012001765898,
+  "jsd_pre_vs_linefinal": 0.09454418888607789,
+  "jsd_pre_vs_ordinary": 0.07793851611114548
+ },
+ "B": {
+  "jsd_post_vs_lineinit": 0.19641384043649077,
+  "jsd_post_vs_ordinary": 0.1247050325788784,
+  "jsd_pre_vs_linefinal": 0.13287049301280582,
+  "jsd_pre_vs_ordinary": 0.05639939966724359
+ }
+}

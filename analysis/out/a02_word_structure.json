@@ -1,0 +1,68 @@
+{
+ "VMS-eva-all": {
+  "slot_order": "qfpsvcheotxdkaiubnlzjrmyg",
+  "slot_violation_tokens": 0.61512204916387,
+  "markov_bits_per_word": 12.631104288934816,
+  "markov_bits_per_glyph": 2.5318418473456514,
+  "heldout_types_within_train_p10": 0.8815152378239818,
+  "markov_logp_train": -2.613966199112218,
+  "markov_logp_test": -2.6684256961022372,
+  "tokens_with_repeated_glyph": 0.3961793305223303,
+  "slot_order_decoded": "q f p s v c h e o t x d k a i u b n l z j r m y g"
+ },
+ "VMS-eva-A": {
+  "slot_order": "qcfptshevbodkjairmnuzlgy",
+  "slot_violation_tokens": 0.6069806784792093,
+  "markov_bits_per_word": 12.423599164786271,
+  "markov_bits_per_glyph": 2.59314665786449,
+  "heldout_types_within_train_p10": 0.8713486637663145,
+  "markov_logp_train": -2.5588584738296634,
+  "markov_logp_test": -2.639736716407872,
+  "tokens_with_repeated_glyph": 0.3980055204345116,
+  "slot_order_decoded": "q c f p t s h e v b o d k j a i r m n u z l g y"
+ },
+ "VMS-eva-B": {
+  "slot_order": "qopftkschbexdauzjinlrymg",
+  "slot_violation_tokens": 0.5765032056835904,
+  "markov_bits_per_word": 12.165902184285281,
+  "markov_bits_per_glyph": 2.3906776595447545,
+  "heldout_types_within_train_p10": 0.8696197241955704,
+  "markov_logp_train": -2.5340007358526546,
+  "markov_logp_test": -2.582599024049746,
+  "tokens_with_repeated_glyph": 0.3939958412753422,
+  "slot_order_decoded": "q o p f t k s c h b e x d a u z j i n l r y m g"
+ },
+ "VMS-cuva-all": {
+  "slot_order": "qfpCSKzFPvxTheoctkUEdjsa615n7b3Nlirm4uWgM2y8",
+  "slot_violation_tokens": 0.42087600034420447,
+  "markov_bits_per_word": 11.98536740145386,
+  "markov_bits_per_glyph": 2.982525544382403,
+  "heldout_types_within_train_p10": 0.8812304186841355,
+  "markov_logp_train": -2.9960130019048368,
+  "markov_logp_test": -3.0667885044012384,
+  "tokens_with_repeated_glyph": 0.14981499010412186,
+  "slot_order_decoded": "q f p ch sh ckh z cfh cph v x cth h e o c t k eee ee d j s a iiil ir iil n im b iiir in l i r m il u iiin g iin iir y iim"
+ },
+ "VMS-cuva-A": {
+  "slot_order": "fqpCSTvFKPeocitdkhjE3Usba7urM1N68mn42lzyg5W",
+  "slot_violation_tokens": 0.4331760306295076,
+  "markov_bits_per_word": 11.721405639509547,
+  "markov_bits_per_glyph": 3.116477042147007,
+  "heldout_types_within_train_p10": 0.870105655686762,
+  "markov_logp_train": -2.936451997341376,
+  "markov_logp_test": -3.0236712043097,
+  "tokens_with_repeated_glyph": 0.1933042471730033,
+  "slot_order_decoded": "f q p ch sh cth v cfh ckh cph e o c i t d k h j ee iiir eee s b a im u r iin ir in iiil iim m n il iir l z y g iil iiin"
+ },
+ "VMS-cuva-B": {
+  "slot_order": "qoiltckpfSCPUKFTz3hxeEsda61rM5uN4j728nWymgb",
+  "slot_violation_tokens": 0.36787385201871425,
+  "markov_bits_per_word": 11.518430192640185,
+  "markov_bits_per_glyph": 2.7780946877745905,
+  "heldout_types_within_train_p10": 0.8604262432093607,
+  "markov_logp_train": -2.8773753163923503,
+  "markov_logp_test": -2.9850580443447945,
+  "tokens_with_repeated_glyph": 0.12688442211055276,
+  "slot_order_decoded": "q o i l t c k p f sh ch cph eee ckh cfh cth z iiir h x e ee s d a iiil ir r iin iil u in il j im iir iim n iiin y m g b"
+ }
+}

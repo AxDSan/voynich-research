@@ -1,0 +1,12 @@
+latin_pliny    surrogate seed 11: dict-hit 7.9%
+latin_pliny    surrogate seed 12: dict-hit 12.9%
+latin_pliny    surrogate seed 13: dict-hit 20.5%
+latin_pliny    surrogate seed 14: dict-hit 6.9%
+english        surrogate seed 11: dict-hit 13.1%
+english        surrogate seed 12: dict-hit 12.8%
+english        surrogate seed 13: dict-hit 25.2%
+english        surrogate seed 14: dict-hit 12.8%
+italian        surrogate seed 11: dict-hit 16.2%
+italian        surrogate seed 12: dict-hit 12.2%
+italian        surrogate seed 13: dict-hit 14.7%
+italian        surrogate seed 14: dict-hit 16.4%

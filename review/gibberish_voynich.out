@@ -1,0 +1,15 @@
+== Voynich A: lines=1505 words_in_lines=8296 step=39 candidate_starts=38 chunks_used=38
+   chunk size 45 lines, step 39 -> consecutive chunks share 6 lines (13%); distinct lines covered by the 38 chunks = 1488/1505; pairs pooled=7683
+   REPLAY-style pooled: {'n_pairs': 7683.0, 'edge_mi': 0.186836, 'edge_mi_shuf': 0.059275, 'edge_mi_excess': 0.127561, 'edge_mi_z': 40.634618, 'cv_diff': 0.242255, 'cv_diff_shuf': 0.051687}
+   pooled (rng 7) excess = 0.127038  (shuf sd 0.003222)
+   per-chunk excess: n=38 mean=0.0838 median=0.0862 pos=36/38
+   pair-weighted per-chunk excess = 0.0838
+   decomposition: obs gap(pooled - wmean)=-0.3795; shuf gap mean=-0.4228; gap difference (pooled excess - wmean excess)=0.0433
+== Voynich B: lines=2365 words_in_lines=13882 step=62 candidate_starts=38 chunks_used=38
+   chunk size 45 lines, step 62 -> consecutive chunks share -17 lines (-38%); distinct lines covered by the 38 chunks = 1710/2365; pairs pooled=8338
+   REPLAY-style pooled: {'n_pairs': 8338.0, 'edge_mi': 0.264878, 'edge_mi_shuf': 0.048015, 'edge_mi_excess': 0.216863, 'edge_mi_z': 76.346099, 'cv_diff': 0.383169, 'cv_diff_shuf': 0.080877}
+   pooled (rng 7) excess = 0.216738  (shuf sd 0.002854)
+   per-chunk excess: n=38 mean=0.1654 median=0.1627 pos=38/38
+   pair-weighted per-chunk excess = 0.1658
+   decomposition: obs gap(pooled - wmean)=-0.2607; shuf gap mean=-0.3117; gap difference (pooled excess - wmean excess)=0.0510
+DONE
